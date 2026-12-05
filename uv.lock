@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.13"
 resolution-markers = [
     "python_full_version >= '3.15'",
@@ -29,7 +29,7 @@ requires-dist = [{ name = "kicad-partsmith", git = "https://github.com/georgesle
 [[package]]
 name = "kicad-partsmith"
 version = "0.1.0"
-source = { git = "https://github.com/georgesleen/kicad-partsmith#4ad1f7ecc11c0673f01daaddcd508c0d52b29090" }
+source = { git = "https://github.com/georgesleen/kicad-partsmith#fc305f734f2a41d041bbe9cc7cf16a3f7e6d2834" }
 dependencies = [
     { name = "easyeda2kicad" },
     { name = "prompt-toolkit" },
