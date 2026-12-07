@@ -10,7 +10,7 @@
 | [GS_Capacitor_0805](#gs-capacitor-0805) | 2 |
 | [GS_Capacitor_THT](#gs-capacitor-tht) | 2 |
 | [GS_Comparators](#gs-comparators) | 1 |
-| [GS_Connectors](#gs-connectors) | 9 |
+| [GS_Connectors](#gs-connectors) | 10 |
 | [GS_Development_Boards](#gs-development-boards) | 3 |
 | [GS_Diodes](#gs-diodes) | 3 |
 | [GS_EEPROM](#gs-eeprom) | 1 |
@@ -24,8 +24,9 @@
 | [GS_MCU](#gs-mcu) | 2 |
 | [GS_Optoelectronic](#gs-optoelectronic) | 5 |
 | [GS_Oscillators](#gs-oscillators) | 1 |
-| [GS_PMIC](#gs-pmic) | 2 |
+| [GS_PMIC](#gs-pmic) | 3 |
 | [GS_Power_Symbols](#gs-power-symbols) | 5 |
+| [GS_Protection_Circuitry](#gs-protection-circuitry) | 1 |
 | [GS_Resistor_0402](#gs-resistor-0402) | 6 |
 | [GS_Resistor_0603](#gs-resistor-0603) | 11 |
 | [GS_Resistor_0805](#gs-resistor-0805) | 2 |
@@ -82,8 +83,9 @@
 - **Screw_Terminal_01x02_2.54mm_Xinya** — Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)
 - **USB_C_Socket_PowerOnly** — USB Type-C receptacle, power only, 6 contacts, SMD right angle
 - **USB_C_Socket_SS** — USB Type-C receptacle, USB 3.2, 24 contacts, SMD right angle
-- **XT60_M** — Vertical XT60 Male Connector
 - **USB_C_Socket_USB2** — USB Type-C receptacle, USB 2.0, 16 contacts, SMD right angle
+- **XT60_M** — Vertical XT60 Male Connector
+- **XT60_M_Horizontal** — Horizontal XT60 Male Connector
 
 ## GS_Development_Boards
 
@@ -158,6 +160,7 @@
 
 - **DZDH0401DW-7** — Ideal diode controller, 1 Channel, 300mA, 40V Max
 - **MCP73831T-2ACI/OT** — Single cell, Li-Ion/Li-Po charge management controller, 4.20V, Tri-State Status Output, in SOT23-5 package
+- **LM74502DDFR** — Low-IQ reverse polarity protection controller with charge pump, 3.2V-65V, UVLO/OVLO, TSOT-23-8
 
 ## GS_Power_Symbols
 
@@ -166,6 +169,10 @@
 - **+2.75V** — Power symbol creates a local label with name \
 - **+5V** — Power symbol creates a local label with name \
 - **VIN** — Power symbol creates a local label with name \
+
+## GS_Protection_Circuitry
+
+- **TPS259470ARPWR** — eFuse with reverse blocking, 2.7V-23V, 5.5A, adjustable UVLO/OVLO/current limit, VQFN-10
 
 ## GS_Resistor_0402
 

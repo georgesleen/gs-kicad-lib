@@ -1,0 +1,49 @@
+* Behavioral ngspice model for TI LM74502DDFR
+* Low-IQ 3.2V-65V Reverse Polarity Protection Controller with Charge Pump
+* Based on TI LM74502 datasheet typical specifications:
+*   - Operating VS >= 3.2V, reverse polarity blocking for VS < 0V
+*   - EN/UVLO threshold ~ 1.23V
+*   - OV rising threshold ~ 1.25V
+*   - Charge pump: 300uA source into VCAP (referenced to VS), regulated ~12.4V
+*   - VCAP UVLO ~ 6.5V
+*   - GATE drive (LM74502): 60uA source from VCAP, ~5 Ohm fast pull-down to SRC
+*
+* Note: Behavioral model for KiCad/ngspice schematic verification (dividers,
+* startup, reverse polarity, OV/UVLO). Does not model die thermal effects or
+* sub-microsecond switching parasitics.
+*
+* Pin order: 1=EN_UVLO 2=GND 3=NC 4=VCAP 5=VS 6=GATE 7=OV 8=SRC
+.SUBCKT LM74502DDFR 1 2 3 4 5 6 7 8
+* High-Z leakage resistors so unconnected pins stay well-conditioned
+R_EN_BIAS  1 2 10Meg
+R_NC_BIAS  3 2 10Meg
+R_OV_BIAS  7 2 10Meg
+R_SRC_BIAS 8 2 10Meg
+R_VS_BIAS  5 2 10Meg
+
+* Internal smooth logic signals (0..1)
+B_VS_OK   n_vs_ok   0 V = 0.5 * (1 + tanh((V(5,2) - 3.2) / 0.1))
+B_EN_OK   n_en_ok   0 V = 0.5 * (1 + tanh((V(1,2) - 1.23) / 0.02))
+B_OV_OK   n_ov_ok   0 V = 0.5 * (1 - tanh((V(7,2) - 1.25) / 0.02))
+B_VCAP_OK n_vcap_ok 0 V = 0.5 * (1 + tanh((V(4,5) - 6.5) / 0.2))
+B_CP_EN   n_cp_en   0 V = V(n_vs_ok) * V(n_en_ok)
+B_DRV_EN  n_drv_en  0 V = V(n_vs_ok) * V(n_en_ok) * V(n_ov_ok) * V(n_vcap_ok)
+
+* Charge pump: 300uA into VCAP relative to VS, clamped at ~12.4V above VS
+B_CP_CHG 5 4 I = 300u * V(n_cp_en) * 0.5 * (1 - tanh((V(4,5) - 12.2) / 0.15))
+R_CP_BLEED 4 5 2Meg
+* Clamp VCAP >= VS (prevent negative VCAP) and <= VS + 13V
+D_VCAP_MIN 5 4 D_IDEAL_CLAMP
+B_VCAP_MAX 4 5 I = 10m * max(0, V(4,5) - 12.6)
+
+* Gate driver:
+*   ON: 60uA smooth source from VCAP to GATE (limited so GATE <= VCAP)
+*   OFF: strong ~5 Ohm pull-down from GATE to SRC (fast turn-off)
+B_GATE_SRC 4 6 I = 60u * V(n_drv_en) * 0.5 * (1 + tanh((V(4,6) - 0.1) / 0.05))
+B_GATE_SNK 6 8 I = (1 - V(n_drv_en)) * V(6,8) / 5.0
+* Gate-to-source clamp (prevents GATE < SRC - 0.7V or GATE > SRC + 14V)
+D_GS_LO 8 6 D_IDEAL_CLAMP
+B_GS_HI 6 8 I = 10m * max(0, V(6,8) - 13.5)
+
+.MODEL D_IDEAL_CLAMP D (IS=1e-12 N=1.0 RS=1.0)
+.ENDS LM74502DDFR

@@ -3,6 +3,7 @@
 
 "Battery Chargers" = "GS_PMIC"
 "Crystals" = "GS_Oscillators"
+"Current Regulation/Management" = "GS_Protection_Circuitry"
 "Embedded MCU, DSP Evaluation Boards" = "GS_Development_Boards"
 "Ferrite Beads and Chips" = "GS_Inductors"
 "Fixed Inductors" = "GS_Inductors"

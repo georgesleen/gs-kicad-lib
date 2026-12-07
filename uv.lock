@@ -29,7 +29,7 @@ requires-dist = [{ name = "kicad-partsmith", git = "https://github.com/georgesle
 [[package]]
 name = "kicad-partsmith"
 version = "0.1.0"
-source = { git = "https://github.com/georgesleen/kicad-partsmith#fc305f734f2a41d041bbe9cc7cf16a3f7e6d2834" }
+source = { git = "https://github.com/georgesleen/kicad-partsmith#3f6e1fc9bba71fb82fdd78709ed6ec16645dae4d" }
 dependencies = [
     { name = "easyeda2kicad" },
     { name = "prompt-toolkit" },

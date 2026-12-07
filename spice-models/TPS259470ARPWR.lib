@@ -1,0 +1,58 @@
+* Behavioral ngspice model for TI TPS259470ARPWR
+* 2.7V-23V, 5.5A eFuse with Ideal Diode Reverse Current Blocking
+* Based on TI TPS25947 datasheet typical specifications:
+*   - R_ON = 28.3 mOhm
+*   - EN/UVLO rising threshold = 1.20V
+*   - OVLO rising threshold = 1.20V
+*   - Current limit: I_LIM (A) = 3334 / R_ILM (Ohm)
+*   - Reverse current blocking when V(OUT) > V(IN) + 15mV
+*   - Open-drain PG (active high when OUT > 0.9*IN) and ~FLT (active low on fault)
+*
+* Note: Behavioral model for KiCad/ngspice schematic verification (UVLO/OVLO
+* dividers, current limit, reverse blocking, PG/FLT logic). Does not model
+* die thermal shutdown or sub-microsecond fast-trip parasitics.
+*
+* Pin order: 1=EN_UVLO 2=OVLO 3=PG 4=FLT 5=IN 6=OUT 7=DVDT 8=GND 9=ILM 10=ITIMER
+.SUBCKT TPS259470ARPWR 1 2 3 4 5 6 7 8 9 10
+* High-Z leakage resistors & tiny pin capacitances for smooth convergence
+R_EN_BIAS     1  8 10Meg
+R_OV_BIAS     2  8 10Meg
+R_DVDT_BIAS   7  8 10Meg
+C_DVDT_INT    7  8 100p
+R_ITIMER_BIAS 10 8 10Meg
+
+* ILM resistor sensing: apply 1.0V reference to pin 9 and measure current
+* I_LIM = 3334 * I(V_ILM_REF) = 3334 / R_ILM, clamped to [0.5A, 6.0A]
+V_ILM_REF 9 8 DC 1.0
+B_ILIM n_ilim 0 V = min(6.0, max(0.5, 3334.0 * abs(I(V_ILM_REF))))
+
+* Smooth comparator logic (0..1)
+B_VIN_OK  n_vin_ok  0 V = 0.5 * (1 + tanh((V(5,8) - 2.7) / 0.1))
+B_UV_OK   n_uv_ok   0 V = 0.5 * (1 + tanh((V(1,8) - 1.20) / 0.02))
+B_OV_OK   n_ov_ok   0 V = 0.5 * (1 - tanh((V(2,8) - 1.20) / 0.02))
+B_REV_OK  n_rev_ok  0 V = 0.5 * (1 + tanh((V(5,6) + 0.015) / 0.02))
+B_EN      n_en      0 V = V(n_vin_ok) * V(n_uv_ok) * V(n_ov_ok)
+
+* DVDT ramp node: 2uA pull-up when enabled, discharge when disabled
+B_DVDT_CHG 8 7 I = 2u * V(n_en) * 0.5 * (1 - tanh((V(7,8) - 5.0) / 0.1))
+B_DVDT_DIS 7 8 I = (1 - V(n_en)) * V(7,8) / 100.0
+B_SS n_ss 0 V = 0.5 * (1 + tanh((V(7,8) - 0.5) / 0.1))
+
+* Pass FET (IN -> OUT) with 0V current-sense source:
+* R_ON = 28.3 mOhm, smoothly current-limited at I_LIM, blocked when disabled or reverse
+V_PASS_SENSE 5 n_in_s DC 0
+B_PASS n_in_s 6 I = V(n_en) * V(n_rev_ok) * V(n_ss) * V(n_ilim) * tanh((V(n_in_s,6) / 0.0283) / V(n_ilim))
+R_OFF_LEAK 5 6 10Meg
+
+* Open-drain PG (pin 3): pulled low (~50 Ohm) when OUT < 0.9*IN or disabled
+B_PG_OK  n_pg_ok  0 V = V(n_en) * V(n_rev_ok) * 0.5 * (1 + tanh((V(6,8) - 0.9 * V(5,8)) / 0.1))
+B_PG_PD  3 8 I = (1 - V(n_pg_ok)) * V(3,8) / 50.0
+R_PG_LK  3 8 10Meg
+
+* Open-drain ~FLT (pin 4): pulled low (~50 Ohm) on OVLO, reverse-blocking, or current limit
+B_IN_CL  n_in_cl  0 V = 0.5 * (1 + tanh((I(V_PASS_SENSE) - 0.95 * V(n_ilim)) / 0.05))
+B_FAULT  n_fault  0 V = min(1.0, (1 - V(n_ov_ok)) + (1 - V(n_rev_ok)) + V(n_in_cl))
+B_FLT_PD 4 8 I = V(n_fault) * V(4,8) / 50.0
+R_FLT_LK 4 8 10Meg
+
+.ENDS TPS259470ARPWR
