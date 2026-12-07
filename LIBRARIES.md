@@ -33,7 +33,7 @@
 | [GS_Resistor_THT](#gs-resistor-tht) | 1 |
 | [GS_Switches](#gs-switches) | 3 |
 | [GS_Switching_Regulators](#gs-switching-regulators) | 6 |
-| [GS_Transistors](#gs-transistors) | 5 |
+| [GS_Transistors](#gs-transistors) | 6 |
 | [GS_Virtual](#gs-virtual) | 4 |
 
 ## GS_Acoustic
@@ -230,6 +230,7 @@
 - **MOSFET_N-Ch_55V_49A_17.5mR_4Vth** — N-Channel MOSFET, 55V Vds, 49A Id, 17.5mR Rds(on), 4V Vth, TO-220AB
 - **MOSFET_P-Ch_-20V_4.8A_37mR_-1.2Vth** — P-Channel MOSFET, -20V Vds, -4.8A Id, 37mR Rds(on), -1.2V Vth, SOT-23
 - **MOSFET_P-Ch_-30V_2A_80mR_-2Vth** — P-Channel MOSFET, -30V Vds, -2A Id, 80mR Rds(on), -2V Vth, SOT-23
+- **MOSFET_N-Ch_40V_200A_1.4mR_2Vth** — N-Channel MOSFET, 40V Vds, 200A Id, 1.4mR Rds(on), 2V Vth, DFN5x6 (SO-8FL)
 
 ## GS_Virtual
 

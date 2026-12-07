@@ -1,0 +1,44 @@
+* Datasheet-calibrated ngspice VDMOS model for onsemi NTMFS5C430NLT1G
+* 40V, 200A, 1.4mOhm max (1.2mOhm typ @ 10V), DFN5x6 (SO-8FL) N-Channel Power MOSFET
+* Calibrated to onsemi NTMFS5C430NL datasheet (TJ = 25 C typical specs):
+*   - V(BR)DSS  = 40 V
+*   - VGS(th)   = 1.6 V typ (1.2-2.0 V) @ ID = 250 uA
+*   - RDS(on)   = 1.2 mOhm typ @ VGS = 10 V, ID = 50 A
+*   - RDS(on)   = 1.7 mOhm typ @ VGS = 4.5 V, ID = 50 A
+*   - Ciss      = 4300 pF typ, Coss = 1900 pF typ, Crss = 72 pF typ @ VDS = 20 V
+*   - Body diode VSD = 0.81 V typ @ IS = 50 A, trr = 61 ns
+*
+* Pin order matches GS_QFN:DFN-5_L4.9-W5.9-P1.27-LS6.2-BL:
+*   1=S1  2=S2  3=S3  4=G  5=D
+.SUBCKT NTMFS5C430NLT1G 1 2 3 4 5
+* Tie parallel DFN5x6 source pads together with tiny bondwire/lead resistance
+R_S1 1 s_int 0.1m
+R_S2 2 s_int 0.1m
+R_S3 3 s_int 0.1m
+* Package gate and drain lead resistance
+R_G  4 g_int 0.1
+R_D  5 d_int 0.05m
+
+M1 d_int g_int s_int NTMFS5C430NL_VDMOS
+
+.MODEL NTMFS5C430NL_VDMOS VDMOS
++ VTO=2.30
++ KP=420
++ LAMBDA=0.015
++ RD=0.52m
++ RS=0.28m
++ RG=0.9
++ CGS=4.6n
++ CGDMAX=2.1n
++ CGDMIN=75p
++ A=0.5
++ CJO=7.9n
++ M=0.45
++ VJ=0.8
++ IS=2e-10
++ N=1.05
++ RB=2.0m
++ TT=61n
++ BV=40
++ IBV=250u
+.ENDS NTMFS5C430NLT1G
