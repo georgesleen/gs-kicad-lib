@@ -6,13 +6,13 @@
 |---|---|
 | [GS_Acoustic](#gs-acoustic) | 1 |
 | [GS_Capacitor_0402](#gs-capacitor-0402) | 3 |
-| [GS_Capacitor_0603](#gs-capacitor-0603) | 11 |
+| [GS_Capacitor_0603](#gs-capacitor-0603) | 12 |
 | [GS_Capacitor_0805](#gs-capacitor-0805) | 2 |
 | [GS_Capacitor_THT](#gs-capacitor-tht) | 2 |
 | [GS_Comparators](#gs-comparators) | 1 |
 | [GS_Connectors](#gs-connectors) | 10 |
 | [GS_Development_Boards](#gs-development-boards) | 3 |
-| [GS_Diodes](#gs-diodes) | 3 |
+| [GS_Diodes](#gs-diodes) | 4 |
 | [GS_EEPROM](#gs-eeprom) | 1 |
 | [GS_Gate_Drivers](#gs-gate-drivers) | 1 |
 | [GS_H_Bridges](#gs-h-bridges) | 1 |
@@ -28,7 +28,7 @@
 | [GS_Power_Symbols](#gs-power-symbols) | 5 |
 | [GS_Protection_Circuitry](#gs-protection-circuitry) | 1 |
 | [GS_Resistor_0402](#gs-resistor-0402) | 6 |
-| [GS_Resistor_0603](#gs-resistor-0603) | 14 |
+| [GS_Resistor_0603](#gs-resistor-0603) | 16 |
 | [GS_Resistor_0805](#gs-resistor-0805) | 2 |
 | [GS_Resistor_THT](#gs-resistor-tht) | 1 |
 | [GS_Switches](#gs-switches) | 3 |
@@ -59,6 +59,7 @@
 - **C_0603_3.3nF** — 3.3nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic
 - **C_0603_1.6nF** — 1.6nF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Extended
 - **C_0603_22nF** — 22nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic
+- **C_0603_10nF** — 10nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic
 
 ## GS_Capacitor_0805
 
@@ -98,6 +99,7 @@
 - **D_Schottky_580mV_1A** — Schottky diode, 40V Vr, 1A If, 580mV Vf at 0.2A, 50uA Ir, SOD-123, JLC Extended
 - **D_Zener_6.2V_150mW** — 6.2V, 150mW, Zener diode, JLC Extended
 - **D_Schottky_550mV_3A** — Schottky Diode, 550mV Forward Drop at 3A, 40V Max Voltage, 3A Max Current, 500uA Reverse Leakage at 40V, JLC Basic
+- **D_1N4148WS** — Fast switching diode, 100V Vr, 150mA If, 4ns trr, SOD-323, JLC Basic
 
 ## GS_EEPROM
 
@@ -199,6 +201,8 @@
 - **R_0603_51k** — 51k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
 - **R_0603_10R** — 10R 1% Resistor, 100mW Max Power, 75V Max Voltage, 400ppm, JLC Basic
 - **R_0603_27k** — 27k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
+- **R_0603_470k** — 470k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
+- **R_0603_680R** — 680R 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
 
 ## GS_Resistor_0805
 

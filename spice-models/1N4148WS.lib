@@ -1,0 +1,22 @@
+* Datasheet-calibrated ngspice diode model for CJ 1N4148WS
+* 100V Vrrm (75V Vr), 150mA If, 4ns trr, SOD-323 Fast Switching Diode
+* Typical 25 C characteristics:
+*   - VF ~ 0.61 V @ 1 mA, 0.70 V @ 5 mA, 0.86 V @ 50 mA, 1.03 V @ 150 mA
+*   - IR ~ 2.6 nA @ 75 V (max 1 uA @ 75 V)
+*   - CJ ~ 2 pF @ 0 V, trr <= 4 ns
+*
+* Pin order matches GS_Diodes:D_SOD-323 (and D_1N4148WS symbol):
+*   1=K (Cathode)  2=A (Anode)
+.SUBCKT 1N4148WS 1 2
+D1 2 1 D1N4148WS
+.MODEL D1N4148WS D
++ IS=2.52n
++ N=1.83
++ RS=1.2
++ BV=100
++ IBV=100u
++ CJO=2p
++ VJ=0.7
++ M=0.4
++ TT=4n
+.ENDS 1N4148WS
