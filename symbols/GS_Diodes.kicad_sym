@@ -14,7 +14,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "D"
-			(at 0 2.54 0)
+			(at 0 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22,7 +22,7 @@
 			)
 		)
 		(property "Value" "580mV 1A"
-			(at 0 -2.54 0)
+			(at 0 2.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -209,7 +209,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "D"
-			(at 0 2.54 0)
+			(at 0 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -217,7 +217,7 @@
 			)
 		)
 		(property "Value" "6.2V"
-			(at 0 -2.54 0)
+			(at 0 2.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -395,7 +395,7 @@
 	(symbol "D_Schottky_550mV_3A"
 		(extends "D_Schottky_580mV_1A")
 		(property "Reference" "D"
-			(at 0 2.54 0)
+			(at 0 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -403,7 +403,7 @@
 			)
 		)
 		(property "Value" "550mV, 3A"
-			(at 0 -2.54 0)
+			(at 0 2.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -502,7 +502,7 @@
 			)
 		)
 	)
-	(symbol "D_1N4148WS"
+	(symbol "D_Switching_100V_150mA"
 		(pin_numbers
 			(hide yes)
 		)
@@ -514,15 +514,15 @@
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "D"
-			(at 0 2.54 0)
+			(at 0 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "1N4148WS"
-			(at 0 -2.54 0)
+		(property "Value" "100V, 150mA"
+			(at 0 2.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -655,7 +655,7 @@
 				(hide yes)
 			)
 		)
-		(symbol "D_1N4148WS_0_1"
+		(symbol "D_Switching_100V_150mA_0_1"
 			(polyline
 				(pts
 					(xy -1.27 1.27) (xy -1.27 -1.27)
@@ -693,7 +693,7 @@
 				)
 			)
 		)
-		(symbol "D_1N4148WS_1_1"
+		(symbol "D_Switching_100V_150mA_1_1"
 			(pin passive line
 				(at -3.81 0 0)
 				(length 2.54)

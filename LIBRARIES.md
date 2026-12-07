@@ -22,7 +22,7 @@
 | [GS_LED_Drivers](#gs-led-drivers) | 1 |
 | [GS_Linear_Regulators](#gs-linear-regulators) | 2 |
 | [GS_MCU](#gs-mcu) | 2 |
-| [GS_Optoelectronic](#gs-optoelectronic) | 5 |
+| [GS_Optoelectronic](#gs-optoelectronic) | 9 |
 | [GS_Oscillators](#gs-oscillators) | 1 |
 | [GS_PMIC](#gs-pmic) | 3 |
 | [GS_Power_Symbols](#gs-power-symbols) | 5 |
@@ -99,7 +99,7 @@
 - **D_Schottky_580mV_1A** — Schottky diode, 40V Vr, 1A If, 580mV Vf at 0.2A, 50uA Ir, SOD-123, JLC Extended
 - **D_Zener_6.2V_150mW** — 6.2V, 150mW, Zener diode, JLC Extended
 - **D_Schottky_550mV_3A** — Schottky Diode, 550mV Forward Drop at 3A, 40V Max Voltage, 3A Max Current, 500uA Reverse Leakage at 40V, JLC Basic
-- **D_1N4148WS** — Fast switching diode, 100V Vr, 150mA If, 4ns trr, SOD-323, JLC Basic
+- **D_Switching_100V_150mA** — Fast switching diode, 100V Vr, 150mA If, 4ns trr, SOD-323, JLC Basic
 
 ## GS_EEPROM
 
@@ -153,6 +153,10 @@
 - **LED_2.7x3mm_IR_Horizontal** — IR Light emitting diode, JLC Extended
 - **MCT6** — DC Optocoupler, DIP-8
 - **LED_0402_Red** — Light emitting diode, JLC Extended
+- **LED_0805_Green** — Emerald Green 0805 SMD LED, 525nm, 2.6-3.1V Vf, 430mcd, JLC Basic
+- **LED_0805_Red** — Red 0805 SMD LED, 630nm, 1.6-2.6V Vf, 195mcd, JLC Basic
+- **LED_0805_White** — White 0805 SMD LED, cool white, 2.6-3.2V Vf, 350mcd, JLC Basic
+- **LED_0805_Yellow** — Yellow 0805 SMD LED, 590nm, 1.8-2.4V Vf, 175mcd, JLC Basic
 
 ## GS_Oscillators
 

@@ -1,0 +1,62 @@
+* Datasheet-calibrated ngspice LED models for JLCPCB Basic 0805 indicator LEDs
+*
+* Included subcircuits (typical 25 C forward voltage @ 5 mA / 20 mA):
+*   - LED_Red    : NationStar NCD0805R1 (C84256), 630 nm Red,           VF ~ 1.95 V @ 5 mA (2.07 V @ 20 mA)
+*   - LED_Yellow : KENTO KT-0805Y       (C2296),  590 nm Yellow,        VF ~ 2.00 V @ 5 mA (2.12 V @ 20 mA)
+*   - LED_Green  : KENTO KT-0805G       (C2297),  525 nm Emerald Green, VF ~ 2.85 V @ 5 mA (3.08 V @ 20 mA)
+*   - LED_White  : KENTO KT-0805W       (C34499), Cool White,           VF ~ 2.80 V @ 5 mA (3.03 V @ 20 mA)
+*
+* Pin order matches GS_Optoelectronics:LED_0805_2012Metric and LED_0805_* symbols:
+*   1=K (Cathode)  2=A (Anode)
+
+.SUBCKT LED_Red 1 2
+D1 2 1 D_LED_Red
+.MODEL D_LED_Red D
++ IS=4.7e-20
++ N=1.9
++ RS=5
++ BV=5
++ IBV=10u
++ CJO=15p
++ VJ=1.9
++ M=0.33
+.ENDS LED_Red
+
+.SUBCKT LED_Yellow 1 2
+D1 2 1 D_LED_Yellow
+.MODEL D_LED_Yellow D
++ IS=1.3e-19
++ N=2.0
++ RS=5
++ BV=5
++ IBV=10u
++ CJO=15p
++ VJ=2.0
++ M=0.33
+.ENDS LED_Yellow
+
+.SUBCKT LED_Green 1 2
+D1 2 1 D_LED_Green
+.MODEL D_LED_Green D
++ IS=9.1e-19
++ N=3.0
++ RS=8
++ BV=5
++ IBV=10u
++ CJO=20p
++ VJ=2.8
++ M=0.33
+.ENDS LED_Green
+
+.SUBCKT LED_White 1 2
+D1 2 1 D_LED_White
+.MODEL D_LED_White D
++ IS=1.7e-18
++ N=3.0
++ RS=8
++ BV=5
++ IBV=10u
++ CJO=20p
++ VJ=2.8
++ M=0.33
+.ENDS LED_White
