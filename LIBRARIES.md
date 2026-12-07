@@ -28,7 +28,7 @@
 | [GS_Power_Symbols](#gs-power-symbols) | 5 |
 | [GS_Protection_Circuitry](#gs-protection-circuitry) | 1 |
 | [GS_Resistor_0402](#gs-resistor-0402) | 6 |
-| [GS_Resistor_0603](#gs-resistor-0603) | 13 |
+| [GS_Resistor_0603](#gs-resistor-0603) | 14 |
 | [GS_Resistor_0805](#gs-resistor-0805) | 2 |
 | [GS_Resistor_THT](#gs-resistor-tht) | 1 |
 | [GS_Switches](#gs-switches) | 3 |
@@ -198,6 +198,7 @@
 - **R_0603_1k** — 1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
 - **R_0603_51k** — 51k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
 - **R_0603_10R** — 10R 1% Resistor, 100mW Max Power, 75V Max Voltage, 400ppm, JLC Basic
+- **R_0603_27k** — 27k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
 
 ## GS_Resistor_0805
 
