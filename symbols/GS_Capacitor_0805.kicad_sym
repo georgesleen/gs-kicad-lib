@@ -206,7 +206,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C62768.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1790"
 			(at 0 13.716 0)
 			(effects
 				(font
@@ -215,7 +215,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "100pF 5% Unpolarized Capacitor, 50V Max Voltage, NP0"
+		(property "Description" "100pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G"
 			(at 0 15.748 0)
 			(effects
 				(font
@@ -224,25 +224,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 0 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "CC0805JRNPO9BN101"
-			(at 0 25.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC ID" "C62768"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 19.05 0)
 			(effects
 				(font
@@ -251,8 +233,26 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "CL21C101JBANNNC"
+			(at 0 17.272 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC ID" "C1790"
+			(at 0 11.938 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Package" "0805"
-			(at 0 27.94 0)
+			(at 0 20.574 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -278,5 +278,6 @@
 				(hide yes)
 			)
 		)
+		(embedded_fonts no)
 	)
 )

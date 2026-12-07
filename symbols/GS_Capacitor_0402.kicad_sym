@@ -39,7 +39,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121315_CCTC-TCC0402X5R104K160AT_C344189.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1525"
 			(at 0 13.716 0)
 			(effects
 				(font
@@ -48,7 +48,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "100nF 10% Unpolarized Capacitor, 16V Max Voltage, X5R"
+		(property "Description" "100nF 10% Unpolarized Capacitor, 16V Max Voltage, X7R"
 			(at 0 15.748 0)
 			(effects
 				(font
@@ -57,7 +57,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 19.05 0)
 			(effects
 				(font
@@ -66,7 +66,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "TCC0402X5R104K160AT"
+		(property "MPN" "CL05B104KO5NNNC"
 			(at 0 17.272 0)
 			(effects
 				(font
@@ -75,7 +75,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C344189"
+		(property "LCSC ID" "C1525"
 			(at 0 11.938 0)
 			(effects
 				(font
@@ -389,7 +389,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121858_Murata-Electronics-GRM155R60J475ME87D_C76996.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C23733"
 			(at 0 13.716 0)
 			(effects
 				(font
@@ -398,7 +398,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "4.7uF 20% Unpolarized capacitor, 6.3V Max Voltage, X5R"
+		(property "Description" "4.7uF 20% Unpolarized Capacitor, 10V Max Voltage, X5R"
 			(at 0 15.748 0)
 			(effects
 				(font
@@ -407,7 +407,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 19.05 0)
 			(effects
 				(font
@@ -416,7 +416,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "GRM155R60J475ME87D"
+		(property "MPN" "CL05A475MP5NRNC"
 			(at 0 17.272 0)
 			(effects
 				(font
@@ -425,7 +425,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C76996"
+		(property "LCSC ID" "C23733"
 			(at 0 11.938 0)
 			(effects
 				(font

@@ -206,7 +206,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C106245.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1634"
 			(at 0 13.716 0)
 			(effects
 				(font
@@ -215,7 +215,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10pF 5% Unpolarized Capacitor, 50V Max Voltage, NP0"
+		(property "Description" "10pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G"
 			(at 0 15.748 0)
 			(effects
 				(font
@@ -224,7 +224,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 19.05 0)
 			(effects
 				(font
@@ -233,7 +233,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CC0603JRNPO9BN100"
+		(property "MPN" "CL10C100JB8NNNC"
 			(at 0 17.272 0)
 			(effects
 				(font
@@ -242,7 +242,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C106245"
+		(property "LCSC ID" "C1634"
 			(at 0 11.938 0)
 			(effects
 				(font
@@ -721,7 +721,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C14663.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C19666"
 			(at 0 13.716 0)
 			(effects
 				(font
@@ -730,7 +730,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "4.7uF 10% Unpolarized Capacitor, 50V Max Voltage, X7R"
+		(property "Description" "4.7uF 10% Unpolarized Capacitor, 16V Max Voltage, X5R"
 			(at 0 15.748 0)
 			(effects
 				(font
@@ -739,7 +739,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 19.05 0)
 			(effects
 				(font
@@ -748,7 +748,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB104"
+		(property "MPN" "CL10A475KO8NNNC"
 			(at 0 17.272 0)
 			(effects
 				(font
@@ -757,7 +757,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C14663"
+		(property "LCSC ID" "C19666"
 			(at 0 11.938 0)
 			(effects
 				(font
