@@ -844,7 +844,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "ESP32-S3 Development Board"
+		(property "Description" "ESP32-S3 Development Board, JLC Extended"
 			(at 0 48.514 0)
 			(effects
 				(font
@@ -881,6 +881,15 @@
 			)
 		)
 		(property "Field Validation Override" "Breakout board"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
 			(at 0 0 0)
 			(effects
 				(font

@@ -48,7 +48,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "100nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R"
+		(property "Description" "100nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic"
 			(at 0 15.748 0)
 			(effects
 				(font
@@ -103,6 +103,15 @@
 			)
 		)
 		(property "ki_fp_filters" "C_0805* *0805*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
 			(at 0 0 0)
 			(effects
 				(font
@@ -215,7 +224,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "100pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G"
+		(property "Description" "100pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Basic"
 			(at 0 15.748 0)
 			(effects
 				(font
@@ -279,5 +288,14 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Basic"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 )

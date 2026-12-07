@@ -54,7 +54,7 @@
 				)
 			)
 		)
-		(property "Description" "Connector Header 2 position 2.5mm Pitch 3A Right Angle"
+		(property "Description" "Connector Header 2 position 2.5mm Pitch 3A Right Angle, JLC Extended"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -129,6 +129,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "S2B-XH-A-1_1_1"
@@ -256,7 +265,7 @@
 				)
 			)
 		)
-		(property "Description" "Connector Header 3 position 2.5mm Pitch 3A Right Angle"
+		(property "Description" "Connector Header 3 position 2.5mm Pitch 3A Right Angle, JLC Extended"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -331,6 +340,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "S3B-XH-A-1_1_1"
@@ -487,7 +505,7 @@
 				)
 			)
 		)
-		(property "Description" "Connector Header 4 position 2.5mm Pitch 3A Right Angle"
+		(property "Description" "Connector Header 4 position 2.5mm Pitch 3A Right Angle, JLC Extended"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -562,6 +580,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "S4B-XH-A-1_1_1"
@@ -747,7 +774,7 @@
 				)
 			)
 		)
-		(property "Description" "Connector Header 6 position 2.5mm Pitch 3A Right Angle"
+		(property "Description" "Connector Header 6 position 2.5mm Pitch 3A Right Angle, JLC Extended"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -822,6 +849,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "S6B-XH-A-1_1_1"
@@ -1278,7 +1314,7 @@
 				)
 			)
 		)
-		(property "Description" "USB Type-C receptacle, power only, 6 contacts, SMD right angle"
+		(property "Description" "USB Type-C receptacle, power only, 6 contacts, SMD right angle, JLC Extended"
 			(at 0 -40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1364,6 +1400,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "USB_C_Socket_PowerOnly_0_1"
@@ -1752,7 +1797,7 @@
 				)
 			)
 		)
-		(property "Description" "USB Type-C receptacle, USB 3.2, 24 contacts, SMD right angle"
+		(property "Description" "USB Type-C receptacle, USB 3.2, 24 contacts, SMD right angle, JLC Extended"
 			(at 0.508 53.594 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1838,6 +1883,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "USB_C_Socket_SS_0_0"
@@ -2732,7 +2786,7 @@
 				)
 			)
 		)
-		(property "Description" "USB Type-C receptacle, USB 2.0, 16 contacts, SMD right angle"
+		(property "Description" "USB Type-C receptacle, USB 2.0, 16 contacts, SMD right angle, JLC Extended"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2818,6 +2872,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "USB_C_Socket_USB2_0_0"
@@ -3497,7 +3560,7 @@
 				)
 			)
 		)
-		(property "Description" "Vertical XT60 Male Connector"
+		(property "Description" "Vertical XT60 Male Connector, JLC Extended"
 			(at 0 -20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3583,6 +3646,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "XT60_M_1_1"
@@ -3686,7 +3758,7 @@
 				)
 			)
 		)
-		(property "Description" "Horizontal XT60 Male Connector"
+		(property "Description" "Horizontal XT60 Male Connector, JLC Extended"
 			(at 0 -20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3772,6 +3844,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "XT60_M_Horizontal_1_1"

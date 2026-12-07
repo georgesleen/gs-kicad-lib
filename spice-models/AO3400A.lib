@@ -1,0 +1,38 @@
+* Datasheet-calibrated ngspice VDMOS model for Alpha & Omega AO3400A
+* 30V, 5.7A, 26.5mOhm max (18mOhm typ @ 10V), SOT-23 N-Channel Logic-Level MOSFET
+* Calibrated to AOS AO3400A Rev 3.1 datasheet (TJ = 25 C typical specs):
+*   - BVDSS     = 30 V
+*   - VGS(th)   = 1.05 V typ (0.65-1.45 V) @ ID = 250 uA
+*   - RDS(on)   = 18 mOhm typ @ VGS = 10 V, ID = 5.7 A
+*   - RDS(on)   = 19 mOhm typ @ VGS = 4.5 V, ID = 5 A
+*   - RDS(on)   = 24 mOhm typ @ VGS = 2.5 V, ID = 3 A
+*   - Ciss = 630 pF, Coss = 75 pF, Crss = 50 pF @ VDS = 15 V, Rg = 3.0 Ohm
+*   - Body diode VSD = 0.70 V typ @ IS = 1 A
+*
+* Pin order matches GS_SO:SOT-23:
+*   1=G  2=S  3=D
+.SUBCKT AO3400A 1 2 3
+M1 3 1 2 AO3400A_VDMOS
+
+.MODEL AO3400A_VDMOS VDMOS
++ VTO=1.42
++ KP=85
++ THETA=0.05
++ LAMBDA=0.02
++ RD=10.0m
++ RS=6.0m
++ RG=3.0
++ CGS=580p
++ CGDMAX=250p
++ CGDMIN=45p
++ A=0.5
++ CJO=110p
++ M=0.45
++ VJ=0.8
++ IS=2e-11
++ N=1.08
++ RB=20m
++ TT=15n
++ BV=30
++ IBV=250u
+.ENDS AO3400A

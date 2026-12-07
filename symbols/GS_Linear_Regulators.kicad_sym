@@ -50,7 +50,7 @@
 				)
 			)
 		)
-		(property "Description" "Adjustable Linear Regulator, 2.5V - 6V Input Voltage Range, 300mA Max Current, 170mV @ 300mA Dropout Voltage"
+		(property "Description" "Adjustable Linear Regulator, 2.5V - 6V Input Voltage Range, 300mA Max Current, 170mV @ 300mA Dropout Voltage, JLC Extended"
 			(at 0 16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -114,6 +114,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "AP2127K-ADJTRG1_0_1"
@@ -271,7 +280,7 @@
 				)
 			)
 		)
-		(property "Description" "Adjustable Negative LDO, -1.2V - -37V Output Voltage, 1.5A Max Current"
+		(property "Description" "Adjustable Negative LDO, -1.2V - -37V Output Voltage, 1.5A Max Current, JLC Extended"
 			(at 0 12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -346,6 +355,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "LM337IMPX-TP_0_1"

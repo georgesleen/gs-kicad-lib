@@ -40,7 +40,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Infrared Remote Receiver (IRM) 38kHz"
+		(property "Description" "Infrared Remote Receiver (IRM) 38kHz, JLC Extended"
 			(at -0.254 14.478 0)
 			(effects
 				(font
@@ -95,6 +95,15 @@
 			)
 		)
 		(property "ki_fp_filters" "IRM-V8*M3-C-TR1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
 			(at 0 0 0)
 			(effects
 				(font
@@ -491,7 +500,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Light emitting diode"
+		(property "Description" "Light emitting diode, JLC Extended"
 			(at 0 13.462 0)
 			(effects
 				(font
@@ -555,6 +564,15 @@
 			)
 		)
 		(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
 			(at 0 0 0)
 			(effects
 				(font
@@ -710,7 +728,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "IR Light emitting diode"
+		(property "Description" "IR Light emitting diode, JLC Extended"
 			(at 0 15.748 0)
 			(effects
 				(font
@@ -774,6 +792,15 @@
 			)
 		)
 		(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1348,7 +1375,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Light emitting diode"
+		(property "Description" "Light emitting diode, JLC Extended"
 			(at 0 13.462 0)
 			(effects
 				(font
@@ -1403,6 +1430,15 @@
 			)
 		)
 		(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
 			(at 0 0 0)
 			(effects
 				(font

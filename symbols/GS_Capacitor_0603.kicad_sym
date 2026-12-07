@@ -48,7 +48,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "100nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R"
+		(property "Description" "100nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic"
 			(at 0 15.748 0)
 			(effects
 				(font
@@ -103,6 +103,15 @@
 			)
 		)
 		(property "ki_fp_filters" "C_0603_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
 			(at 0 0 0)
 			(effects
 				(font
@@ -215,7 +224,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G"
+		(property "Description" "10pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Basic"
 			(at 0 15.748 0)
 			(effects
 				(font
@@ -279,6 +288,15 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Basic"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(symbol "C_0603_10uF"
 		(extends "C_0603_100nF")
@@ -318,7 +336,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10uF 10% Unpolarized Capacitor, 25V Max Voltage, X5R"
+		(property "Description" "10uF 10% Unpolarized Capacitor, 25V Max Voltage, X5R, JLC Basic"
 			(at 0 15.748 0)
 			(effects
 				(font
@@ -382,6 +400,15 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Basic"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(symbol "C_0603_1uF"
 		(extends "C_0603_100nF")
@@ -421,7 +448,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "1uF 10% Unpolarized Capacitor, 50V Max Voltage, X5R"
+		(property "Description" "1uF 10% Unpolarized Capacitor, 50V Max Voltage, X5R, JLC Basic"
 			(at 0 15.748 0)
 			(effects
 				(font
@@ -485,6 +512,15 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Basic"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(symbol "C_0603_22uF"
 		(extends "C_0603_100nF")
@@ -524,7 +560,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "22uF 20% Unpolarized Capacitor, 25V Max Voltage, X5S"
+		(property "Description" "22uF 20% Unpolarized Capacitor, 25V Max Voltage, X5S, JLC Extended"
 			(at 0 15.748 0)
 			(effects
 				(font
@@ -588,6 +624,15 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(symbol "C_0603_4.7nF"
 		(extends "C_0603_100nF")
@@ -627,7 +672,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "4.7nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R"
+		(property "Description" "4.7nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Extended"
 			(at 0 15.748 0)
 			(effects
 				(font
@@ -691,6 +736,15 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(symbol "C_0603_4.7uF"
 		(extends "C_0603_100nF")
@@ -730,7 +784,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "4.7uF 10% Unpolarized Capacitor, 16V Max Voltage, X5R"
+		(property "Description" "4.7uF 10% Unpolarized Capacitor, 16V Max Voltage, X5R, JLC Basic"
 			(at 0 15.748 0)
 			(effects
 				(font
@@ -794,6 +848,15 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Basic"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(symbol "C_0603_47nF"
 		(extends "C_0603_100nF")
@@ -833,7 +896,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R"
+		(property "Description" "47nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic"
 			(at 0 15.748 0)
 			(effects
 				(font
@@ -897,6 +960,15 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Basic"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(symbol "C_0603_3.3nF"
 		(extends "C_0603_100nF")
@@ -936,7 +1008,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "3.3nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R"
+		(property "Description" "3.3nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic"
 			(at 0 15.748 0)
 			(effects
 				(font
@@ -1000,6 +1072,15 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Basic"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(symbol "C_0603_1.6nF"
 		(extends "C_0603_100nF")
@@ -1039,7 +1120,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "1.6nF 5% Unpolarized Capacitor, 50V Max Voltage, C0G"
+		(property "Description" "1.6nF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Extended"
 			(at 0 15.748 0)
 			(effects
 				(font
@@ -1103,6 +1184,15 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(symbol "C_0603_22nF"
 		(extends "C_0603_100nF")
@@ -1142,7 +1232,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "22nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R"
+		(property "Description" "22nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic"
 			(at 0 15.748 0)
 			(effects
 				(font
@@ -1206,5 +1296,14 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Basic"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 )

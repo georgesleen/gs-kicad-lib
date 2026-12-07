@@ -46,7 +46,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Four pin crystal, GND on pins 2 and 4, 12MHz Frequency, 12pF Load Capacitance, 10ppm Normal Termperature Frequency Tolerance, 50ppm Frequency Stability"
+		(property "Description" "Four pin crystal, GND on pins 2 and 4, 12MHz Frequency, 12pF Load Capacitance, 10ppm Normal Termperature Frequency Tolerance, 50ppm Frequency Stability, JLC Extended"
 			(at -0.254 9.652 0)
 			(effects
 				(font
@@ -101,6 +101,15 @@
 			)
 		)
 		(property "ki_fp_filters" "Crystal*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
 			(at 0 0 0)
 			(effects
 				(font

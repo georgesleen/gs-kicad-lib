@@ -33,7 +33,7 @@
 | [GS_Resistor_THT](#gs-resistor-tht) | 1 |
 | [GS_Switches](#gs-switches) | 3 |
 | [GS_Switching_Regulators](#gs-switching-regulators) | 6 |
-| [GS_Transistors](#gs-transistors) | 6 |
+| [GS_Transistors](#gs-transistors) | 7 |
 | [GS_Virtual](#gs-virtual) | 4 |
 
 ## GS_Acoustic
@@ -42,28 +42,28 @@
 
 ## GS_Capacitor_0402
 
-- **C_0402_100nF** — 100nF 10% Unpolarized Capacitor, 16V Max Voltage, X7R
-- **C_0402_14pF** — 14pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G
-- **C_0402_4.7uF** — 4.7uF 20% Unpolarized Capacitor, 10V Max Voltage, X5R
+- **C_0402_100nF** — 100nF 10% Unpolarized Capacitor, 16V Max Voltage, X7R, JLC Basic
+- **C_0402_14pF** — 14pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Extended
+- **C_0402_4.7uF** — 4.7uF 20% Unpolarized Capacitor, 10V Max Voltage, X5R, JLC Basic
 
 ## GS_Capacitor_0603
 
-- **C_0603_100nF** — 100nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R
-- **C_0603_10pF** — 10pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G
-- **C_0603_10uF** — 10uF 10% Unpolarized Capacitor, 25V Max Voltage, X5R
-- **C_0603_1uF** — 1uF 10% Unpolarized Capacitor, 50V Max Voltage, X5R
-- **C_0603_22uF** — 22uF 20% Unpolarized Capacitor, 25V Max Voltage, X5S
-- **C_0603_4.7nF** — 4.7nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R
-- **C_0603_4.7uF** — 4.7uF 10% Unpolarized Capacitor, 16V Max Voltage, X5R
-- **C_0603_47nF** — 47nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R
-- **C_0603_3.3nF** — 3.3nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R
-- **C_0603_1.6nF** — 1.6nF 5% Unpolarized Capacitor, 50V Max Voltage, C0G
-- **C_0603_22nF** — 22nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R
+- **C_0603_100nF** — 100nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic
+- **C_0603_10pF** — 10pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Basic
+- **C_0603_10uF** — 10uF 10% Unpolarized Capacitor, 25V Max Voltage, X5R, JLC Basic
+- **C_0603_1uF** — 1uF 10% Unpolarized Capacitor, 50V Max Voltage, X5R, JLC Basic
+- **C_0603_22uF** — 22uF 20% Unpolarized Capacitor, 25V Max Voltage, X5S, JLC Extended
+- **C_0603_4.7nF** — 4.7nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Extended
+- **C_0603_4.7uF** — 4.7uF 10% Unpolarized Capacitor, 16V Max Voltage, X5R, JLC Basic
+- **C_0603_47nF** — 47nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic
+- **C_0603_3.3nF** — 3.3nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic
+- **C_0603_1.6nF** — 1.6nF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Extended
+- **C_0603_22nF** — 22nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic
 
 ## GS_Capacitor_0805
 
-- **C_0805_100nF** — 100nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R
-- **C_0805_100pF** — 100pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G
+- **C_0805_100nF** — 100nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic
+- **C_0805_100pF** — 100pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Basic
 
 ## GS_Capacitor_THT
 
@@ -76,32 +76,32 @@
 
 ## GS_Connectors
 
-- **S2B-XH-A-1** — Connector Header 2 position 2.5mm Pitch 3A Right Angle
-- **S3B-XH-A-1** — Connector Header 3 position 2.5mm Pitch 3A Right Angle
-- **S4B-XH-A-1** — Connector Header 4 position 2.5mm Pitch 3A Right Angle
-- **S6B-XH-A-1** — Connector Header 6 position 2.5mm Pitch 3A Right Angle
+- **S2B-XH-A-1** — Connector Header 2 position 2.5mm Pitch 3A Right Angle, JLC Extended
+- **S3B-XH-A-1** — Connector Header 3 position 2.5mm Pitch 3A Right Angle, JLC Extended
+- **S4B-XH-A-1** — Connector Header 4 position 2.5mm Pitch 3A Right Angle, JLC Extended
+- **S6B-XH-A-1** — Connector Header 6 position 2.5mm Pitch 3A Right Angle, JLC Extended
 - **Screw_Terminal_01x02_2.54mm_Xinya** — Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)
-- **USB_C_Socket_PowerOnly** — USB Type-C receptacle, power only, 6 contacts, SMD right angle
-- **USB_C_Socket_SS** — USB Type-C receptacle, USB 3.2, 24 contacts, SMD right angle
-- **USB_C_Socket_USB2** — USB Type-C receptacle, USB 2.0, 16 contacts, SMD right angle
-- **XT60_M** — Vertical XT60 Male Connector
-- **XT60_M_Horizontal** — Horizontal XT60 Male Connector
+- **USB_C_Socket_PowerOnly** — USB Type-C receptacle, power only, 6 contacts, SMD right angle, JLC Extended
+- **USB_C_Socket_SS** — USB Type-C receptacle, USB 3.2, 24 contacts, SMD right angle, JLC Extended
+- **USB_C_Socket_USB2** — USB Type-C receptacle, USB 2.0, 16 contacts, SMD right angle, JLC Extended
+- **XT60_M** — Vertical XT60 Male Connector, JLC Extended
+- **XT60_M_Horizontal** — Horizontal XT60 Male Connector, JLC Extended
 
 ## GS_Development_Boards
 
 - **ESP32-PICO-KIT-1** — ESP32 development board
-- **ESP32S3-R8N8-LCKFB** — ESP32-S3 Development Board
+- **ESP32S3-R8N8-LCKFB** — ESP32-S3 Development Board, JLC Extended
 - **SSD1306_Breakout** — 0.96 inch OLED display
 
 ## GS_Diodes
 
-- **D_Schottky_580mV_1A** — Schottky diode, 40V Vr, 1A If, 580mV Vf at 0.2A, 50uA Ir, SOD-123
-- **D_Zener_6.2V_150mW** — 6.2V, 150mW, Zener diode
-- **D_Schottky_550mV_3A** — Schottky Diode, 550mV Forward Drop at 3A, 40V Max Voltage, 3A Max Current, 500uA Reverse Leakage at 40V
+- **D_Schottky_580mV_1A** — Schottky diode, 40V Vr, 1A If, 580mV Vf at 0.2A, 50uA Ir, SOD-123, JLC Extended
+- **D_Zener_6.2V_150mW** — 6.2V, 150mW, Zener diode, JLC Extended
+- **D_Schottky_550mV_3A** — Schottky Diode, 550mV Forward Drop at 3A, 40V Max Voltage, 3A Max Current, 500uA Reverse Leakage at 40V, JLC Basic
 
 ## GS_EEPROM
 
-- **W25Q128JVSIQ** — 128Mbit QSPI Serial EEPROM, SOIC-8
+- **W25Q128JVSIQ** — 128Mbit QSPI Serial EEPROM, SOIC-8, JLC Basic
 
 ## GS_Gate_Drivers
 
@@ -109,14 +109,14 @@
 
 ## GS_H_Bridges
 
-- **DRV8876PWPR** — H-Bridge wih Integrated Current Sense and Regulation, 4.5V - 37V Input Voltage Range, 6A Max Current
+- **DRV8876PWPR** — H-Bridge wih Integrated Current Sense and Regulation, 4.5V - 37V Input Voltage Range, 6A Max Current, JLC Extended
 
 ## GS_IC
 
-- **CAP1188** — 8 channel capacitive touch sensor and 8 channel LED driver
+- **CAP1188** — 8 channel capacitive touch sensor and 8 channel LED driver, JLC Extended
 - **LM555** — Precision Timers, 555 compatible,  PDIP-8
 - **TLC59116** — LED Driver 17V I2C 16 120mA 3V~5.5V TSSOP-28
-- **USBLC6-2P6** — Very low capacitance ESD protection diode, 2 data-line, SOT-666
+- **USBLC6-2P6** — Very low capacitance ESD protection diode, 2 data-line, SOT-666, JLC Extended
 
 ## GS_IMU
 
@@ -125,36 +125,36 @@
 
 ## GS_Inductors
 
-- **FB_0805_120R** — Ferrite bead
-- **L_1008_2.2uH** — Inductor, 2.15A Rated Current, 2.2uH 20%, 3A Saturation Current, 100mR DC Resistance
-- **L_12x12mm_27uH** — Inductor, 4A Rated Current, 27uH 20%, 4A Saturation Current, 46mR DC Resistance
-- **FB_0603_120R** — Ferrite bead
+- **FB_0805_120R** — Ferrite bead, JLC Extended
+- **L_1008_2.2uH** — Inductor, 2.15A Rated Current, 2.2uH 20%, 3A Saturation Current, 100mR DC Resistance, JLC Extended
+- **L_12x12mm_27uH** — Inductor, 4A Rated Current, 27uH 20%, 4A Saturation Current, 46mR DC Resistance, JLC Extended
+- **FB_0603_120R** — Ferrite bead, JLC Extended
 
 ## GS_LED_Drivers
 
-- **IS31FL3729** — LED Driver 400kHz~1MHz PWM 16 35mA 2.7V~5.5V QFN-32-EP(4x4)
+- **IS31FL3729** — LED Driver 400kHz~1MHz PWM 16 35mA 2.7V~5.5V QFN-32-EP(4x4), JLC Extended
 
 ## GS_Linear_Regulators
 
-- **AP2127K-ADJTRG1** — Adjustable Linear Regulator, 2.5V - 6V Input Voltage Range, 300mA Max Current, 170mV @ 300mA Dropout Voltage
-- **LM337IMPX-TP** — Adjustable Negative LDO, -1.2V - -37V Output Voltage, 1.5A Max Current
+- **AP2127K-ADJTRG1** — Adjustable Linear Regulator, 2.5V - 6V Input Voltage Range, 300mA Max Current, 170mV @ 300mA Dropout Voltage, JLC Extended
+- **LM337IMPX-TP** — Adjustable Negative LDO, -1.2V - -37V Output Voltage, 1.5A Max Current, JLC Extended
 
 ## GS_MCU
 
-- **RP2040** — Dual-core Arm Cortex-M0+ microcontroller, 264kB SRAM, 30 GPIO, USB 1.1, QFN-56
-- **RP2354A** — Dual-core Arm Cortex-M33 / RISC-V Hazard3 microcontroller, 520kB SRAM, 2MB embedded flash, 30 GPIO, USB 1.1, QFN-60
+- **RP2040** — Dual-core Arm Cortex-M0+ microcontroller, 264kB SRAM, 30 GPIO, USB 1.1, QFN-56, JLC Extended
+- **RP2354A** — Dual-core Arm Cortex-M33 / RISC-V Hazard3 microcontroller, 520kB SRAM, 2MB embedded flash, 30 GPIO, USB 1.1, QFN-60, JLC Extended
 
 ## GS_Optoelectronic
 
-- **IRM-V838M3-C_TR1** — Infrared Remote Receiver (IRM) 38kHz
-- **LED_0402_Green** — Light emitting diode
-- **LED_2.7x3mm_IR_Horizontal** — IR Light emitting diode
+- **IRM-V838M3-C_TR1** — Infrared Remote Receiver (IRM) 38kHz, JLC Extended
+- **LED_0402_Green** — Light emitting diode, JLC Extended
+- **LED_2.7x3mm_IR_Horizontal** — IR Light emitting diode, JLC Extended
 - **MCT6** — DC Optocoupler, DIP-8
-- **LED_0402_Red** — Light emitting diode
+- **LED_0402_Red** — Light emitting diode, JLC Extended
 
 ## GS_Oscillators
 
-- **Crystal_3225_12MHz** — Four pin crystal, GND on pins 2 and 4, 12MHz Frequency, 12pF Load Capacitance, 10ppm Normal Termperature Frequency Tolerance, 50ppm Frequency Stability
+- **Crystal_3225_12MHz** — Four pin crystal, GND on pins 2 and 4, 12MHz Frequency, 12pF Load Capacitance, 10ppm Normal Termperature Frequency Tolerance, 50ppm Frequency Stability, JLC Extended
 
 ## GS_PMIC
 
@@ -172,37 +172,37 @@
 
 ## GS_Protection_Circuitry
 
-- **TPS259470ARPWR** — eFuse with reverse blocking, 2.7V-23V, 5.5A, adjustable UVLO/OVLO/current limit, VQFN-10
+- **TPS259470ARPWR** — eFuse with reverse blocking, 2.7V-23V, 5.5A, adjustable UVLO/OVLO/current limit, VQFN-10, JLC Extended
 
 ## GS_Resistor_0402
 
-- **R_0402_1k** — 1k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
-- **R_0402_1.5k** — 1.5k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
-- **R_0402_100k** — 100k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
-- **R_0402_10k** — 10k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
-- **R_0402_330R** — 330R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
-- **R_0402_5.1k** — 5.1k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
+- **R_0402_1k** — 1k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic
+- **R_0402_1.5k** — 1.5k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic
+- **R_0402_100k** — 100k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic
+- **R_0402_10k** — 10k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic
+- **R_0402_330R** — 330R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic
+- **R_0402_5.1k** — 5.1k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic
 
 ## GS_Resistor_0603
 
-- **R_0603_5.1k** — 5.1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
-- **R_0603_1.47M** — 1.47M 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
-- **R_0603_1.69k** — 1.69k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
-- **R_0603_100k** — 100k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
-- **R_0603_10k** — 10k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
-- **R_0603_150k** — 150k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
-- **R_0603_1M** — 1M 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
-- **R_0603_78.7k** — 78.7k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
-- **R_0603_86.6k** — 86.6k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
-- **R_0603_243k** — 243k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
-- **R_0603_1k** — 1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
-- **R_0603_51k** — 51k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
-- **R_0603_10R** — 10R 1% Resistor, 100mW Max Power, 75V Max Voltage, 400ppm
+- **R_0603_5.1k** — 5.1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
+- **R_0603_1.47M** — 1.47M 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Extended
+- **R_0603_1.69k** — 1.69k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Extended
+- **R_0603_100k** — 100k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
+- **R_0603_10k** — 10k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
+- **R_0603_150k** — 150k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
+- **R_0603_1M** — 1M 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
+- **R_0603_78.7k** — 78.7k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Extended
+- **R_0603_86.6k** — 86.6k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Extended
+- **R_0603_243k** — 243k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Extended
+- **R_0603_1k** — 1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
+- **R_0603_51k** — 51k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
+- **R_0603_10R** — 10R 1% Resistor, 100mW Max Power, 75V Max Voltage, 400ppm, JLC Basic
 
 ## GS_Resistor_0805
 
-- **R_0805_1k** — 1k 1% Resistor, 125mW Max Power, 150V Max Voltage, 100ppm
-- **R_0805_10k** — 10k 1% Resistor, 125mW Max Power, 150V Max Voltage, 100ppm
+- **R_0805_1k** — 1k 1% Resistor, 125mW Max Power, 150V Max Voltage, 100ppm, JLC Basic
+- **R_0805_10k** — 10k 1% Resistor, 125mW Max Power, 150V Max Voltage, 100ppm, JLC Basic
 
 ## GS_Resistor_THT
 
@@ -210,27 +210,28 @@
 
 ## GS_Switches
 
-- **SW_Push_B3U-1000P** — Push button switch, generic, two pins
-- **SW_SPDT_MSK12CO2** — Switch, single pole double throw
+- **SW_Push_B3U-1000P** — Push button switch, generic, two pins, JLC Extended
+- **SW_SPDT_MSK12CO2** — Switch, single pole double throw, JLC Extended
 - **SW_SPDT_XKB_WK1-X-TIAIHUA** — Limit switch, single pole double throw, Tiaihua
 
 ## GS_Switching_Regulators
 
-- **AP63203WU-7** — 1.1MHz switching buck regulator, 2A 3.3V output voltage, 3.8V~32V input voltage
-- **AP63301WU-7** — 500kHz Adjustable Buck Converter, 3A Max Current, 3.8V-32V Input Voltage
+- **AP63203WU-7** — 1.1MHz switching buck regulator, 2A 3.3V output voltage, 3.8V~32V input voltage, JLC Extended
+- **AP63301WU-7** — 500kHz Adjustable Buck Converter, 3A Max Current, 3.8V-32V Input Voltage, JLC Extended
 - **LM2596_Breakout** — 12V 3A Step-Down Voltage Regulator, TO-263
-- **TPS54360DDAR** — 2.5MHz Adjustable Buck Converter, 4.5V-60V Input Voltage, 3.5A Max Current
-- **TPS55340PWPR** — 1.14MHz Adjustable Boost Converter, 2.9V - 32V Input, 5A Max Current, 2.9V - 38V Output
-- **TPS63700** — 1.38MHz Inverting Buck Boost, 2.7V - 5.5V Input Voltage, -15V - -2V Output Voltage
+- **TPS54360DDAR** — 2.5MHz Adjustable Buck Converter, 4.5V-60V Input Voltage, 3.5A Max Current, JLC Extended
+- **TPS55340PWPR** — 1.14MHz Adjustable Boost Converter, 2.9V - 32V Input, 5A Max Current, 2.9V - 38V Output, JLC Extended
+- **TPS63700** — 1.38MHz Inverting Buck Boost, 2.7V - 5.5V Input Voltage, -15V - -2V Output Voltage, JLC Extended
 
 ## GS_Transistors
 
 - **BJT_NPN_40V_200mA** — NPN bipolar junction transistor
 - **MOSFET_N-Ch_60V_0.23A_7500mR_2.5Vth** — N-Channel MOSFET, 60V Vds, 0.23A Id, 7.5R Rds(on), 2.5V Vth, TO-92
-- **MOSFET_N-Ch_55V_49A_17.5mR_4Vth** — N-Channel MOSFET, 55V Vds, 49A Id, 17.5mR Rds(on), 4V Vth, TO-220AB
-- **MOSFET_P-Ch_-20V_4.8A_37mR_-1.2Vth** — P-Channel MOSFET, -20V Vds, -4.8A Id, 37mR Rds(on), -1.2V Vth, SOT-23
-- **MOSFET_P-Ch_-30V_2A_80mR_-2Vth** — P-Channel MOSFET, -30V Vds, -2A Id, 80mR Rds(on), -2V Vth, SOT-23
-- **MOSFET_N-Ch_40V_200A_1.4mR_2Vth** — N-Channel MOSFET, 40V Vds, 200A Id, 1.4mR Rds(on), 2V Vth, DFN5x6 (SO-8FL)
+- **MOSFET_N-Ch_55V_49A_17.5mR_4Vth** — N-Channel MOSFET, 55V Vds, 49A Id, 17.5mR Rds(on), 4V Vth, TO-220AB, JLC Extended
+- **MOSFET_P-Ch_-20V_4.8A_37mR_-1.2Vth** — P-Channel MOSFET, -20V Vds, -4.8A Id, 37mR Rds(on), -1.2V Vth, SOT-23, JLC Extended
+- **MOSFET_P-Ch_-30V_2A_80mR_-2Vth** — P-Channel MOSFET, -30V Vds, -2A Id, 80mR Rds(on), -2V Vth, SOT-23, JLC Extended
+- **MOSFET_N-Ch_40V_200A_1.4mR_2Vth** — N-Channel MOSFET, 40V Vds, 200A Id, 1.4mR Rds(on), 2V Vth, DFN5x6 (SO-8FL), JLC Extended
+- **MOSFET_N-Ch_30V_5.7A_26.5mR_1.45Vth** — N-Channel MOSFET, 30V Vds, 5.7A Id, 26.5mR Rds(on), 1.45V Vth, SOT-23, JLC Basic
 
 ## GS_Virtual
 

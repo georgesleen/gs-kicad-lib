@@ -46,7 +46,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "5.1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm"
+		(property "Description" "5.1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
 			(at 0.254 26.924 0)
 			(effects
 				(font
@@ -101,6 +101,15 @@
 			)
 		)
 		(property "ki_fp_filters" "R_0603_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
 			(at 0 0 0)
 			(effects
 				(font
@@ -247,7 +256,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "1.47M 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm"
+		(property "Description" "1.47M 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Extended"
 			(at 0.254 26.924 0)
 			(effects
 				(font
@@ -311,6 +320,15 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(symbol "R_0603_1.69k"
 		(extends "R_0603_5.1k")
@@ -348,7 +366,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "1.69k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm"
+		(property "Description" "1.69k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Extended"
 			(at 0.254 26.924 0)
 			(effects
 				(font
@@ -412,6 +430,15 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(symbol "R_0603_10"
 		(extends "R_0603_5.1k")
@@ -449,7 +476,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10 1% Resistor, 100mW Max Power, 75V Max Voltage, 200ppm"
+		(property "Description" "10 1% Resistor, 100mW Max Power, 75V Max Voltage, 200ppm, JLC Extended"
 			(at 0.254 26.924 0)
 			(effects
 				(font
@@ -513,6 +540,15 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(symbol "R_0603_100k"
 		(extends "R_0603_5.1k")
@@ -550,7 +586,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "100k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm"
+		(property "Description" "100k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
 			(at 0.254 26.924 0)
 			(effects
 				(font
@@ -614,6 +650,15 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Basic"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(symbol "R_0603_10k"
 		(extends "R_0603_5.1k")
@@ -651,7 +696,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm"
+		(property "Description" "10k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
 			(at 0.254 26.924 0)
 			(effects
 				(font
@@ -715,6 +760,15 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Basic"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(symbol "R_0603_150k"
 		(extends "R_0603_5.1k")
@@ -752,7 +806,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "150k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm"
+		(property "Description" "150k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
 			(at 0.254 26.924 0)
 			(effects
 				(font
@@ -816,6 +870,15 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Basic"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(symbol "R_0603_1M"
 		(extends "R_0603_5.1k")
@@ -853,7 +916,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "1M 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm"
+		(property "Description" "1M 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
 			(at 0.254 26.924 0)
 			(effects
 				(font
@@ -917,6 +980,15 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Basic"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(symbol "R_0603_240"
 		(extends "R_0603_5.1k")
@@ -954,7 +1026,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "240 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm"
+		(property "Description" "240 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Extended"
 			(at 0.254 26.924 0)
 			(effects
 				(font
@@ -1018,6 +1090,15 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(symbol "R_0603_78.7k"
 		(extends "R_0603_5.1k")
@@ -1055,7 +1136,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "78.7k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm"
+		(property "Description" "78.7k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Extended"
 			(at 0.254 26.924 0)
 			(effects
 				(font
@@ -1119,6 +1200,15 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(symbol "R_0603_86.6k"
 		(extends "R_0603_5.1k")
@@ -1156,7 +1246,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "86.6k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm"
+		(property "Description" "86.6k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Extended"
 			(at 0.254 26.924 0)
 			(effects
 				(font
@@ -1220,6 +1310,15 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(symbol "R_0603_243k"
 		(extends "R_0603_5.1k")
@@ -1257,7 +1356,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "243k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm"
+		(property "Description" "243k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Extended"
 			(at 0.254 26.924 0)
 			(effects
 				(font
@@ -1321,6 +1420,15 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(symbol "R_0603_1k"
 		(extends "R_0603_5.1k")
@@ -1358,7 +1466,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm"
+		(property "Description" "1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
 			(at 0.254 26.924 0)
 			(effects
 				(font
@@ -1422,6 +1530,15 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Basic"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(symbol "R_0603_51k"
 		(extends "R_0603_5.1k")
@@ -1459,7 +1576,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "51k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm"
+		(property "Description" "51k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
 			(at 0.254 26.924 0)
 			(effects
 				(font
@@ -1523,6 +1640,15 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Basic"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(symbol "R_0603_10R"
 		(extends "R_0603_5.1k")
@@ -1560,7 +1686,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10R 1% Resistor, 100mW Max Power, 75V Max Voltage, 400ppm"
+		(property "Description" "10R 1% Resistor, 100mW Max Power, 75V Max Voltage, 400ppm, JLC Basic"
 			(at 0.254 26.924 0)
 			(effects
 				(font
@@ -1624,5 +1750,14 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Basic"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 )

@@ -46,7 +46,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "1k 1% Resistor, 125mW Max Power, 150V Max Voltage, 100ppm"
+		(property "Description" "1k 1% Resistor, 125mW Max Power, 150V Max Voltage, 100ppm, JLC Basic"
 			(at 0.254 26.924 0)
 			(effects
 				(font
@@ -101,6 +101,15 @@
 			)
 		)
 		(property "ki_fp_filters" "*0805* R_0805*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
 			(at 0 0 0)
 			(effects
 				(font
@@ -247,7 +256,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "100 1% Resistor, 125mW Max Power, 150V Max Voltage, 100ppm"
+		(property "Description" "100 1% Resistor, 125mW Max Power, 150V Max Voltage, 100ppm, JLC Basic"
 			(at 0.254 26.924 0)
 			(effects
 				(font
@@ -310,6 +319,15 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part Class" "Basic"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(symbol "R_0805_10k"
 		(extends "R_0805_1k")
@@ -347,7 +365,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k 1% Resistor, 125mW Max Power, 150V Max Voltage, 100ppm"
+		(property "Description" "10k 1% Resistor, 125mW Max Power, 150V Max Voltage, 100ppm, JLC Basic"
 			(at 0.254 26.924 0)
 			(effects
 				(font
@@ -411,5 +429,14 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Basic"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 )

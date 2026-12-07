@@ -43,7 +43,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "1.1MHz switching buck regulator, 2A 3.3V output voltage, 3.8V~32V input voltage"
+		(property "Description" "1.1MHz switching buck regulator, 2A 3.3V output voltage, 3.8V~32V input voltage, JLC Extended"
 			(at -0.508 19.05 0)
 			(effects
 				(font
@@ -98,6 +98,15 @@
 			)
 		)
 		(property "ki_fp_filters" "TSOT?23*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
 			(at 0 0 0)
 			(effects
 				(font
@@ -269,7 +278,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "500kHz Adjustable Buck Converter, 3A Max Current, 3.8V-32V Input Voltage"
+		(property "Description" "500kHz Adjustable Buck Converter, 3A Max Current, 3.8V-32V Input Voltage, JLC Extended"
 			(at 0 20.32 0)
 			(effects
 				(font
@@ -333,6 +342,15 @@
 			)
 		)
 		(property "ki_fp_filters" "TSOT-23-6*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
 			(at 0 0 0)
 			(effects
 				(font
@@ -662,7 +680,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "2.5MHz Adjustable Buck Converter, 4.5V-60V Input Voltage, 3.5A Max Current"
+		(property "Description" "2.5MHz Adjustable Buck Converter, 4.5V-60V Input Voltage, 3.5A Max Current, JLC Extended"
 			(at 0 30.48 0)
 			(effects
 				(font
@@ -717,6 +735,15 @@
 			)
 		)
 		(property "ki_fp_filters" "SOIC-8-*EP*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
 			(at 0 0 0)
 			(effects
 				(font
@@ -943,7 +970,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "1.14MHz Adjustable Boost Converter, 2.9V - 32V Input, 5A Max Current, 2.9V - 38V Output"
+		(property "Description" "1.14MHz Adjustable Boost Converter, 2.9V - 32V Input, 5A Max Current, 2.9V - 38V Output, JLC Extended"
 			(at 0 26.67 0)
 			(effects
 				(font
@@ -1007,6 +1034,15 @@
 			)
 		)
 		(property "ki_fp_filters" "*HTSSOP-14*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1345,7 +1381,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "1.38MHz Inverting Buck Boost, 2.7V - 5.5V Input Voltage, -15V - -2V Output Voltage"
+		(property "Description" "1.38MHz Inverting Buck Boost, 2.7V - 5.5V Input Voltage, -15V - -2V Output Voltage, JLC Extended"
 			(at 0 41.91 0)
 			(effects
 				(font
@@ -1409,6 +1445,15 @@
 			)
 		)
 		(property "ki_fp_filters" "*SON-10*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
 			(at 0 0 0)
 			(effects
 				(font

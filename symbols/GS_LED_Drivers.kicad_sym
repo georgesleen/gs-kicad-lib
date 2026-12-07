@@ -41,7 +41,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "LED Driver 400kHz~1MHz PWM 16 35mA 2.7V~5.5V QFN-32-EP(4x4)"
+		(property "Description" "LED Driver 400kHz~1MHz PWM 16 35mA 2.7V~5.5V QFN-32-EP(4x4), JLC Extended"
 			(at 0 43.18 0)
 			(effects
 				(font
@@ -96,6 +96,15 @@
 			)
 		)
 		(property "ki_fp_filters" "QFN*1EP*4x4mm*P0.4mm*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
 			(at 0 0 0)
 			(effects
 				(font

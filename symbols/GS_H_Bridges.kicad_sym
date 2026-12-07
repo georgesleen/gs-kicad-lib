@@ -50,7 +50,7 @@
 				)
 			)
 		)
-		(property "Description" "H-Bridge wih Integrated Current Sense and Regulation, 4.5V - 37V Input Voltage Range, 6A Max Current"
+		(property "Description" "H-Bridge wih Integrated Current Sense and Regulation, 4.5V - 37V Input Voltage Range, 6A Max Current, JLC Extended"
 			(at 0 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -114,6 +114,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "DRV8876PWPR_0_1"

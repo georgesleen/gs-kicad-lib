@@ -47,7 +47,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Schottky diode, 40V Vr, 1A If, 580mV Vf at 0.2A, 50uA Ir, SOD-123"
+		(property "Description" "Schottky diode, 40V Vr, 1A If, 580mV Vf at 0.2A, 50uA Ir, SOD-123, JLC Extended"
 			(at 0 17.78 0)
 			(effects
 				(font
@@ -102,6 +102,15 @@
 			)
 		)
 		(property "ki_fp_filters" "*SOD-123*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
 			(at 0 0 0)
 			(effects
 				(font
@@ -233,7 +242,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "6.2V, 150mW, Zener diode"
+		(property "Description" "6.2V, 150mW, Zener diode, JLC Extended"
 			(at 0 7.62 0)
 			(effects
 				(font
@@ -288,6 +297,15 @@
 			)
 		)
 		(property "ki_fp_filters" "D_* *SOD-523"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
 			(at 0 0 0)
 			(effects
 				(font
@@ -410,7 +428,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Schottky Diode, 550mV Forward Drop at 3A, 40V Max Voltage, 3A Max Current, 500uA Reverse Leakage at 40V"
+		(property "Description" "Schottky Diode, 550mV Forward Drop at 3A, 40V Max Voltage, 3A Max Current, 500uA Reverse Leakage at 40V, JLC Basic"
 			(at 0 17.78 0)
 			(effects
 				(font
@@ -474,5 +492,14 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Basic"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 )

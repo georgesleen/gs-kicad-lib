@@ -50,7 +50,7 @@
 				)
 			)
 		)
-		(property "Description" "Dual-core Arm Cortex-M0+ microcontroller, 264kB SRAM, 30 GPIO, USB 1.1, QFN-56"
+		(property "Description" "Dual-core Arm Cortex-M0+ microcontroller, 264kB SRAM, 30 GPIO, USB 1.1, QFN-56, JLC Extended"
 			(at 0 73.914 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -136,6 +136,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "RP2040_0_1"
@@ -1229,7 +1238,7 @@
 				)
 			)
 		)
-		(property "Description" "Dual-core Arm Cortex-M33 / RISC-V Hazard3 microcontroller, 520kB SRAM, 2MB embedded flash, 30 GPIO, USB 1.1, QFN-60"
+		(property "Description" "Dual-core Arm Cortex-M33 / RISC-V Hazard3 microcontroller, 520kB SRAM, 2MB embedded flash, 30 GPIO, USB 1.1, QFN-60, JLC Extended"
 			(at 0 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1293,6 +1302,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "RP2354A_0_1"

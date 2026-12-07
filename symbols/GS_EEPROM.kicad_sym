@@ -42,7 +42,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "128Mbit QSPI Serial EEPROM, SOIC-8"
+		(property "Description" "128Mbit QSPI Serial EEPROM, SOIC-8, JLC Basic"
 			(at 0 30.48 0)
 			(effects
 				(font
@@ -97,6 +97,15 @@
 			)
 		)
 		(property "ki_fp_filters" "SOIC*5.3x5.3mm*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
 			(at 0 0 0)
 			(effects
 				(font

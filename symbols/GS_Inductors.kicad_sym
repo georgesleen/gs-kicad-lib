@@ -46,7 +46,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Ferrite bead"
+		(property "Description" "Ferrite bead, JLC Extended"
 			(at 0 0 0)
 			(effects
 				(font
@@ -101,6 +101,15 @@
 			)
 		)
 		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
 			(at 0 0 0)
 			(effects
 				(font
@@ -232,7 +241,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Inductor, 2.15A Rated Current, 2.2uH 20%, 3A Saturation Current, 100mR DC Resistance"
+		(property "Description" "Inductor, 2.15A Rated Current, 2.2uH 20%, 3A Saturation Current, 100mR DC Resistance, JLC Extended"
 			(at 0 26.67 0)
 			(effects
 				(font
@@ -287,6 +296,15 @@
 			)
 		)
 		(property "ki_fp_filters" "L_1008*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
 			(at 0 0 0)
 			(effects
 				(font
@@ -430,7 +448,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Inductor, 4A Rated Current, 27uH 20%, 4A Saturation Current, 46mR DC Resistance"
+		(property "Description" "Inductor, 4A Rated Current, 27uH 20%, 4A Saturation Current, 46mR DC Resistance, JLC Extended"
 			(at 0 26.67 0)
 			(effects
 				(font
@@ -485,6 +503,15 @@
 			)
 		)
 		(property "ki_fp_filters" "L_12x12mm_H8*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
 			(at 0 0 0)
 			(effects
 				(font
@@ -619,7 +646,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Ferrite bead"
+		(property "Description" "Ferrite bead, JLC Extended"
 			(at 0 12.7 0)
 			(effects
 				(font
@@ -683,5 +710,14 @@
 			)
 		)
 		(embedded_fonts no)
+		(property "JLCPCB Part Class" "Extended"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 )
