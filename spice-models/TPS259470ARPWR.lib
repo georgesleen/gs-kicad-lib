@@ -30,7 +30,7 @@ B_ILIM n_ilim 0 V = min(6.0, max(0.5, 3334.0 * abs(I(V_ILM_REF))))
 B_VIN_OK  n_vin_ok  0 V = 0.5 * (1 + tanh((V(5,8) - 2.7) / 0.1))
 B_UV_OK   n_uv_ok   0 V = 0.5 * (1 + tanh((V(1,8) - 1.20) / 0.02))
 B_OV_OK   n_ov_ok   0 V = 0.5 * (1 - tanh((V(2,8) - 1.20) / 0.02))
-B_REV_OK  n_rev_ok  0 V = 0.5 * (1 + tanh((V(5,6) + 0.015) / 0.02))
+B_REV_OK  n_rev_ok  0 V = 0.5 * (1 + tanh((V(5,6) + 0.0293) / 0.015))
 B_EN      n_en      0 V = V(n_vin_ok) * V(n_uv_ok) * V(n_ov_ok)
 
 * DVDT ramp node: 2uA pull-up when enabled, discharge when disabled
@@ -46,13 +46,13 @@ R_OFF_LEAK 5 6 10Meg
 
 * Open-drain PG (pin 3): pulled low (~50 Ohm) when OUT < 0.9*IN or disabled
 B_PG_OK  n_pg_ok  0 V = V(n_en) * V(n_rev_ok) * 0.5 * (1 + tanh((V(6,8) - 0.9 * V(5,8)) / 0.1))
-B_PG_PD  3 8 I = (1 - V(n_pg_ok)) * V(3,8) / 50.0
+B_PG_PD  3 8 I = 0.5 * (1 - tanh((V(n_pg_ok) - 0.5) / 0.05)) * V(3,8) / 50.0
 R_PG_LK  3 8 10Meg
 
 * Open-drain ~FLT (pin 4): pulled low (~50 Ohm) on OVLO, reverse-blocking, or current limit
 B_IN_CL  n_in_cl  0 V = 0.5 * (1 + tanh((I(V_PASS_SENSE) - 0.95 * V(n_ilim)) / 0.05))
-B_FAULT  n_fault  0 V = min(1.0, (1 - V(n_ov_ok)) + (1 - V(n_rev_ok)) + V(n_in_cl))
-B_FLT_PD 4 8 I = V(n_fault) * V(4,8) / 50.0
+B_FAULT  n_fault  0 V = 1.0 - V(n_ov_ok) * V(n_rev_ok) * (1.0 - V(n_in_cl))
+B_FLT_PD 4 8 I = 0.5 * (1 + tanh((V(n_fault) - 0.5) / 0.05)) * V(4,8) / 50.0
 R_FLT_LK 4 8 10Meg
 
 .ENDS TPS259470ARPWR
