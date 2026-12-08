@@ -8,6 +8,7 @@
 | [GS_Capacitor_0402](#gs-capacitor-0402) | 3 |
 | [GS_Capacitor_0603](#gs-capacitor-0603) | 12 |
 | [GS_Capacitor_0805](#gs-capacitor-0805) | 2 |
+| [GS_Capacitor_1206](#gs-capacitor-1206) | 1 |
 | [GS_Capacitor_THT](#gs-capacitor-tht) | 2 |
 | [GS_Comparators](#gs-comparators) | 1 |
 | [GS_Connectors](#gs-connectors) | 10 |
@@ -65,6 +66,10 @@
 
 - **C_0805_100nF** — 100nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic
 - **C_0805_100pF** — 100pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Basic
+
+## GS_Capacitor_1206
+
+- **C_1206_10uF** — 10uF 10% Unpolarized Capacitor, 50V Max Voltage, X5R, JLC Basic
 
 ## GS_Capacitor_THT
 
