@@ -17,7 +17,7 @@
 * High-Z leakage resistors & tiny pin capacitances for smooth convergence
 R_EN_BIAS     1  8 10Meg
 R_OV_BIAS     2  8 10Meg
-R_DVDT_BIAS   7  8 10Meg
+R_DVDT_BIAS   7  8 1G
 C_DVDT_INT    7  8 100p
 R_ITIMER_BIAS 10 8 10Meg
 
@@ -33,15 +33,16 @@ B_OV_OK   n_ov_ok   0 V = 0.5 * (1 - tanh((V(2,8) - 1.20) / 0.02))
 B_REV_OK  n_rev_ok  0 V = 0.5 * (1 + tanh((V(5,6) + 0.0293) / 0.015))
 B_EN      n_en      0 V = V(n_vin_ok) * V(n_uv_ok) * V(n_ov_ok)
 
-* DVDT ramp node: 2uA pull-up when enabled, discharge when disabled
-B_DVDT_CHG 8 7 I = 2u * V(n_en) * 0.5 * (1 - tanh((V(7,8) - 5.0) / 0.1))
-B_DVDT_DIS 7 8 I = (1 - V(n_en)) * V(7,8) / 100.0
-B_SS n_ss 0 V = 0.5 * (1 + tanh((V(7,8) - 0.5) / 0.1))
+* DVDT soft-start ramp node: 2uA pull-up up to VIN+2V when enabled (dV/dt = 2uA / C_dVdT),
+* discharged to GND when disabled. Pass FET tracks V(DVDT) as a unity-gain slew-rate follower.
+B_DVDT_CHG 8 7 I = 2u * V(n_en) * 0.5 * (1 - tanh((V(7,8) - (V(5,8) + 2.0)) / 0.1))
+B_DVDT_DIS 7 8 I = 0.5 * (1 - tanh((V(n_en) - 0.5) / 0.05)) * V(7,8) / 100.0
+B_VDRIVE n_vdrive 0 V = 0.5 * (V(n_in_s,6) + V(7,6) - sqrt((V(n_in_s,6) - V(7,6))*(V(n_in_s,6) - V(7,6)) + 1e-4))
 
 * Pass FET (IN -> OUT) with 0V current-sense source:
-* R_ON = 28.3 mOhm, smoothly current-limited at I_LIM, blocked when disabled or reverse
+* R_ON = 28.3 mOhm, slew-rate limited by V(DVDT), current-limited at I_LIM, blocked when disabled or reverse
 V_PASS_SENSE 5 n_in_s DC 0
-B_PASS n_in_s 6 I = V(n_en) * V(n_rev_ok) * V(n_ss) * V(n_ilim) * tanh((V(n_in_s,6) / 0.0283) / V(n_ilim))
+B_PASS n_in_s 6 I = V(n_en) * V(n_rev_ok) * V(n_ilim) * tanh((V(n_vdrive) / 0.0283) / V(n_ilim))
 R_OFF_LEAK 5 6 10Meg
 
 * Open-drain PG (pin 3): pulled low (~50 Ohm) when OUT < 0.9*IN or disabled
