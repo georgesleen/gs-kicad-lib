@@ -13,7 +13,7 @@
 | [GS_Comparators](#gs-comparators) | 1 |
 | [GS_Connectors](#gs-connectors) | 10 |
 | [GS_Development_Boards](#gs-development-boards) | 3 |
-| [GS_Diodes](#gs-diodes) | 4 |
+| [GS_Diodes](#gs-diodes) | 5 |
 | [GS_EEPROM](#gs-eeprom) | 1 |
 | [GS_Gate_Drivers](#gs-gate-drivers) | 1 |
 | [GS_H_Bridges](#gs-h-bridges) | 1 |
@@ -31,6 +31,7 @@
 | [GS_Resistor_0402](#gs-resistor-0402) | 6 |
 | [GS_Resistor_0603](#gs-resistor-0603) | 16 |
 | [GS_Resistor_0805](#gs-resistor-0805) | 2 |
+| [GS_Resistor_2512](#gs-resistor-2512) | 1 |
 | [GS_Resistor_THT](#gs-resistor-tht) | 1 |
 | [GS_Switches](#gs-switches) | 3 |
 | [GS_Switching_Regulators](#gs-switching-regulators) | 6 |
@@ -105,6 +106,7 @@
 - **D_Zener_6.2V_150mW** — 6.2V, 150mW, Zener diode, JLC Extended
 - **D_Schottky_550mV_3A** — Schottky Diode, 550mV Forward Drop at 3A, 40V Max Voltage, 3A Max Current, 500uA Reverse Leakage at 40V, JLC Basic
 - **D_Switching_100V_150mA** — Fast switching diode, 100V Vr, 150mA If, 4ns trr, SOD-323, JLC Basic
+- **D_TVS_22V_600W** — Unidirectional TVS diode, 22V VRWM, 24.4-26.9V VBR, 35.5V VC @ 16.9A, 600W (10/1000us), SMB (DO-214AA), JLC Extended
 
 ## GS_EEPROM
 
@@ -217,6 +219,10 @@
 
 - **R_0805_1k** — 1k 1% Resistor, 125mW Max Power, 150V Max Voltage, 100ppm, JLC Basic
 - **R_0805_10k** — 10k 1% Resistor, 125mW Max Power, 150V Max Voltage, 100ppm, JLC Basic
+
+## GS_Resistor_2512
+
+- **R_2512_4.7R** — 4.7R 1% Resistor, 1W Max Power, 200V Max Voltage, 200ppm, JLC Extended
 
 ## GS_Resistor_THT
 

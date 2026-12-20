@@ -1,0 +1,26 @@
+* Datasheet-calibrated ngspice TVS diode model for Littelfuse SMBJ22A
+* 22V VRWM, 24.4V min VBR @ 1mA, 35.5V max VC @ 16.9A (10/1000us), 600W
+* Unidirectional TVS in SMB (DO-214AA) package
+* Typical 25 C characteristics modeled:
+*   - IR < 1 uA @ 22 V (VRWM)
+*   - VBR ~ 24.4 V @ 1 mA
+*   - VC ~ 35.5 V @ 16.9 A (smooth avalanche clamping, Rs ~ 0.63 ohm)
+*   - VF ~ 0.73 V @ 10 mA
+*   - CJ ~ 1000 pF @ 0 V
+*
+* Pin order matches GS_Diodes:D_SMB (and D_TVS_22V_600W symbol):
+*   1=K (Cathode)  2=A (Anode)
+.SUBCKT SMBJ22A 1 2
+D1 2 1 DSMBJ22A
+.MODEL DSMBJ22A D
++ IS=10p
++ N=1.35
++ RS=0.63
++ BV=24.4
++ IBV=1m
++ NBV=1.5
++ CJO=1000p
++ VJ=0.75
++ M=0.35
++ TT=50n
+.ENDS SMBJ22A
