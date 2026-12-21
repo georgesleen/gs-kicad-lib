@@ -1,0 +1,35 @@
+* Behavioral ngspice model for TI TLV3201AIDBVR
+* 40ns, microPOWER, Rail-to-Rail Input, Push-Pull Output Comparator (SOT-23-5)
+* Based on TI TLV3201 datasheet (SBOS561C) typical specifications:
+*   - Supply range: 2.7V to 5.5V, IQ ~ 40 uA
+*   - Rail-to-rail inputs, high-Z input impedance (10 MOhm || 2 pF modeled)
+*   - Internal input hysteresis: ~1.2 mV (+/- 0.6 mV around threshold)
+*   - Propagation delay: ~40 ns (RC pole + sharp output buffer)
+*   - Push-pull output swinging V- to V+ with ~90 Ohm output resistance (~55 mA short-circuit at 5V)
+*
+* Pin order matches GS_Comparators:TLV3201AIDBVR and GS_SO:SOT-23-5:
+*   1=OUT  2=V- (GND)  3=IN+  4=IN-  5=V+ (VCC)
+.SUBCKT TLV3201AIDBVR 1 2 3 4 5
+* High-Z inputs with datasheet common-mode capacitance
+R_INP   3 2 10Meg
+C_INP   3 2 2p
+R_INN   4 2 10Meg
+C_INN   4 2 2p
+R_DIFF  3 4 10Meg
+
+* Supply-valid gate (smoothly enabled above ~2.0 V) and quiescent current (~40 uA)
+B_SUP_OK n_sup_ok 0 V = 0.5 * (1 + tanh((V(5,2) - 2.0) / 0.15))
+B_IQ     5 2 I = 40u * V(n_sup_ok) + V(5,2) / 10Meg
+
+* Comparator gain stage with ~1.2 mV internal hysteresis
+B_CMP n_cmp 0 V = 0.5 * (1 + tanh((V(3,4) + 0.78m * (2 * V(n_del) - 1)) / 0.1m))
+
+* ~40 ns propagation delay pole (R * C * ln(2) = 1k * 58p * 0.693 = 40.2 ns)
+R_DEL n_cmp n_del 1k
+C_DEL n_del 0     58p
+
+* Sharp output buffer (~4-5 ns unloaded rise/fall) driving push-pull rail-to-rail stage
+B_DRV  n_drv  0 V = 0.5 * (1 + tanh((V(n_del) - 0.5) / 0.02))
+B_VOUT n_vout 2 V = V(n_sup_ok) * V(n_drv) * V(5,2)
+R_OUT  n_vout 1 90
+.ENDS TLV3201AIDBVR

@@ -1,0 +1,29 @@
+* Behavioral ngspice model for TI REF3425IDBVR
+* 2.500V +/-0.05%, 6ppm/C, Low-Power Series Voltage Reference (SOT-23-6)
+* Based on TI REF34xx datasheet (SBAS804G) typical specifications:
+*   - Output voltage: 2.500 V (Kelvin-sensed between OUT_S and GND_S)
+*   - Active when V(IN, GND_F) > 2.7 V and V(EN, GND_F) > 1.2 V
+*   - Output impedance: ~0.5 Ohm, smooth +/-10 mA source/sink current clamp
+*   - Quiescent current: ~72 uA active, ~2.5 uA shutdown
+*
+* Pin order matches GS_Linear_Regulators:REF3425IDBVR and GS_SO:SOT-23-6:
+*   1=GND_F  2=GND_S  3=EN  4=IN  5=OUT_S  6=OUT_F
+.SUBCKT REF3425IDBVR 1 2 3 4 5 6
+* Gentle Kelvin ties for DC convergence if sense pins are left unconnected
+R_GND_FS 1 2 100
+R_OUT_FS 6 5 10k
+R_EN_LK  3 1 10Meg
+
+* Supply (> 2.7 V) and Enable (> 1.2 V) smooth activation gates
+B_VIN_OK n_vin_ok 0 V = 0.5 * (1 + tanh((V(4,1) - 2.7) / 0.05))
+B_EN_OK  n_en_ok  0 V = 0.5 * (1 + tanh((V(3,1) - 1.2) / 0.05))
+B_ACT    n_act    0 V = V(n_vin_ok) * V(n_en_ok)
+
+* Quiescent current (~72 uA active, ~2.5 uA shutdown)
+B_IQ 4 1 I = (2.5u + 70u * V(n_act)) * 0.5 * (1 + tanh(V(4,1) / 0.2))
+
+* Regulated 2.500 V output with ~0.5 Ohm output impedance and smooth +/-10 mA clamp
+* Note: 5mV / 10mA = 0.5 Ohm small-signal output resistance
+B_OUT    1 6 I = V(n_act) * (10m * tanh((2.500 - V(5,2)) / 5m) + 1u * (2.500 - V(5,2)))
+R_OUT_LK 6 1 10Meg
+.ENDS REF3425IDBVR

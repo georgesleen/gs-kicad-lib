@@ -10,7 +10,7 @@
 | [GS_Capacitor_0805](#gs-capacitor-0805) | 2 |
 | [GS_Capacitor_1206](#gs-capacitor-1206) | 1 |
 | [GS_Capacitor_THT](#gs-capacitor-tht) | 2 |
-| [GS_Comparators](#gs-comparators) | 1 |
+| [GS_Comparators](#gs-comparators) | 2 |
 | [GS_Connectors](#gs-connectors) | 10 |
 | [GS_Development_Boards](#gs-development-boards) | 3 |
 | [GS_Diodes](#gs-diodes) | 5 |
@@ -29,7 +29,7 @@
 | [GS_Power_Symbols](#gs-power-symbols) | 5 |
 | [GS_Protection_Circuitry](#gs-protection-circuitry) | 1 |
 | [GS_Resistor_0402](#gs-resistor-0402) | 6 |
-| [GS_Resistor_0603](#gs-resistor-0603) | 16 |
+| [GS_Resistor_0603](#gs-resistor-0603) | 18 |
 | [GS_Resistor_0805](#gs-resistor-0805) | 2 |
 | [GS_Resistor_2512](#gs-resistor-2512) | 1 |
 | [GS_Resistor_THT](#gs-resistor-tht) | 1 |
@@ -37,6 +37,7 @@
 | [GS_Switching_Regulators](#gs-switching-regulators) | 6 |
 | [GS_Transistors](#gs-transistors) | 7 |
 | [GS_Virtual](#gs-virtual) | 4 |
+| [GS_Voltage_References](#gs-voltage-references) | 1 |
 
 ## GS_Acoustic
 
@@ -80,6 +81,7 @@
 ## GS_Comparators
 
 - **LM311** — Voltage Comparator, DIP-8/SOIC-8
+- **TLV3201AIDBVR** — 40ns push-pull comparator, 2.7V-5.5V, rail-to-rail input, 40uA Iq, SOT-23-5, JLC Extended
 
 ## GS_Connectors
 
@@ -214,6 +216,8 @@
 - **R_0603_27k** — 27k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
 - **R_0603_470k** — 470k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
 - **R_0603_680R** — 680R 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
+- **R_0603_120k** — 120k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
+- **R_0603_15k** — 15k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
 
 ## GS_Resistor_0805
 
@@ -259,4 +263,8 @@
 - **NetTie_2** — Net tie, 2 pins
 - **SolderJumper_3_Bridged12** — 3-pole Solder Jumper, pins 1+2 closed/bridged
 - **UBC_Sailbot_Logo** — UBC Sailbot Logo
+
+## GS_Voltage_References
+
+- **REF3425IDBVR** — 2.500V precision series voltage reference, ±0.05%, 6ppm/°C, ±10mA, 2.55V-12V, enable, SOT-23-6, JLC Extended
 

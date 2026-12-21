@@ -419,7 +419,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C8678.pdf?lcsc_vid=RFVZXlEAR1FbBl0DQQVdBVQHT1BbBlxWFVdYX1JVR1MxVlNRQ1NdV1RWTlBcVzsOAxUeFF5JWBYZEEoKFBINSQcJGk4%3D"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C8678.pdf"
 			(at 0 15.24 0)
 			(effects
 				(font
@@ -491,7 +491,6 @@
 				(hide yes)
 			)
 		)
-		(embedded_fonts no)
 		(property "JLCPCB Part Class" "Basic"
 			(at 0 0 0)
 			(effects
@@ -501,6 +500,43 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Library" "${GS_SPICE_MODEL_DIR}/SS34.lib"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Name" "SS34"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(embedded_fonts no)
 	)
 	(symbol "D_Switching_100V_150mA"
 		(pin_numbers
