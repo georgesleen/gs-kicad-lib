@@ -1,0 +1,41 @@
+* Behavioral ngspice model for TI INA241A3IDDFR
+* -5V to 110V Common-Mode, Bidirectional, Ultra-Precise Current-Sense Amplifier
+* with Enhanced PWM Rejection (Gain = 50 V/V, BW = 1.1 MHz, SOT-23-8 / DDF)
+* Based on TI INA241x datasheet (SBOSA30D) typical specifications:
+*   - Supply range (VS): 2.7 V to 20 V, IQ ~ 2.5 mA
+*   - Gain: 50.0 V/V (INA241A3)
+*   - Transfer function: VOUT = 0.5 * (V(REF1) + V(REF2)) + 50.0 * (V(IN+) - V(IN-))
+*   - Small-signal -3 dB bandwidth: 1.1 MHz (tau = 144.69 ns -> 1 kOhm * 144.69 pF)
+*   - Smooth rail clamping to [GND + 0.05 V, VS - 0.15 V]
+*   - Input impedance: ~500 kOhm on IN+, IN-, REF1, REF2
+*
+* Pin order matches GS_Amplifiers:INA241A3IDDFR and GS_SOT:TSOT-23-8:
+*   1=IN-  2=GND  3=REF2  4=NC  5=OUT  6=VS  7=REF1  8=IN+
+.SUBCKT INA241A3IDDFR 1 2 3 4 5 6 7 8
+* Realistic input impedances (~500 kOhm) and NC convergence path
+R_INN   1 2 500k
+R_INP   8 2 500k
+R_REF1  7 2 500k
+R_REF2  3 2 500k
+R_NC    4 2 10Meg
+
+* Supply-valid gate (enabled above ~2.3 V) and quiescent current (~2.5 mA typ)
+B_SUP_OK n_sup_ok 0 V = 0.5 * (1 + tanh((V(6,2) - 2.3) / 0.1))
+B_IQ     6 2 I = 2.5m * V(n_sup_ok) + V(6,2) / 10Meg
+
+* Ideal differential gain + split reference mid-point (referenced to GND pin 2)
+B_GAIN n_raw 0 V = 0.5 * (V(7,2) + V(3,2)) + 50.0 * (V(8,1))
+
+* Single-pole 1.1 MHz low-pass response: f_-3dB = 1 / (2*pi*1k*144.686p) = 1.100 MHz
+R_BW n_raw n_bw 1k
+C_BW n_bw  0    144.686p
+
+* Smooth rail limits: V_LO = 0.05 V, V_HI = max(0.05 V, VS - 0.15 V)
+B_VHI   n_vhi   0 V = 0.05 + 0.5 * ((V(6,2) - 0.20) + sqrt((V(6,2) - 0.20)^2 + 1e-4))
+B_CL_HI n_cl_hi 0 V = 0.5 * (V(n_bw) + V(n_vhi) - sqrt((V(n_bw) - V(n_vhi))^2 + 1e-4))
+B_CLAMP n_clamp 0 V = 0.5 * (V(n_cl_hi) + 0.05 + sqrt((V(n_cl_hi) - 0.05)^2 + 1e-4))
+
+* Buffered output stage referenced to GND (pin 2) with low output impedance
+B_VOUT n_vout 2 V = V(n_sup_ok) * V(n_clamp)
+R_OUT  n_vout 5 1
+.ENDS INA241A3IDDFR

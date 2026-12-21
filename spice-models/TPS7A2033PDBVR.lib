@@ -1,0 +1,47 @@
+* Behavioral ngspice model for TI TPS7A2033PDBVR
+* Fixed 3.30V, 300mA Ultra-Low-Noise High-PSRR LDO (SOT-23-5 / DBV)
+* Based on TI TPS7A20 datasheet (SBVS338H) typical specifications:
+*   - Operating VIN: 1.6V to 6.0V (UVLO ~1.35V)
+*   - Fixed output voltage: V_OUT = 3.300V (+/-1.5%)
+*   - Dropout resistance: ~0.40 Ohm (120mV typ / 145mV max @ 300mA)
+*   - Smooth current limit: ~300mA
+*   - Enable threshold: ~0.80V (V_EN_LO <= 0.3V, V_EN_HI >= 0.9V) with
+*     smart 500 kOhm pulldown when disabled
+*   - Automatic 150 Ohm output discharge when disabled
+*   - Quiescent current: 6.5 uA active, 0.07 uA shutdown
+*
+* Pin order matches GS_Linear_Regulators:TPS7A2033PDBVR and GS_SO:SOT-23-5:
+*   1=IN  2=GND  3=EN  4=NC  5=OUT
+.SUBCKT TPS7A2033PDBVR 1 2 3 4 5
+* High-Z conditioning on NC pin
+R_NC_LK 4 2 100Meg
+
+* Supply UVLO (> 1.35V) and Enable (> 0.80V) smooth activation gates
+B_VIN_OK n_vin_ok 0 V = 0.5 * (1 + tanh((V(1,2) - 1.35) / 0.05))
+B_EN_OK  n_en_ok  0 V = 0.5 * (1 + tanh((V(3,2) - 0.80) / 0.05))
+B_ACT    n_act    0 V = V(n_vin_ok) * V(n_en_ok)
+
+* Smart EN pulldown (500 kOhm when disabled, disconnected when enabled)
+B_EN_PD 3 2 I = (1 - V(n_en_ok)) * V(3,2) / 500k + V(3,2) / 100Meg
+
+* Quiescent current (6.5 uA active, 0.07 uA shutdown)
+B_IQ 1 2 I = (0.07u + 6.5u * V(n_act)) * 0.5 * (1 + tanh(V(1,2) / 0.2))
+
+* Regulated pass FET (IN=1 -> OUT=5):
+*   - Fixed V_OUT = 3.300V
+*   - Dropout resistance R_DO = 0.40 Ohm (120mV @ 300mA)
+*   - Smooth current limit at 300mA, blocks reverse current when V(IN) < V(OUT)
+B_IERR n_ierr 0 V = 0.305 * (0.5 + atan((3.300 - V(5,2)) / 1m) / 3.14159265)
+B_VDO  n_vdo  0 V = V(1,5) * 0.5 * (1 + tanh(V(1,5) / 0.02))
+B_IDO  n_ido  0 V = V(n_vdo) / 0.40
+B_IPAS n_ipas 0 V = V(n_ierr) * 0.5 * (1 + tanh((V(n_ido) - V(n_ierr)) / 0.02)) + V(n_ido) * 0.5 * (1 - tanh((V(n_ido) - V(n_ierr)) / 0.02))
+B_PASS 1 5 I = V(n_act) * V(n_ipas)
+
+* Automatic 150 Ohm output discharge when disabled; physical ESD clamp to GND
+B_OUT_DIS 5 2 I = (1 - V(n_act)) * V(5,2) / 150.0
+D_OUT_ESD 2 5 D_ESD
+R_OFF_LK  1 5 10Meg
+R_OUT_LK  5 2 10Meg
+
+.MODEL D_ESD D (IS=1e-12 N=1.0 RS=0.5)
+.ENDS TPS7A2033PDBVR

@@ -1,0 +1,81 @@
+* Behavioral averaged peak current-mode ngspice model for TI TPS54160DGQR
+* 60V, 1.5A Step-Down DC-DC Buck Converter with External COMP (MSOP-10-EP)
+* Based on TI TPS54160 datasheet (SLVSB56C) typical specifications:
+*   - Operating VIN: 3.5V to 60V (internal UVLO ~3.5V operating gate)
+*   - EN threshold: 1.25V with internal pull-up (~2 uA toward 3.3V, float to enable)
+*   - Internal voltage reference: V_REF = 0.800V on VSENSE
+*   - Error amplifier: gm_ea = 97 uS, R_ea = 10 MOhm, C_ea = 6 pF (~2.6 MHz GBW),
+*     source/sink ~ +/-10 uA, COMP clamped to [0.3V, 2.5V]
+*   - Peak current-mode power stage: gm_ps = 6.0 A/V from (V(COMP) - 0.7V)
+*     injecting controlled current into PH, clamped to [0, 2.3A] and limited by VIN
+*   - Open-drain PWRGD: 50 Ohm pull-down outside 92%..109% of V_REF or disabled
+*
+* Suitable for .op, .ac (Type-II loop gain / Bode), and .tran (load step).
+* Does not model cycle-by-cycle switching ripple, sub-harmonic oscillation,
+* or thermal shutdown.
+*
+* Pin order matches GS_Switching_Regulators:TPS54160DGQR and MSOP-10-EP:
+*   1=BOOT  2=VIN  3=EN  4=SS/TR  5=RT/CLK  6=PWRGD
+*   7=VSENSE  8=COMP  9=GND  10=PH  11=EP
+.SUBCKT TPS54160DGQR 1 2 3 4 5 6 7 8 9 10 11
+* Exposed thermal pad tied to GND; high-Z pin bias resistors for convergence
+R_EP_GND    11 9 1m
+R_BOOT_PH    1 10 1Meg
+R_RT_LK      5 9 10Meg
+R_SS_LK      4 9 10Meg
+R_VSENSE_LK  7 9 100Meg
+R_EN_LK      3 9 100Meg
+
+* Supply UVLO (> 3.5V) and Enable (> 1.25V) smooth activation gates
+B_VIN_OK n_vin_ok 0 V = 0.5 * (1 + tanh((V(2,9) - 3.5) / 0.1))
+B_EN_HI  n_en_hi  0 V = 0.5 * (1 + tanh((V(3,9) - 1.25) / 0.02))
+B_ACT    n_act    0 V = V(n_vin_ok) * V(n_en_hi)
+
+* EN internal pull-up (~2 uA nominal toward 3.3V so floating EN enables cleanly)
+B_EN_PU  9 3 I = V(n_vin_ok) * 2.2u * 0.5 * (1 - tanh((V(3,9) - 3.3) / 0.2))
+
+* SS/TR 2 uA internal pull-up (clamped ~1.5V) for DC conditioning
+B_SS_PU  9 4 I = 2u * V(n_act) * 0.5 * (1 - tanh((V(4,9) - 1.5) / 0.1))
+
+* Transconductance error amplifier: V_REF = 0.800V, gm_ea = 97 uS, +/-10 uA slew limit
+* Small-signal gm at V(7,9) = 0.800V is 10u * 9.7 = 97.0 uS
+B_EA      9 8 I = V(n_act) * 10u * tanh(9.7 * (0.800 - V(7,9)))
+R_EA      8 9 10Meg
+C_EA      8 9 6p
+
+* COMP voltage clamps [0.3V, 2.5V] via pn-limited diodes; pull-down when disabled
+V_CHI      n_chi 9 DC 1.90
+D_COMP_HI  8 n_chi D_CLAMP
+B_VCLO     n_clo 9 V = 0.90 * V(n_act)
+D_COMP_LO  n_clo 8 D_CLAMP
+B_COMP_DIS 8 9 I = (1 - V(n_act)) * V(8,9) / 1k
+
+* Averaged peak current-mode power stage:
+*   I_cmd = gm_ps * (V(COMP) - 0.70V) = 6.0 A/V, smoothly clamped to [0, 2.3A]
+*   Headroom limit prevents V(PH) from exceeding V(VIN)
+B_ICMD   n_icmd 0 V = 6.0 * (V(8,9) - 0.70)
+B_IPOS   n_ipos 0 V = V(n_icmd) * 0.5 * (1 + tanh(V(n_icmd) / 0.02))
+B_ICLM   n_iclm 0 V = 2.3 - (2.3 - V(n_ipos)) * 0.5 * (1 + tanh((2.3 - V(n_ipos)) / 0.03))
+B_HEAD   n_head 0 V = 0.5 * (1 + tanh((V(2,9) - V(10,9) - 0.25) / 0.1))
+B_IPH    n_iph  0 V = V(n_act) * V(n_head) * V(n_iclm)
+
+* Inject controlled current into PH (pin 10); physical low-side ESD/catch diode + 10k damping
+B_PH     9 10 I = V(n_iph)
+R_PH_LK  10 9 10k
+D_PH_LO  9 10 D_ESD
+
+* Averaged buck input current drawn from VIN (pin 2): I_Q + (V_PH / V_IN) * I_PH / eta
+B_VPH_OK n_vph_ok 0 V = 0.5 * (1 + tanh(V(10,9) / 0.2))
+B_DUTY   n_duty   0 V = V(n_vph_ok) * V(10,9) / (abs(V(2,9)) + 0.2)
+B_VIN_I  2 9 I = 1.3u * 0.5 * (1 + tanh(V(2,9)/0.2)) + V(n_act) * (116u + 1.05 * V(n_iph) * V(n_duty))
+
+* Open-drain PWRGD (pin 6): active high when 92%..109% of 0.800V (0.736V..0.872V)
+B_PG_LO n_pg_lo 0 V = 0.5 * (1 + tanh((V(7,9) - 0.736) / 0.008))
+B_PG_HI n_pg_hi 0 V = 0.5 * (1 - tanh((V(7,9) - 0.872) / 0.008))
+B_PG_OK n_pg_ok 0 V = V(n_act) * V(n_pg_lo) * V(n_pg_hi)
+B_PWRGD 6 9 I = (1 - V(n_pg_ok)) * V(6,9) / 50.0
+R_PG_LK 6 9 10Meg
+
+.MODEL D_CLAMP D (IS=1e-12 N=1.0 RS=50)
+.MODEL D_ESD   D (IS=1e-12 N=1.0 RS=0.5)
+.ENDS TPS54160DGQR

@@ -4,7 +4,9 @@
 
 | Library | Components |
 |---|---|
+| [GS_ADC](#gs-adc) | 1 |
 | [GS_Acoustic](#gs-acoustic) | 1 |
+| [GS_Amplifiers](#gs-amplifiers) | 1 |
 | [GS_Capacitor_0402](#gs-capacitor-0402) | 3 |
 | [GS_Capacitor_0603](#gs-capacitor-0603) | 12 |
 | [GS_Capacitor_0805](#gs-capacitor-0805) | 2 |
@@ -21,7 +23,7 @@
 | [GS_IMU](#gs-imu) | 2 |
 | [GS_Inductors](#gs-inductors) | 4 |
 | [GS_LED_Drivers](#gs-led-drivers) | 1 |
-| [GS_Linear_Regulators](#gs-linear-regulators) | 2 |
+| [GS_Linear_Regulators](#gs-linear-regulators) | 4 |
 | [GS_MCU](#gs-mcu) | 2 |
 | [GS_Optoelectronic](#gs-optoelectronic) | 9 |
 | [GS_Oscillators](#gs-oscillators) | 1 |
@@ -29,19 +31,27 @@
 | [GS_Power_Symbols](#gs-power-symbols) | 29 |
 | [GS_Protection_Circuitry](#gs-protection-circuitry) | 1 |
 | [GS_Resistor_0402](#gs-resistor-0402) | 6 |
-| [GS_Resistor_0603](#gs-resistor-0603) | 18 |
+| [GS_Resistor_0603](#gs-resistor-0603) | 19 |
 | [GS_Resistor_0805](#gs-resistor-0805) | 2 |
-| [GS_Resistor_2512](#gs-resistor-2512) | 1 |
+| [GS_Resistor_2512](#gs-resistor-2512) | 2 |
 | [GS_Resistor_THT](#gs-resistor-tht) | 1 |
 | [GS_Switches](#gs-switches) | 3 |
-| [GS_Switching_Regulators](#gs-switching-regulators) | 6 |
+| [GS_Switching_Regulators](#gs-switching-regulators) | 7 |
 | [GS_Transistors](#gs-transistors) | 7 |
 | [GS_Virtual](#gs-virtual) | 4 |
 | [GS_Voltage_References](#gs-voltage-references) | 1 |
 
+## GS_ADC
+
+- **CI7476** — 12-bit 800kSPS SAR ADC, SPI, 4.0V-5.25V supply/ref, ADCS7476 pin-compatible, SOT-23-6, JLC Extended
+
 ## GS_Acoustic
 
 - **OWR-1228T-32B** — Speaker, 32 Ohms, 3W Rated Power, 12mm Diameter, 20Hz - 20kHz Frequency Range
+
+## GS_Amplifiers
+
+- **INA241A3IDDFR** — Bidirectional current-sense amplifier, 50V/V, 1.1MHz, -5V to 110V CM, enhanced PWM rejection, 2.7V-20V, SOT-23-8, JLC Extended
 
 ## GS_Capacitor_0402
 
@@ -149,6 +159,8 @@
 
 - **AP2127K-ADJTRG1** — Adjustable Linear Regulator, 2.5V - 6V Input Voltage Range, 300mA Max Current, 170mV @ 300mA Dropout Voltage, JLC Extended
 - **LM337IMPX-TP** — Adjustable Negative LDO, -1.2V - -37V Output Voltage, 1.5A Max Current, JLC Extended
+- **TPS7A1901DRBR** — Adjustable LDO linear regulator, 4V-40V input, 1.5V-18V output, 450mA, 240mV dropout @ 400mA, PG with delay, WSON-8-EP, JLC Extended
+- **TPS7A2033PDBVR** — Fixed 3.3V ultra-low-noise high-PSRR LDO linear regulator, 1.6V-6V input, 300mA, 145mV max dropout, SOT-23-5, JLC Extended
 
 ## GS_MCU
 
@@ -243,6 +255,7 @@
 - **R_0603_680R** — 680R 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
 - **R_0603_120k** — 120k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
 - **R_0603_15k** — 15k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
+- **R_0603_2k** — 2k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
 
 ## GS_Resistor_0805
 
@@ -252,6 +265,7 @@
 ## GS_Resistor_2512
 
 - **R_2512_4.7R** — 4.7R 1% Resistor, 1W Max Power, 200V Max Voltage, 200ppm, JLC Extended
+- **R_2512_1mR** — 1mR 1% Current Sense Shunt Resistor, 3W Max Power, 50ppm, JLC Extended
 
 ## GS_Resistor_THT
 
@@ -271,6 +285,7 @@
 - **TPS54360DDAR** — 2.5MHz Adjustable Buck Converter, 4.5V-60V Input Voltage, 3.5A Max Current, JLC Extended
 - **TPS55340PWPR** — 1.14MHz Adjustable Boost Converter, 2.9V - 32V Input, 5A Max Current, 2.9V - 38V Output, JLC Extended
 - **TPS63700** — 1.38MHz Inverting Buck Boost, 2.7V - 5.5V Input Voltage, -15V - -2V Output Voltage, JLC Extended
+- **TPS54160DGQR** — Adjustable step-down buck converter, 3.5V-60V input, 1.5A output, 100kHz-2.5MHz, external COMP, MSOP-10-EP, JLC Extended
 
 ## GS_Transistors
 

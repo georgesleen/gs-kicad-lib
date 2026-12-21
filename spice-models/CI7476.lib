@@ -1,0 +1,27 @@
+* Behavioral ngspice analog port model for Tokmas CI7476
+* 12-Bit, 800 kSPS, 4.0V-5.25V Ultra-Low-Power SAR ADC with SPI (SOT-23-6)
+* Second-source / pin-compatible with TI ADCS7476 / ADS7886.
+* Lightweight analog front-end model for schematic DC/AC/transient verification:
+*   - Supply (VDD): ~1.5 mA quiescent load (smoothly enabled above ~2.5 V)
+*   - Analog input (VIN): 1 MOhm || 10 pF sample-and-hold load to GND
+*   - Digital pins (SCLK, SDATA, ~CS): high-Z (10 MOhm || 5 pF to GND)
+*
+* Pin order matches GS_ADC:CI7476 and GS_SO:SOT-23-6:
+*   1=VDD  2=GND  3=VIN  4=SCLK  5=SDATA  6=~CS
+.SUBCKT CI7476 1 2 3 4 5 6
+* Supply-valid gate and ~1.5 mA active supply current on VDD
+B_SUP_OK n_sup_ok 0 V = 0.5 * (1 + tanh((V(1,2) - 2.5) / 0.15))
+B_IDD    1 2 I = 1.5m * V(n_sup_ok) + V(1,2) / 10Meg
+
+* Analog input sample capacitance (~10 pF) and high-Z leakage (1 MOhm)
+R_VIN 3 2 1Meg
+C_VIN 3 2 10p
+
+* High-Z digital pins (SCLK, SDATA tri-stated, ~CS)
+R_SCLK  4 2 10Meg
+C_SCLK  4 2 5p
+R_SDATA 5 2 10Meg
+C_SDATA 5 2 5p
+R_CS    6 2 10Meg
+C_CS    6 2 5p
+.ENDS CI7476
