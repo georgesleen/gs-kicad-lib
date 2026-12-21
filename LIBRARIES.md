@@ -21,7 +21,7 @@
 | [GS_H_Bridges](#gs-h-bridges) | 1 |
 | [GS_IC](#gs-ic) | 4 |
 | [GS_IMU](#gs-imu) | 2 |
-| [GS_Inductors](#gs-inductors) | 4 |
+| [GS_Inductors](#gs-inductors) | 5 |
 | [GS_LED_Drivers](#gs-led-drivers) | 1 |
 | [GS_Linear_Regulators](#gs-linear-regulators) | 4 |
 | [GS_MCU](#gs-mcu) | 2 |
@@ -150,6 +150,7 @@
 - **L_1008_2.2uH** — Inductor, 2.15A Rated Current, 2.2uH 20%, 3A Saturation Current, 100mR DC Resistance, JLC Extended
 - **L_12x12mm_27uH** — Inductor, 4A Rated Current, 27uH 20%, 4A Saturation Current, 46mR DC Resistance, JLC Extended
 - **FB_0603_120R** — Ferrite bead, JLC Extended
+- **L_6x6mm_15uH** — Inductor, 2.5A Rated Current, 15uH 20%, 3.1A Saturation Current, 75mR DC Resistance, Shielded, JLC Extended
 
 ## GS_LED_Drivers
 
