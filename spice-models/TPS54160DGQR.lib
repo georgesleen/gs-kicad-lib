@@ -32,14 +32,20 @@ B_EN_HI  n_en_hi  0 V = 0.5 * (1 + tanh((V(3,9) - 1.25) / 0.02))
 B_ACT    n_act    0 V = V(n_vin_ok) * V(n_en_hi)
 
 * EN internal pull-up (~2 uA nominal toward 3.3V so floating EN enables cleanly)
+C_EN_INT 3 9 10p
 B_EN_PU  9 3 I = V(n_vin_ok) * 2.2u * 0.5 * (1 - tanh((V(3,9) - 3.3) / 0.2))
 
-* SS/TR 2 uA internal pull-up (clamped ~1.5V) for DC conditioning
+* SS/TR 2 uA internal pull-up (clamped ~1.5V); clamps effective V_REF to min(0.800V, V(SS/TR))
+* Floating SS/TR charges C_SS_INT cleanly to ~1.5V (0.800V ref); grounding SS/TR clamps V_REF -> 0V (disables output)
+C_SS_INT 4 9 100p
 B_SS_PU  9 4 I = 2u * V(n_act) * 0.5 * (1 - tanh((V(4,9) - 1.5) / 0.1))
+B_SS_DIS 4 9 I = (1 - V(n_act)) * V(4,9) / 10k
+B_SS_POS n_ss_pos 0 V = V(4,9) * 0.5 * (1 + tanh(V(4,9) / 0.01))
+B_VREF   n_vref   0 V = 0.800 - (0.800 - V(n_ss_pos)) * 0.5 * (1 + tanh((0.800 - V(n_ss_pos)) / 0.01))
 
-* Transconductance error amplifier: V_REF = 0.800V, gm_ea = 97 uS, +/-10 uA slew limit
+* Transconductance error amplifier: V_REF_EFF = min(0.800V, V(SS/TR)), gm_ea = 97 uS, +/-10 uA slew limit
 * Small-signal gm at V(7,9) = 0.800V is 10u * 9.7 = 97.0 uS
-B_EA      9 8 I = V(n_act) * 10u * tanh(9.7 * (0.800 - V(7,9)))
+B_EA      9 8 I = V(n_act) * 10u * tanh(9.7 * (V(n_vref) - V(7,9)))
 R_EA      8 9 10Meg
 C_EA      8 9 6p
 

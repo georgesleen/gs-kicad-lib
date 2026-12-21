@@ -45,6 +45,7 @@ R_OFF_LK  7 2 10Meg
 R_OUT_LK  2 4 10Meg
 
 * Power Good comparator (91.6% of 1.233V = 1.1294V) & DELAY pin (9.5 uA charge, 1.0V threshold)
+C_DLY_INT 1 4 100p
 B_PG_RAW n_pg_raw 0 V = V(n_act) * 0.5 * (1 + tanh((V(3,4) - 1.1294) / 0.008))
 B_DLY_UP 4 1 I = 9.5u * V(n_pg_raw) * 0.5 * (1 - tanh((V(1,4) - 2.0) / 0.05))
 B_DLY_DN 1 4 I = (1 - V(n_pg_raw)) * V(1,4) / 1k
