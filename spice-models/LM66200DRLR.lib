@@ -1,0 +1,51 @@
+* Behavioral ngspice model for TI LM66200DRLR
+* 1.6V-5.5V, 2.5A Dual Ideal Diode with Automatic Switchover (SOT-583-8 / DRL)
+* Based on TI LM66200 datasheet (SLVSG04, Nov 2021) typical specifications:
+*   - Operating VIN1/VIN2: 1.6V to 5.5V (UVLO ~1.4V)
+*   - On-resistance: R_ON = 40 mOhm typical (37 mOhm @ 5V, 40 mOhm @ 3.3V)
+*   - Active-low enable ~ON: enabled for V(~ON, GND) < 0.8V, disabled > 1.2V (typ 0.95V)
+*   - Automatic highest-voltage ORing: passes max(VIN1, VIN2) to VOUT
+*   - Reverse current blocking when VOUT > VINx down to ~100 MOhm (~50 nA @ 5V)
+*   - Quiescent current: ~1.32 uA from active supply, ~50 nA standby/shutdown
+*   - Open-drain ST pin (SLVSG04 Table 5-1 & Sec 7.3.1/7.3.3):
+*       * Hi-Z (pulled high externally) when enabled and VIN1 is supplying VOUT (VIN1 > VIN2)
+*       * Pulled LOW (~50 Ohm, VOL <= 0.1V @ 1mA) when VIN2 supplies VOUT (VIN2 >= VIN1) or disabled (~ON high)
+*
+* Note: Behavioral model for KiCad/ngspice schematic verification (ORing drop,
+* reverse-current blocking, switchover transient, ~ON shutdown, ST polarity).
+* Does not model die thermal shutdown or soft-start slew-rate dynamics.
+*
+* Pin order matches GS_PMIC:LM66200DRLR and SOT-583-8 (TI DRL0008A):
+*   1=GND  2=VOUT  3=VIN1  4=~ON  5=GND  6=VIN2  7=VOUT  8=ST
+.SUBCKT LM66200DRLR 1 2 3 4 5 6 7 8
+* Tie redundant GND (pin 5) and VOUT (pin 7) via 1 mOhm (avoids V-source loops when stacked)
+R_GND2   5 1 1m
+R_VOUT2  7 2 1m
+
+* High-Z bias/leakage resistors for numerical conditioning (~50 nA @ 5V)
+R_IN1_LK 3 1 100Meg
+R_IN2_LK 6 1 100Meg
+R_ON_LK  4 1 100Meg
+R_OUT_LK 2 1 100Meg
+
+* Single-stage active gate: UVLO (max(VIN1,VIN2) > 1.4V) AND ~ON active-low (< 0.95V)
+B_ACT    n_act  0 V = 0.5 * (1 + tanh((0.5 * (V(3,1) + V(6,1) + sqrt((V(3,1) - V(6,1))*(V(3,1) - V(6,1)) + 1e-6)) - 1.4) / 0.05)) * 0.5 * (1 - tanh((V(4,1) - 0.95) / 0.025))
+
+* Automatic highest-voltage channel selection (VIN1 > VIN2 -> Ch1; VIN2 >= VIN1 -> Ch2)
+B_SEL1   n_sel1 0 V = 0.5 * (1 + tanh((V(3,6) - 0.002) / 0.005))
+
+* Pass FETs with inlined reverse-blocking gate (R_ON = 40 mOhm for VINx > VOUT - 5 mV; 100 MOhm reverse)
+B_CH1    3 2 I = V(n_act) * V(n_sel1) * 0.5 * (1 + tanh((V(3,2) + 0.005) / 0.002)) * (V(3,2) / 0.040)
+B_CH2    6 2 I = V(n_act) * (1 - V(n_sel1)) * 0.5 * (1 + tanh((V(6,2) + 0.005) / 0.002)) * (V(6,2) / 0.040)
+R_OFF1   3 2 100Meg
+R_OFF2   6 2 100Meg
+
+* Quiescent current (~1.32 uA drawn from active channel)
+B_IQ1    3 1 I = 1.32u * V(n_act) * V(n_sel1)
+B_IQ2    6 1 I = 1.32u * V(n_act) * (1 - V(n_sel1))
+
+* Open-drain ST pin (pin 8): Hi-Z when enabled & VIN1 active; pulled LOW (~50 Ohm) when VIN2 active or disabled
+B_ST_PD  8 1 I = (1 - V(n_act) * V(n_sel1)) * V(8,1) / 50.0
+R_ST_LK  8 1 100Meg
+
+.ENDS LM66200DRLR
