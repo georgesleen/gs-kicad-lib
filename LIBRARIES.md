@@ -26,7 +26,7 @@
 | [GS_Optoelectronic](#gs-optoelectronic) | 9 |
 | [GS_Oscillators](#gs-oscillators) | 1 |
 | [GS_PMIC](#gs-pmic) | 3 |
-| [GS_Power_Symbols](#gs-power-symbols) | 5 |
+| [GS_Power_Symbols](#gs-power-symbols) | 29 |
 | [GS_Protection_Circuitry](#gs-protection-circuitry) | 1 |
 | [GS_Resistor_0402](#gs-resistor-0402) | 6 |
 | [GS_Resistor_0603](#gs-resistor-0603) | 18 |
@@ -181,9 +181,33 @@
 
 - **+3.3V** — Power symbol creates a local label with name \
 - **GND** — Power symbol creates a local label with name \
+- **-5V** — Power symbol creates a local label with name \
+- **+1.2V** — Power symbol creates a local label with name \
+- **+1.8V** — Power symbol creates a local label with name \
+- **+2.5V** — Power symbol creates a local label with name \
+- **2.5V_REF** — Power symbol creates a local label with name \
 - **+2.75V** — Power symbol creates a local label with name \
+- **+4.5V** — Power symbol creates a local label with name \
 - **+5V** — Power symbol creates a local label with name \
+- **+9V** — Power symbol creates a local label with name \
+- **+10V** — Power symbol creates a local label with name \
+- **+12V** — Power symbol creates a local label with name \
+- **+15V** — Power symbol creates a local label with name \
+- **+20V** — Power symbol creates a local label with name \
+- **+24V** — Power symbol creates a local label with name \
 - **VIN** — Power symbol creates a local label with name \
+- **VBUS** — Power symbol creates a local label with name \
+- **VBAT** — Power symbol creates a local label with name \
+- **VCC** — Power symbol creates a local label with name \
+- **VDD** — Power symbol creates a local label with name \
+- **VREF** — Power symbol creates a local label with name \
+- **USB_VBUS** — Power symbol creates a local label with name \
+- **AGND** — Power symbol creates a local label with name \
+- **DGND** — Power symbol creates a local label with name \
+- **PGND** — Power symbol creates a local label with name \
+- **-3.3V** — Power symbol creates a local label with name \
+- **-12V** — Power symbol creates a local label with name \
+- **-15V** — Power symbol creates a local label with name \
 
 ## GS_Protection_Circuitry
 
