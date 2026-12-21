@@ -25,7 +25,7 @@
 | [GS_MCU](#gs-mcu) | 2 |
 | [GS_Optoelectronic](#gs-optoelectronic) | 9 |
 | [GS_Oscillators](#gs-oscillators) | 1 |
-| [GS_PMIC](#gs-pmic) | 3 |
+| [GS_PMIC](#gs-pmic) | 4 |
 | [GS_Power_Symbols](#gs-power-symbols) | 29 |
 | [GS_Protection_Circuitry](#gs-protection-circuitry) | 1 |
 | [GS_Resistor_0402](#gs-resistor-0402) | 6 |
@@ -176,6 +176,7 @@
 - **DZDH0401DW-7** — Ideal diode controller, 1 Channel, 300mA, 40V Max
 - **LM74502DDFR** — Low-IQ reverse polarity protection controller with charge pump, 3.2V-65V, UVLO/OVLO, TSOT-23-8
 - **MCP73831T-2ACI/OT** — Single cell, Li-Ion/Li-Po charge management controller, 4.20V, Tri-State Status Output, in SOT23-5 package
+- **HUSB238_002DD** — USB Type-C PD 3.0 sink controller, 3V-25V, 5A, I2C/resistor programmable, DFN-10L, JLC Extended
 
 ## GS_Power_Symbols
 

@@ -1,0 +1,31 @@
+* Lightweight behavioral ngspice model for Hynetek HUSB238 (DFN-10L)
+* Standalone USB Type-C PD 3.0 Sink Controller (3.0V-25V)
+*
+* Models analog port behavior for board-level DC/transient schematic verification:
+*   - CC1 (4) and CC2 (5): 5.1 kOhm USB Type-C Rd pull-downs to GND (11)
+*   - VIN (1): ~100 uA smooth quiescent supply current to GND (11)
+*   - D+ (2), D- (3), SDA (6), SCL (7), VSET (8), ISET (9), GATE (10):
+*     High-Z (10 MOhm to GND) so floating/external networks stay well-conditioned
+*
+* Note: Does not model digital BMC PD protocol negotiation, BC1.2/Apple Divider
+* detection, I2C registers, or dynamic GATE PMOS drive.
+*
+* Pin order: 1=VIN 2=DP 3=DM 4=CC1 5=CC2 6=SDA 7=SCL 8=VSET 9=ISET 10=GATE 11=GND
+.SUBCKT HUSB238 1 2 3 4 5 6 7 8 9 10 11
+* USB Type-C Rd pull-down resistors on CC1 and CC2
+R_RD_CC1  4 11 5.1k
+R_RD_CC2  5 11 5.1k
+
+* Smooth ~100 uA quiescent load on VIN (zero at 0V, ~100 uA for VIN >= 2V)
+B_IQ      1 11 I = 100u * tanh(V(1,11) / 0.5)
+R_VIN_LK  1 11 10Meg
+
+* High-Z leakage paths on remaining pins for DC convergence
+R_DP_HZ   2 11 10Meg
+R_DM_HZ   3 11 10Meg
+R_SDA_HZ  6 11 10Meg
+R_SCL_HZ  7 11 10Meg
+R_VSET_HZ 8 11 10Meg
+R_ISET_HZ 9 11 10Meg
+R_GATE_HZ 10 11 10Meg
+.ENDS HUSB238
