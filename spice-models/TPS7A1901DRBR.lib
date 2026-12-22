@@ -32,13 +32,13 @@ B_ACT    n_act    0 V = V(n_vin_ok) * V(n_en_ok)
 B_IQ 7 4 I = (2u + 13u * V(n_act)) * 0.5 * (1 + tanh(V(7,4) / 0.2))
 
 * Regulated pass FET (IN=7 -> OUT=2):
-*   - Regulates V(FB) to V_FB = 1.233V
+*   - Regulates V(FB) to V_FB = 1.233V (tanh gives exponential cut-off with zero light-load tail)
 *   - Dropout resistance R_DO = 0.60 Ohm (240mV @ 400mA)
-*   - Smooth current limit at 450mA, blocks reverse current when V(IN) < V(OUT)
-B_IERR n_ierr 0 V = 0.45 * (0.5 + atan((1.233 - V(3,4)) / 0.5m) / 3.14159265)
-B_VDO  n_vdo  0 V = V(7,2) * 0.5 * (1 + tanh(V(7,2) / 0.02))
+*   - Smooth current limit at 450mA via exact C-inf min(n_ierr, n_ido), blocks reverse current
+B_IERR n_ierr 0 V = 0.45 * 0.5 * (1 + tanh((1.233 - V(3,4)) / 0.5m))
+B_VDO  n_vdo  0 V = 0.5 * (V(7,2) + sqrt(V(7,2) * V(7,2) + 1e-6))
 B_IDO  n_ido  0 V = V(n_vdo) / 0.60
-B_IPAS n_ipas 0 V = V(n_ierr) * 0.5 * (1 + tanh((V(n_ido) - V(n_ierr)) / 0.02)) + V(n_ido) * 0.5 * (1 - tanh((V(n_ido) - V(n_ierr)) / 0.02))
+B_IPAS n_ipas 0 V = 0.5 * (V(n_ierr) + V(n_ido) - sqrt((V(n_ierr) - V(n_ido)) * (V(n_ierr) - V(n_ido)) + 1e-12))
 B_PASS 7 2 I = V(n_act) * V(n_ipas)
 D_OUT_ESD 4 2 D_ESD
 R_OFF_LK  7 2 10Meg
