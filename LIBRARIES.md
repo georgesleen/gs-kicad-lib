@@ -8,35 +8,35 @@
 | [GS_Acoustic](#gs-acoustic) | 1 |
 | [GS_Amplifiers](#gs-amplifiers) | 1 |
 | [GS_Capacitor_0402](#gs-capacitor-0402) | 3 |
-| [GS_Capacitor_0603](#gs-capacitor-0603) | 13 |
+| [GS_Capacitor_0603](#gs-capacitor-0603) | 14 |
 | [GS_Capacitor_0805](#gs-capacitor-0805) | 2 |
 | [GS_Capacitor_1206](#gs-capacitor-1206) | 1 |
 | [GS_Capacitor_THT](#gs-capacitor-tht) | 2 |
 | [GS_Comparators](#gs-comparators) | 3 |
-| [GS_Connectors](#gs-connectors) | 10 |
+| [GS_Connectors](#gs-connectors) | 17 |
 | [GS_Development_Boards](#gs-development-boards) | 3 |
-| [GS_Diodes](#gs-diodes) | 6 |
+| [GS_Diodes](#gs-diodes) | 7 |
 | [GS_EEPROM](#gs-eeprom) | 1 |
 | [GS_Gate_Drivers](#gs-gate-drivers) | 2 |
 | [GS_H_Bridges](#gs-h-bridges) | 1 |
-| [GS_IC](#gs-ic) | 4 |
+| [GS_IC](#gs-ic) | 5 |
 | [GS_IMU](#gs-imu) | 2 |
-| [GS_Inductors](#gs-inductors) | 5 |
+| [GS_Inductors](#gs-inductors) | 6 |
 | [GS_LED_Drivers](#gs-led-drivers) | 1 |
 | [GS_Linear_Regulators](#gs-linear-regulators) | 4 |
 | [GS_Logic](#gs-logic) | 2 |
-| [GS_MCU](#gs-mcu) | 2 |
+| [GS_MCU](#gs-mcu) | 3 |
 | [GS_Optoelectronic](#gs-optoelectronic) | 9 |
-| [GS_Oscillators](#gs-oscillators) | 1 |
+| [GS_Oscillators](#gs-oscillators) | 2 |
 | [GS_PMIC](#gs-pmic) | 5 |
 | [GS_Power_Symbols](#gs-power-symbols) | 29 |
 | [GS_Protection_Circuitry](#gs-protection-circuitry) | 1 |
 | [GS_Resistor_0402](#gs-resistor-0402) | 6 |
-| [GS_Resistor_0603](#gs-resistor-0603) | 20 |
+| [GS_Resistor_0603](#gs-resistor-0603) | 26 |
 | [GS_Resistor_0805](#gs-resistor-0805) | 2 |
 | [GS_Resistor_2512](#gs-resistor-2512) | 2 |
 | [GS_Resistor_THT](#gs-resistor-tht) | 1 |
-| [GS_Switches](#gs-switches) | 3 |
+| [GS_Switches](#gs-switches) | 4 |
 | [GS_Switching_Regulators](#gs-switching-regulators) | 7 |
 | [GS_Transistors](#gs-transistors) | 7 |
 | [GS_Virtual](#gs-virtual) | 4 |
@@ -75,6 +75,7 @@
 - **C_0603_22nF** — 22nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic
 - **C_0603_10nF** — 10nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic
 - **C_0603_470nF** — 470nF 10% Unpolarized Capacitor, 25V Max Voltage, X7R
+- **C_0603_33pF** — 33pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G
 
 ## GS_Capacitor_0805
 
@@ -108,6 +109,13 @@
 - **USB_C_Socket_USB2** — USB Type-C receptacle, USB 2.0, 16 contacts, SMD right angle, JLC Extended
 - **XT60_M** — Vertical XT60 Male Connector, JLC Extended
 - **XT60_M_Horizontal** — Horizontal XT60 Male Connector, JLC Extended
+- **ZX-SH1.0-3PWT** — Connector header, 3 position, 1.0mm pitch (JST SH compatible), SMD, right angle, JLC Extended
+- **ZX-SH1.0-4PWT** — Connector header, 4 position, 1.0mm pitch (JST SH compatible), SMD, right angle, JLC Extended
+- **ZX-SH1.0-6PWT** — Connector header, 6 position, 1.0mm pitch (JST SH compatible), SMD, right angle, JLC Extended
+- **SH-GH1.25-4PWB** — Connector header, 4 position, 1.25mm pitch (JST GH compatible), SMD, right angle, JLC Extended
+- **PinHeader_1x03_P2.54mm_Vertical** — Pin header, 1x03, 2.54mm pitch, through hole, vertical, JLC Extended
+- **MX762-7.62-03P** — Screw terminal block, 3 position, 7.62mm pitch, 30A, through hole, JLC Extended
+- **FTSH-105-01-L-DV-K-TR** — Cortex debug connector, 2x05, 1.27mm pitch, SWD/JTAG, SMD, JLC Extended
 
 ## GS_Development_Boards
 
@@ -123,6 +131,7 @@
 - **D_Switching_100V_150mA** — Fast switching diode, 100V Vr, 150mA If, 4ns trr, SOD-323, JLC Basic
 - **D_TVS_22V_600W** — Unidirectional TVS diode, 22V VRWM, 24.4-26.9V VBR, 35.5V VC @ 16.9A, 600W (10/1000us), SMB (DO-214AA), JLC Extended
 - **D_Schottky_600mV_1A_SOD323** — Schottky diode, 40V Vr, 1A If, 600mV max Vf at 1A, SOD-323, JLC Basic
+- **NUP2105L** — Dual bidirectional TVS for CAN bus, 24V VRWM, 350W (8/20us), SOT-23, JLC Extended
 
 ## GS_EEPROM
 
@@ -143,6 +152,7 @@
 - **LM555** — Precision Timers, 555 compatible,  PDIP-8
 - **TLC59116** — LED Driver 17V I2C 16 120mA 3V~5.5V TSSOP-28
 - **USBLC6-2P6** — Very low capacitance ESD protection diode, 2 data-line, SOT-666, JLC Extended
+- **SN65HVD230DR** — 3.3V CAN transceiver, ISO 11898-2, 1Mbps, slope control and standby via Rs, SOIC-8, JLC Extended
 
 ## GS_IMU
 
@@ -156,6 +166,7 @@
 - **L_12x12mm_27uH** — Inductor, 4A Rated Current, 27uH 20%, 4A Saturation Current, 46mR DC Resistance, JLC Extended
 - **FB_0603_120R** — Ferrite bead, JLC Extended
 - **L_6x6mm_15uH** — Inductor, 2.5A Rated Current, 15uH 20%, 3.1A Saturation Current, 75mR DC Resistance, Shielded, JLC Extended
+- **L_2016_3.3uH** — Inductor, 2.1A Rated Current, 3.3uH 20%, 2.4A Saturation Current, 140mR DC Resistance, Shielded, Polarity Dot on Pin 1, JLC Extended
 
 ## GS_LED_Drivers
 
@@ -177,6 +188,7 @@
 
 - **RP2040** — Dual-core Arm Cortex-M0+ microcontroller, 264kB SRAM, 30 GPIO, USB 1.1, QFN-56, JLC Extended
 - **RP2354A** — Dual-core Arm Cortex-M33 / RISC-V Hazard3 microcontroller, 520kB SRAM, 2MB embedded flash, 30 GPIO, USB 1.1, QFN-60, JLC Extended
+- **RP2354B** — Dual-core Arm Cortex-M33 / RISC-V Hazard3 microcontroller, 520kB SRAM, 2MB embedded flash, 48 GPIO, USB 1.1, QFN-80, JLC Extended
 
 ## GS_Optoelectronic
 
@@ -193,6 +205,7 @@
 ## GS_Oscillators
 
 - **Crystal_3225_12MHz** — Four pin crystal, GND on pins 2 and 4, 12MHz Frequency, 12pF Load Capacitance, 10ppm Normal Termperature Frequency Tolerance, 50ppm Frequency Stability, JLC Extended
+- **Crystal_3225_12MHz_20pF** — Four pin crystal, GND on pins 2 and 4, 12MHz Frequency, 20pF Load Capacitance, 10ppm Frequency Tolerance, JLC Basic
 
 ## GS_PMIC
 
@@ -269,6 +282,12 @@
 - **R_0603_15k** — 15k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
 - **R_0603_2k** — 2k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
 - **R_0603_0R** — 0R 1% Resistor, 100mW Max Power, 75V Max Voltage
+- **R_0603_27R** — 27R 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
+- **R_0603_33R** — 33R 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
+- **R_0603_100R** — 100R 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
+- **R_0603_120R** — 120R 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
+- **R_0603_470R** — 470R 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
+- **NTC_0603_10k** — NTC thermistor, 10k 1% at 25C, B25/50 3380K, 0603, JLC Extended
 
 ## GS_Resistor_0805
 
@@ -289,6 +308,7 @@
 - **SW_Push_B3U-1000P** — Push button switch, generic, two pins, JLC Extended
 - **SW_SPDT_MSK12CO2** — Switch, single pole double throw, JLC Extended
 - **SW_SPDT_XKB_WK1-X-TIAIHUA** — Limit switch, single pole double throw, Tiaihua
+- **SW_Push_TS-1187A-B-A-B** — Tactile switch, SPST-NO, 160gf, 5.1x5.1x1.5mm, SMD, JLC Basic
 
 ## GS_Switching_Regulators
 
