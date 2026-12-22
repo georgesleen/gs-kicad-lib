@@ -1,0 +1,50 @@
+* Lightweight behavioral ngspice model for the TI SN65HVD230 3.3 V CAN transceiver
+* (SOIC-8).
+*
+* Models board-level DC and transient behavior:
+*   - Driver: D (1) below 1.4 V drives dominant. CANH (7) pulls to VCC - 0.25 V
+*     and CANL (6) to 0.75 V, each through 15 ohm, so VOD is 1.5 V into 60 ohm.
+*     Recessive leaves both lines on the receiver input bias.
+*   - Receiver: R (4) is low while V(CANH) - V(CANL) exceeds 0.7 V, between the
+*     0.9 V dominant and 0.5 V recessive thresholds, through 50 ohm.
+*   - Bus bias: CANH and CANL each 25 kohm to 0.7 VCC (2.3 V at 3.3 V).
+*   - Vref (5): 0.5 VCC through 10 kohm.
+*   - VCC (3): 10 mA quiescent, plus the driver current.
+*   - D and Rs (8): high-Z inputs (10 Mohm).
+*   - Below 2.5 V VCC the driver is off and R follows the receiver only.
+*
+* Note: Does not model slope control or standby mode through Rs, propagation
+* delay, or bus fault protection.
+*
+* Pin order: 1=D 2=GND 3=VCC 4=R 5=Vref 6=CANL 7=CANH 8=Rs
+.SUBCKT SN65HVD230DR 1 2 3 4 5 6 7 8
+* Power good and driver enable, smooth for convergence
+B_PG   pg 2 V = 0.5 * (1 + tanh((V(3,2) - 2.5) / 0.05))
+B_DOM  dom 2 V = V(pg,2) * 0.5 * (1 - tanh((V(1,2) - 1.4) / 0.05))
+R_PG   pg 2 1G
+R_DOM  dom 2 1G
+
+* Driver: CANH sourced from VCC, CANL sunk to GND
+B_CANH 3 7 I = V(dom,2) * max(V(3,2) - 0.25 - V(7,2), 0) / 15
+B_CANL 6 2 I = V(dom,2) * max(V(6,2) - 0.75, 0) / 15
+
+* Receiver input bias
+B_BIAS bias 2 V = 0.7 * V(3,2)
+R_INH  7 bias 25k
+R_INL  6 bias 25k
+
+* Receiver output
+B_RX   rx 2 V = V(3,2) * 0.5 * (1 - tanh((V(7,6) - 0.7) / 0.02))
+R_RX   rx 4 50
+
+* Reference output
+B_REF  ref 2 V = 0.5 * V(3,2)
+R_REF  ref 5 10k
+
+* Quiescent supply current
+B_IQ   3 2 I = 10m * tanh(V(3,2) / 0.5)
+
+* High-Z inputs
+R_D    1 2 10Meg
+R_RS   8 2 10Meg
+.ENDS SN65HVD230DR

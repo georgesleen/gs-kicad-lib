@@ -970,7 +970,7 @@
 				)
 			)
 		)
-		(property "SPICE Warning Override" "TI PSpice model is encrypted (incompatible with ngspice)"
+		(property "JLCPCB Part Class" "Extended"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -981,7 +981,40 @@
 				)
 			)
 		)
-		(property "JLCPCB Part Class" "Extended"
+		(property "Sim.Library" "${GS_SPICE_MODEL_DIR}/SN65HVD230DR.lib"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "SN65HVD230DR"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

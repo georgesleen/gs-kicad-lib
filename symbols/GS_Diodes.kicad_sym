@@ -1347,7 +1347,7 @@
 				)
 			)
 		)
-		(property "SPICE Warning Override" "No model provided"
+		(property "JLCPCB Part Class" "Extended"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1358,7 +1358,40 @@
 				)
 			)
 		)
-		(property "JLCPCB Part Class" "Extended"
+		(property "Sim.Library" "${GS_SPICE_MODEL_DIR}/NUP2105L.lib"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "NUP2105L"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2 3=3"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

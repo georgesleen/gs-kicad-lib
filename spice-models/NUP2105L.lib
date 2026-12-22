@@ -1,0 +1,20 @@
+* Behavioral model for the onsemi NUP2105L dual-line bidirectional CAN bus TVS
+* (SOT-23).
+*
+* Each line is two back-to-back zener diodes to the common pin 3.
+* Datasheet (NUP2105L/D Rev. 5):
+*   VRWM 24 V, VBR 26.2 V to 32 V at 1 mA, IR 15 nA typ at 24 V,
+*   VC 40 V max at 5 A and 44 V max at 8 A (8 x 20 us),
+*   CJ 30 pF max line to GND at 0 V.
+* BV puts the 1 mA clamp (BV + one forward drop) at 29 V, mid-range of VBR.
+* RS fits the 5 A and 8 A clamp limits. CJO is 60 pF per junction, so two
+* in series give the 30 pF maximum.
+*
+* Pin order: 1=LINE1 2=LINE2 3=COMMON
+.SUBCKT NUP2105L 1 2 3
+D_1A 1 m1 NUP2105L_Z
+D_1B 3 m1 NUP2105L_Z
+D_2A 2 m2 NUP2105L_Z
+D_2B 3 m2 NUP2105L_Z
+.MODEL NUP2105L_Z D(IS=1e-12 N=1 RS=2 BV=28.4 IBV=1m CJO=60p VJ=0.7 M=0.33)
+.ENDS NUP2105L
