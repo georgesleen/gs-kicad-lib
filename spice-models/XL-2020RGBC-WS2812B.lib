@@ -1,0 +1,17 @@
+* Lightweight behavioral ngspice model for the XINGLIGHT XL-2020RGBC-WS2812B
+* addressable RGB LED (2.0 x 2.0 mm).
+*
+* Models board-level DC behavior:
+*   - VDD (4): 0.5 mA quiescent above 3 V, with all three LEDs off.
+*   - DIN (3): high-Z input (10 Mohm). The datasheet threshold is 0.5 VDD.
+*   - DOUT (1): held low through 100 ohm, as before the part forwards data.
+*
+* Note: Does not model the data protocol, LED current, or DOUT forwarding.
+*
+* Pin order: 1=DOUT 2=VSS 3=DIN 4=VDD
+.SUBCKT XL-2020RGBC-WS2812B 1 2 3 4
+B_IDD  4 2 I = 0.5m * 0.5 * (1 + tanh((V(4,2) - 3) / 0.05))
+R_VDD  4 2 100Meg
+R_DIN  3 2 10Meg
+R_DOUT 1 2 100
+.ENDS XL-2020RGBC-WS2812B
