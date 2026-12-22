@@ -2765,18 +2765,16 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "RP2354B"
-			(at 0 -76.2 0)
+			(at 0 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "GS_QFN:QFN-80-1EP_10x10mm_P0.4mm_EP3.4x3.4mm"
@@ -2834,6 +2832,17 @@
 				)
 			)
 		)
+		(property "SPICE Warning Override" "No model provided"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Raspberry Pi"
 			(at 0 0 0)
 			(show_name no)
@@ -2868,17 +2877,6 @@
 			)
 		)
 		(property "Package" "QFN-80-EP(10x10)"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SPICE Warning Override" "No model provided"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2934,6 +2932,8 @@
 					(type background)
 				)
 			)
+		)
+		(symbol "RP2354B_1_1"
 			(pin bidirectional line
 				(at 27.94 55.88 180)
 				(length 2.54)
@@ -3047,7 +3047,7 @@
 				(alternate "USB_VBUS_DET" input line)
 			)
 			(pin power_in line
-				(at -6.35 71.12 270)
+				(at -7.62 71.12 270)
 				(length 2.54)
 				(name "IOVDD"
 					(effects
@@ -3176,7 +3176,7 @@
 				(alternate "USB_VBUS_EN" output line)
 			)
 			(pin power_in line
-				(at -13.97 71.12 270)
+				(at -15.24 71.12 270)
 				(length 2.54)
 				(name "DVDD"
 					(effects
@@ -3312,7 +3312,7 @@
 				(alternate "USB_OVCUR_DET" input line)
 			)
 			(pin passive line
-				(at -3.81 71.12 270)
+				(at -5.08 71.12 270)
 				(length 2.54)
 				(name "IOVDD"
 					(effects
@@ -3559,7 +3559,7 @@
 				(alternate "USB_VBUS_EN" output line)
 			)
 			(pin passive line
-				(at -1.27 71.12 270)
+				(at -2.54 71.12 270)
 				(length 2.54)
 				(name "IOVDD"
 					(effects
@@ -3689,7 +3689,7 @@
 				(alternate "USB_OVCUR_DET" input line)
 			)
 			(pin passive line
-				(at 1.27 71.12 270)
+				(at 0 71.12 270)
 				(length 2.54)
 				(name "IOVDD"
 					(effects
@@ -3707,7 +3707,7 @@
 				)
 			)
 			(pin input line
-				(at -27.94 3.81 0)
+				(at -27.94 27.94 0)
 				(length 2.54)
 				(name "XIN"
 					(effects
@@ -3725,7 +3725,7 @@
 				)
 			)
 			(pin passive line
-				(at -27.94 1.27 0)
+				(at -27.94 25.4 0)
 				(length 2.54)
 				(name "XOUT"
 					(effects
@@ -3743,7 +3743,7 @@
 				)
 			)
 			(pin passive line
-				(at -11.43 71.12 270)
+				(at -12.7 71.12 270)
 				(length 2.54)
 				(name "DVDD"
 					(effects
@@ -3761,7 +3761,7 @@
 				)
 			)
 			(pin input line
-				(at -27.94 24.13 0)
+				(at -27.94 48.26 0)
 				(length 2.54)
 				(name "SWCLK"
 					(effects
@@ -3779,7 +3779,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -27.94 21.59 0)
+				(at -27.94 45.72 0)
 				(length 2.54)
 				(name "SWDIO"
 					(effects
@@ -3797,7 +3797,7 @@
 				)
 			)
 			(pin input line
-				(at -27.94 31.75 0)
+				(at -27.94 55.88 0)
 				(length 2.54)
 				(name "RUN"
 					(effects
@@ -3952,7 +3952,7 @@
 				(alternate "USB_VBUS_EN" output line)
 			)
 			(pin passive line
-				(at 3.81 71.12 270)
+				(at 2.54 71.12 270)
 				(length 2.54)
 				(name "IOVDD"
 					(effects
@@ -4190,7 +4190,7 @@
 				(alternate "USB_VBUS_DET" input line)
 			)
 			(pin passive line
-				(at 6.35 71.12 270)
+				(at 5.08 71.12 270)
 				(length 2.54)
 				(name "IOVDD"
 					(effects
@@ -4208,7 +4208,7 @@
 				)
 			)
 			(pin passive line
-				(at -8.89 71.12 270)
+				(at -10.16 71.12 270)
 				(length 2.54)
 				(name "DVDD"
 					(effects
@@ -4420,7 +4420,7 @@
 				(alternate "USB_VBUS_EN" output line)
 			)
 			(pin power_in line
-				(at -16.51 71.12 270)
+				(at -17.78 71.12 270)
 				(length 2.54)
 				(name "ADC_AVDD"
 					(effects
@@ -4438,7 +4438,7 @@
 				)
 			)
 			(pin passive line
-				(at 8.89 71.12 270)
+				(at 7.62 71.12 270)
 				(length 2.54)
 				(name "IOVDD"
 					(effects
@@ -4456,7 +4456,7 @@
 				)
 			)
 			(pin power_in line
-				(at -17.78 -71.12 90)
+				(at -10.16 -71.12 90)
 				(length 2.54)
 				(name "VREG_AVDD"
 					(effects
@@ -4474,7 +4474,7 @@
 				)
 			)
 			(pin power_in line
-				(at 2.54 -71.12 90)
+				(at 10.16 -71.12 90)
 				(length 2.54)
 				(name "VREG_PGND"
 					(effects
@@ -4492,7 +4492,7 @@
 				)
 			)
 			(pin power_out line
-				(at -10.16 -71.12 90)
+				(at -2.54 -71.12 90)
 				(length 2.54)
 				(name "VREG_LX"
 					(effects
@@ -4510,7 +4510,7 @@
 				)
 			)
 			(pin power_in line
-				(at -15.24 -71.12 90)
+				(at -7.62 -71.12 90)
 				(length 2.54)
 				(name "VREG_VIN"
 					(effects
@@ -4528,7 +4528,7 @@
 				)
 			)
 			(pin input line
-				(at -2.54 -71.12 90)
+				(at 5.08 -71.12 90)
 				(length 2.54)
 				(name "VREG_FB"
 					(effects
@@ -4546,7 +4546,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -27.94 13.97 0)
+				(at -27.94 38.1 0)
 				(length 2.54)
 				(name "USB_DM"
 					(effects
@@ -4564,7 +4564,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -27.94 11.43 0)
+				(at -27.94 35.56 0)
 				(length 2.54)
 				(name "USB_DP"
 					(effects
@@ -4582,7 +4582,7 @@
 				)
 			)
 			(pin power_in line
-				(at 16.51 71.12 270)
+				(at 15.24 71.12 270)
 				(length 2.54)
 				(name "USB_OTP_VDD"
 					(effects
@@ -4600,7 +4600,7 @@
 				)
 			)
 			(pin power_in line
-				(at 13.97 71.12 270)
+				(at 12.7 71.12 270)
 				(length 2.54)
 				(name "QSPI_IOVDD"
 					(effects
@@ -4618,7 +4618,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -27.94 -16.51 0)
+				(at -27.94 7.62 0)
 				(length 2.54)
 				(name "QSPI_SD3"
 					(effects
@@ -4636,7 +4636,7 @@
 				)
 			)
 			(pin output line
-				(at -27.94 -6.35 0)
+				(at -27.94 17.78 0)
 				(length 2.54)
 				(name "QSPI_SCLK"
 					(effects
@@ -4654,7 +4654,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -27.94 -8.89 0)
+				(at -27.94 15.24 0)
 				(length 2.54)
 				(name "QSPI_SD0"
 					(effects
@@ -4672,7 +4672,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -27.94 -13.97 0)
+				(at -27.94 10.16 0)
 				(length 2.54)
 				(name "QSPI_SD2"
 					(effects
@@ -4690,7 +4690,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -27.94 -11.43 0)
+				(at -27.94 12.7 0)
 				(length 2.54)
 				(name "QSPI_SD1"
 					(effects
@@ -4708,7 +4708,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -27.94 -19.05 0)
+				(at -27.94 5.08 0)
 				(length 2.54)
 				(name "QSPI_SS"
 					(effects
@@ -4726,7 +4726,7 @@
 				)
 			)
 			(pin passive line
-				(at 11.43 71.12 270)
+				(at 10.16 71.12 270)
 				(length 2.54)
 				(name "IOVDD"
 					(effects
@@ -4858,7 +4858,7 @@
 				(alternate "USB_OVCUR_DET" input line)
 			)
 			(pin power_in line
-				(at 0 -71.12 90)
+				(at 7.62 -71.12 90)
 				(length 2.54)
 				(name "GND"
 					(effects
