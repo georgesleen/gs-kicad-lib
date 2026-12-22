@@ -411,7 +411,7 @@
 		(uuid "f3ea6684-6cff-4ce8-a9ae-7e6e9176c0d1")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Connector_JST.3dshapes/JST_XH_S3B-XH-A-1_1x03_P2.50mm_Horizontal.step"
+	(model "${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_XH_S3B-XH-A-1_1x03_P2.50mm_Horizontal.stpZ"
 		(offset
 			(xyz 0 0 0)
 		)

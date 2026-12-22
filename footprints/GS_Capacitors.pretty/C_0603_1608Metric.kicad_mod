@@ -121,7 +121,7 @@
 		(uuid "ad78eae1-649e-42bb-8d45-b563ffefee0a")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.stpZ"
+	(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.stpZ"
 		(offset
 			(xyz 0 0 0)
 		)

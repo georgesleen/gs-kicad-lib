@@ -121,7 +121,7 @@
 		(uuid "3f8cee3c-0bd8-4761-ac3e-c90e376a19a7")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0603_1608Metric.stpZ"
+	(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0603_1608Metric.stpZ"
 		(offset
 			(xyz 0 0 0)
 		)

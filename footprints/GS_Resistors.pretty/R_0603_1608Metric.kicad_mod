@@ -121,7 +121,7 @@
 		(uuid "683906db-274c-4f11-8183-240a356d2853")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.stpZ"
+	(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.stpZ"
 		(offset
 			(xyz 0 0 0)
 		)

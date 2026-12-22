@@ -311,7 +311,7 @@
 		(uuid "cf8b26d2-9d86-4f14-a1ab-5681a012bea6")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/TSOT-23-6.stpZ"
+	(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/TSOT-23-6.stpZ"
 		(offset
 			(xyz 0 0 0)
 		)

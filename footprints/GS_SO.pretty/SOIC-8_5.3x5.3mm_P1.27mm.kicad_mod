@@ -383,7 +383,7 @@
 		(uuid "0aad8060-0fad-4a80-ba47-abeaa3a0ce67")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8_5.3x5.3mm_P1.27mm.step"
+	(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8_5.3x5.3mm_P1.27mm.stpZ"
 		(offset
 			(xyz 0 0 0)
 		)

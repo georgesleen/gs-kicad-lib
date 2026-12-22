@@ -429,7 +429,7 @@
 		(uuid "273a3950-2e42-4caf-a826-ca5dda422d5a")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Package_SO.3dshapes/Texas_HTSSOP-14-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask3.155x3.255mm.stpZ"
+	(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/Texas_HTSSOP-14-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask3.155x3.255mm.stpZ"
 		(offset
 			(xyz 0 0 0)
 		)
