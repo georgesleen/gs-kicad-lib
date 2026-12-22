@@ -2628,7 +2628,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "GS_Optoelectronics:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "GS_Optoelectronics:LED-SMD_4P-L2.0-W2.0-BR-1"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2771,7 +2771,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "LED*WS2812*-2020_PLCC4*"
+		(property "ki_fp_filters" "LED*SMD*4P*L2.0*W2.0*"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

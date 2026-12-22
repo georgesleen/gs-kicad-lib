@@ -1,0 +1,218 @@
+(footprint "LED-SMD_4P-L2.0-W2.0-BR-1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -4.65 0)
+		(layer "F.SilkS")
+		(uuid "d9942cb8-6881-440a-8ab7-be37ee62e528")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LED-SMD_4P-L2.0-W2.0-BR-1"
+		(at 0 4.65 0)
+		(layer "F.Fab")
+		(uuid "fbb38df7-5c9e-4c5d-a0db-504cc09fbf56")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c5531f24-2cc3-4620-9549-1b19958a1fdd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "aab4ac62-9cf0-4c10-9ac6-d6bcfda0cd70")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C5349955"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bf22becc-1167-4fc0-8889-65f45b36234a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1 1.1)
+		(end 1 1.1)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cf73aad8-ec0f-414b-acb0-f3567bbcfc33")
+	)
+	(fp_line
+		(start 1 -1.1)
+		(end -1 -1.1)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "12ff536c-8c2e-444d-a3c6-ed935db79789")
+	)
+	(fp_circle
+		(center 1 1)
+		(end 1.03 1)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "768c522f-bd13-4e86-8013-f38f0371171d")
+	)
+	(fp_poly
+		(pts
+			(xy -0.1 0.499999) (xy -0.1 0.899998) (xy 0.1 0.699999) (xy -0.1 0.499999)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "dd73ce8f-dc1b-43a6-968f-7616759edbcd")
+	)
+	(fp_poly
+		(pts
+			(xy -0.849986 -0.149987) (xy -0.849986 0.1) (xy 0.900024 0.1) (xy 0.900024 -0.149987) (xy -0.849986 -0.149987)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "071cc4ad-37b0-473b-9c25-335fef050a68")
+	)
+	(fp_poly
+		(pts
+			(xy -0.149987 -0.149987) (xy -0.149987 -0.950011) (xy 0.150012 -0.950011) (xy 0.150012 -0.1) (xy -0.149987 -0.1)
+			(xy -0.149987 -0.149987)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "c528a25e-6d76-45b0-9fa7-664f2fe81c66")
+	)
+	(fp_line
+		(start -1 -1)
+		(end 1 -1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a59c0be5-b72b-4b4e-959f-01c732c96ec6")
+	)
+	(fp_line
+		(start -1 1)
+		(end -1 -1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "caff56b6-d975-48f6-915f-87fadabbfbff")
+	)
+	(fp_line
+		(start 1 -1)
+		(end 1 1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "afbb8c6b-5de8-4642-a7b0-f4bdc5d1ae05")
+	)
+	(fp_line
+		(start 1 1)
+		(end -1 1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "95bf36ed-ed3d-4bcf-b03c-47cf9f643fef")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "750373d5-289b-44fe-88e3-0a68cf4e6b75")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 0.675 0.625 180)
+		(size 0.85 0.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6d01114c-fea0-4ea3-8192-eaf2e82fad37")
+	)
+	(pad "2" smd rect
+		(at 0.675 -0.625 180)
+		(size 0.85 0.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1d883f36-6f03-4c62-9e33-2c6732af3163")
+	)
+	(pad "3" smd rect
+		(at -0.675 -0.625 180)
+		(size 0.85 0.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c3435187-90b2-42dd-9251-cc31daba1833")
+	)
+	(pad "4" smd rect
+		(at -0.675 0.625 180)
+		(size 0.85 0.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c373e10b-def6-44e4-9117-445e09e01e52")
+	)
+	(embedded_fonts no)
+	(model "${GS_3DMODEL_DIR}/LED-SMD_4P-L2.0-W2.0-BR-1.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
