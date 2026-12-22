@@ -26,10 +26,10 @@
 | [GS_Linear_Regulators](#gs-linear-regulators) | 4 |
 | [GS_Logic](#gs-logic) | 2 |
 | [GS_MCU](#gs-mcu) | 3 |
-| [GS_Optoelectronic](#gs-optoelectronic) | 9 |
+| [GS_Optoelectronic](#gs-optoelectronic) | 10 |
 | [GS_Oscillators](#gs-oscillators) | 2 |
 | [GS_PMIC](#gs-pmic) | 5 |
-| [GS_Power_Symbols](#gs-power-symbols) | 29 |
+| [GS_Power_Symbols](#gs-power-symbols) | 30 |
 | [GS_Protection_Circuitry](#gs-protection-circuitry) | 1 |
 | [GS_Resistor_0402](#gs-resistor-0402) | 6 |
 | [GS_Resistor_0603](#gs-resistor-0603) | 26 |
@@ -200,6 +200,7 @@
 - **LED_0805_Yellow** — Yellow 0805 SMD LED, 590nm, 1.8-2.4V Vf, 175mcd, JLC Basic
 - **LED_2.7x3mm_IR_Horizontal** — IR Light emitting diode, JLC Extended
 - **MCT6** — DC Optocoupler, DIP-8
+- **XL-2020RGBC-WS2812B** — Addressable RGB LED, WS2812B protocol, 5 mA per channel, 3.5-5.5 V, VIH 0.5 VDD, 2.0x2.0 mm, JLC Extended
 - **LED_0402_Red** — Light emitting diode, JLC Extended
 
 ## GS_Oscillators
@@ -245,6 +246,7 @@
 - **VCC** — Power symbol creates a local label with name \
 - **VDD** — Power symbol creates a local label with name \
 - **VIN** — Power symbol creates a local label with name \
+- **VLOGIC** — Power symbol creates a local label with name \
 - **VREF** — Power symbol creates a local label with name \
 
 ## GS_Protection_Circuitry
