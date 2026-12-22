@@ -8,22 +8,23 @@
 | [GS_Acoustic](#gs-acoustic) | 1 |
 | [GS_Amplifiers](#gs-amplifiers) | 1 |
 | [GS_Capacitor_0402](#gs-capacitor-0402) | 3 |
-| [GS_Capacitor_0603](#gs-capacitor-0603) | 12 |
+| [GS_Capacitor_0603](#gs-capacitor-0603) | 13 |
 | [GS_Capacitor_0805](#gs-capacitor-0805) | 2 |
 | [GS_Capacitor_1206](#gs-capacitor-1206) | 1 |
 | [GS_Capacitor_THT](#gs-capacitor-tht) | 2 |
 | [GS_Comparators](#gs-comparators) | 2 |
 | [GS_Connectors](#gs-connectors) | 10 |
 | [GS_Development_Boards](#gs-development-boards) | 3 |
-| [GS_Diodes](#gs-diodes) | 5 |
+| [GS_Diodes](#gs-diodes) | 6 |
 | [GS_EEPROM](#gs-eeprom) | 1 |
-| [GS_Gate_Drivers](#gs-gate-drivers) | 1 |
+| [GS_Gate_Drivers](#gs-gate-drivers) | 2 |
 | [GS_H_Bridges](#gs-h-bridges) | 1 |
 | [GS_IC](#gs-ic) | 4 |
 | [GS_IMU](#gs-imu) | 2 |
 | [GS_Inductors](#gs-inductors) | 5 |
 | [GS_LED_Drivers](#gs-led-drivers) | 1 |
 | [GS_Linear_Regulators](#gs-linear-regulators) | 4 |
+| [GS_Logic](#gs-logic) | 1 |
 | [GS_MCU](#gs-mcu) | 2 |
 | [GS_Optoelectronic](#gs-optoelectronic) | 9 |
 | [GS_Oscillators](#gs-oscillators) | 1 |
@@ -73,6 +74,7 @@
 - **C_0603_1.6nF** — 1.6nF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Extended
 - **C_0603_22nF** — 22nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic
 - **C_0603_10nF** — 10nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic
+- **C_0603_470nF** — 470nF 10% Unpolarized Capacitor, 25V Max Voltage, X7R
 
 ## GS_Capacitor_0805
 
@@ -119,6 +121,7 @@
 - **D_Schottky_550mV_3A** — Schottky Diode, 550mV Forward Drop at 3A, 40V Max Voltage, 3A Max Current, 500uA Reverse Leakage at 40V, JLC Basic
 - **D_Switching_100V_150mA** — Fast switching diode, 100V Vr, 150mA If, 4ns trr, SOD-323, JLC Basic
 - **D_TVS_22V_600W** — Unidirectional TVS diode, 22V VRWM, 24.4-26.9V VBR, 35.5V VC @ 16.9A, 600W (10/1000us), SMB (DO-214AA), JLC Extended
+- **D_Schottky_600mV_1A_SOD323** — Schottky diode, 40V Vr, 1A If, 600mV max Vf at 1A, SOD-323, JLC Basic
 
 ## GS_EEPROM
 
@@ -127,6 +130,7 @@
 ## GS_Gate_Drivers
 
 - **LT1161** — 8-48V Quad Protected High-Side MOSFET Driver
+- **DRV8300DRGER** — 100V three-phase BLDC MOSFET gate driver, 0.75A source / 1.5A sink, integrated bootstrap diodes, adjustable deadtime, VQFN-24-EP, JLC Extended
 
 ## GS_H_Bridges
 
@@ -162,6 +166,10 @@
 - **LM337IMPX-TP** — Adjustable Negative LDO, -1.2V - -37V Output Voltage, 1.5A Max Current, JLC Extended
 - **TPS7A1901DRBR** — Adjustable LDO linear regulator, 4V-40V input, 1.5V-18V output, 450mA, 240mV dropout @ 400mA, PG with delay, WSON-8-EP, JLC Extended
 - **TPS7A2033PDBVR** — Fixed 3.3V ultra-low-noise high-PSRR LDO linear regulator, 1.6V-6V input, 300mA, 145mV max dropout, SOT-23-5, JLC Extended
+
+## GS_Logic
+
+- **74LVC08APW** — Quad 2-input AND gate, 1.2V-3.6V supply, 5.5V-tolerant inputs, +/-24mA output, TSSOP-14, JLC Extended
 
 ## GS_MCU
 

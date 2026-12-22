@@ -1,0 +1,53 @@
+* Datasheet-calibrated ngspice behavioral model for Nexperia 74LVC08APW,118 (LCSC C6053)
+* Quad 2-Input AND Gate, 1.2V-3.6V supply, 5.5V-tolerant inputs, +/-24mA output, TSSOP-14
+* Based on Nexperia 74LVC08A datasheet typical 25 C specifications (VCC = 3.3V):
+*   - CMOS switching threshold centered at 0.5 * VCC with smooth tanh transition
+*   - Propagation delay t_pd ~ 3.0 ns (1.0-4.1 ns typ/max @ 3.0-3.6V)
+*   - Push-pull output impedance ~ 15 Ohm swinging rail-to-rail [GND, VCC]
+*   - Input load: 10 MOhm || 4 pF with lower ESD diode only (NO upper clamp to VCC -> 5.5V tolerant)
+*   - Quiescent supply current I_CC ~ 50 uA
+*
+* Pin order matches GS_IC:74LVC08APW and TSSOP-14:
+*   1=1A  2=1B  3=1Y  4=2A  5=2B  6=2Y  7=GND
+*   8=3Y  9=3A  10=3B 11=4Y 12=4A 13=4B 14=VCC
+.SUBCKT 74LVC08A 1 2 3 4 5 6 7 8 9 10 11 12 13 14
+* Quiescent supply current (~50 uA when powered)
+B_ICC 14 7 I = 50u * 0.5 * (1 + tanh((V(14,7) - 0.8) / 0.2))
+R_VCC_LK 14 7 10Meg
+
+* Four independent 2-input AND gates
+X_G1  1  2  3 14 7 LVC08A_GATE
+X_G2  4  5  6 14 7 LVC08A_GATE
+X_G3  9 10  8 14 7 LVC08A_GATE
+X_G4 12 13 11 14 7 LVC08A_GATE
+.ENDS 74LVC08A
+
+.SUBCKT LVC08A_GATE in_a in_b out_y vcc gnd
+* Input impedance: 10 MOhm || 4 pF; lower ESD clamp only (true 5.5V input tolerance)
+R_INA in_a gnd 10Meg
+C_INA in_a gnd 4p
+D_ESDA gnd in_a D_LVC_ESD
+
+R_INB in_b gnd 10Meg
+C_INB in_b gnd 4p
+D_ESDB gnd in_b D_LVC_ESD
+
+* Smooth CMOS input thresholds centered at 0.5 * V(vcc,gnd)
+B_PWR n_pwr 0 V = 0.5 * (1 + tanh((V(vcc,gnd) - 1.0) / 0.1))
+B_LA  n_la  0 V = 0.5 * (1 + tanh((V(in_a,gnd) - 0.5 * V(vcc,gnd)) / 0.08))
+B_LB  n_lb  0 V = 0.5 * (1 + tanh((V(in_b,gnd) - 0.5 * V(vcc,gnd)) / 0.08))
+B_AND n_and 0 V = V(n_pwr) * V(n_la) * V(n_lb)
+
+* Propagation delay stage (~3.0 ns: 1k * 4.3p * ln(2) = 2.98 ns)
+R_DLY n_and n_dly 1k
+C_DLY n_dly 0 4.3p
+B_DRV n_drv 0 V = 0.5 * (1 + tanh((V(n_dly) - 0.5) / 0.08))
+
+* Rail-to-rail push-pull output stage (~15 Ohm source/sink, energy-conserving)
+B_OH vcc out_y I = V(n_drv) * V(vcc,out_y) / 15.0
+B_OL out_y gnd I = (1 - V(n_drv)) * V(out_y,gnd) / 15.0
+R_OUT_LK out_y gnd 10Meg
+C_OUT_PAR out_y gnd 3p
+
+.MODEL D_LVC_ESD D (IS=1e-12 N=1.1 RS=5)
+.ENDS LVC08A_GATE

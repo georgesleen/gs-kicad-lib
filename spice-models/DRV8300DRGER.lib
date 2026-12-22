@@ -1,0 +1,109 @@
+* Datasheet-calibrated ngspice behavioral model for TI DRV8300DRGER (LCSC C3655801)
+* 100V Three-Phase BLDC MOSFET Gate Driver with Integrated Bootstrap Diodes (VQFN-24-EP)
+* Based on TI DRV8300 datasheet (SLVSFG5D Rev D) typical 25 C specifications:
+*   - GVDD operating range: 5V to 20V; quiescent current ~800 uA
+*   - GVDDUV comparator with hysteresis: 4.60V rising / 4.35V falling -> all GHx/GLx Hi-Z (10 MOhm)
+*   - Per-phase BSTUV comparator (V(BSTx,SHx)): 4.20V rising / 4.00V falling -> GHx Hi-Z (10 MOhm)
+*   - Integrated bootstrap diodes (GVDD -> BSTx): Vf ~0.70V @ 100uA, ~2.3V @ 100mA, Rs=15 Ohm, BV=130V
+*   - Logic inputs (INHx, INLx, MODE): 200 kOhm pull-down (or pull-up on INLx when MODE=HI), 10 pF,
+*     threshold centered at 1.4V (VIL=0.8V, VIH=2.0V) with smooth tanh transition
+*   - MODE pin: float/GND -> non-inverted INLx; >2.15V (GVDD) -> inverted INLx
+*   - Cross-conduction interlock: INHx && INLx active simultaneously -> both GHx and GLx OFF
+*   - Propagation delay t_PD ~ 125 ns + dead-time insertion t_DEAD ~ 215 ns (floating/grounded DT)
+*   - Gate drive stages: 0.75A peak source (~6.0 Ohm low-V Ron), 1.5A peak sink (~1.5 Ohm low-V Ron)
+*   - Fully C-infinity smooth (tanh + RC) for reliable ngspice .op and .tran convergence
+*
+* Pin order matches TI SLVSFG5D Table 6-1 (RGE VQFN-24-EP) & GS_Gate_Drivers:DRV8300DRGER:
+*   1=INLA  2=INLB  3=INLC  4=GVDD  5=MODE  6=GND   7=NC    8=NC
+*   9=GLC   10=GLB  11=GLA  12=SHC  13=GHC  14=BSTC 15=SHB  16=GHB
+*   17=BSTB 18=SHA  19=GHA  20=BSTA 21=DT   22=INHA 23=INHB 24=INHC
+*   25=EP
+.SUBCKT DRV8300DRGER 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25
+* Benign high-Z ties for NC, DT, and EP (avoids singular matrix if floating or short loop if wired to GND)
+R_NC7  7 6 100Meg
+R_NC8  8 6 100Meg
+R_DT  21 6 100Meg
+R_EP  25 6 1G
+
+* GVDD quiescent current (~800 uA)
+B_IGVDD 4 6 I = 800u * 0.5 * (1 + tanh((V(4,6) - 2.0) / 0.3))
+R_GVDD_LK 4 6 10Meg
+
+* MODE pin: 200 kOhm pull-down to GND; > 2.15V selects inverted INLx mode
+R_MODE 5 6 200k
+C_MODE 5 6 10p
+B_MODE n_mode 0 V = 0.5 * (1 + tanh((V(5,6) - 2.15) / 0.15))
+
+* GVDDUV comparator with smooth hysteresis: 4.60V rising / 4.35V falling (mid=4.475V, +/-0.125V)
+B_GUV_RAW n_guv_raw 0 V = 0.5 * (1 + tanh((V(4,6) - 4.475 + 0.125 * (2 * V(n_guv) - 1)) / 0.02))
+R_GUV n_guv_raw n_guv 1k
+C_GUV n_guv 0 50p
+
+* Three independent half-bridge gate driver channels
+*                     inh inl gvdd gnd bst gh sh gl mode   guv
+X_PHA 22  1 4 6 20 19 18 11 n_mode n_guv DRV8300_PHASE
+X_PHB 23  2 4 6 17 16 15 10 n_mode n_guv DRV8300_PHASE
+X_PHC 24  3 4 6 14 13 12  9 n_mode n_guv DRV8300_PHASE
+.ENDS DRV8300DRGER
+
+.SUBCKT DRV8300_PHASE inh inl gvdd gnd bst gh sh gl n_mode n_guv
+* Logic input bias: 200 kOhm pull-down on INHx; 200 kOhm pull-down (MODE=0) or pull-up to 5V (MODE=1) on INLx
+R_INH inh gnd 200k
+C_INH inh gnd 10p
+B_INL_BIAS inl gnd I = ((1 - V(n_mode)) * V(inl,gnd) + V(n_mode) * (V(inl,gnd) - 5.0)) / 200k
+C_INL inl gnd 10p
+
+* Input threshold comparators centered at 1.4V
+B_HI_RAW n_hi_raw 0 V = 0.5 * (1 + tanh((V(inh,gnd) - 1.4) / 0.08))
+B_LO_IN  n_lo_in  0 V = 0.5 * (1 + tanh((V(inl,gnd) - 1.4) / 0.08))
+B_LO_RAW n_lo_raw 0 V = (1 - V(n_mode)) * V(n_lo_in) + V(n_mode) * (1 - V(n_lo_in))
+
+* Cross-conduction (shoot-through) interlock: if both active HIGH -> both commands forced OFF
+B_H_CMD n_h_cmd 0 V = V(n_hi_raw) * (1 - V(n_lo_raw))
+B_L_CMD n_l_cmd 0 V = V(n_lo_raw) * (1 - V(n_hi_raw))
+
+* Stage 1: Symmetric propagation delay (~125 ns: 1k * 180p * ln(2) = 125 ns)
+R_PDH n_h_cmd n_h_pd 1k
+C_PDH n_h_pd 0 180p
+B_H_SQ n_h_sq 0 V = 0.5 * (1 + tanh((V(n_h_pd) - 0.5) / 0.04))
+
+R_PDL n_l_cmd n_l_pd 1k
+C_PDL n_l_pd 0 180p
+B_L_SQ n_l_sq 0 V = 0.5 * (1 + tanh((V(n_l_pd) - 0.5) / 0.04))
+
+* Stage 2: Asymmetric dead-time insertion (~215 ns turn-ON delay, ~5 ns fast turn-OFF)
+C_DTH n_h_dt 0 310p
+B_DTH n_h_sq n_h_dt I = (V(n_h_sq) - V(n_h_dt)) * (0.001 + 0.049 * 0.5 * (1 + tanh((V(n_h_dt) - V(n_h_sq)) / 0.02)))
+B_H_DRV n_h_drv 0 V = 0.5 * (1 + tanh((V(n_h_dt) - 0.5) / 0.03))
+
+C_DTL n_l_dt 0 310p
+B_DTL n_l_sq n_l_dt I = (V(n_l_sq) - V(n_l_dt)) * (0.001 + 0.049 * 0.5 * (1 + tanh((V(n_l_dt) - V(n_l_sq)) / 0.02)))
+B_L_DRV n_l_drv 0 V = 0.5 * (1 + tanh((V(n_l_dt) - 0.5) / 0.03))
+
+* Integrated bootstrap diode (GVDD -> BSTx) & quiescent BST-SH leakage (~50 uA @ 10V)
+D_BST gvdd bst D_DRV_BST
+R_BST_SH bst sh 200k
+
+* Per-phase BSTUV comparator with smooth hysteresis: 4.20V rising / 4.00V falling (mid=4.10V, +/-0.10V)
+B_BUV_RAW n_buv_raw 0 V = 0.5 * (1 + tanh((V(bst,sh) - 4.10 + 0.10 * (2 * V(n_buv) - 1)) / 0.02))
+R_BUV n_buv_raw n_buv 1k
+C_BUV n_buv 0 50p
+
+* Output stage enables (0 -> Hi-Z)
+B_LS_EN n_ls_en 0 V = V(n_guv)
+B_HS_EN n_hs_en 0 V = V(n_guv) * V(n_buv)
+
+* High-side gate driver (GHx): 0.75A source (6.0 Ohm linear), 1.5A sink (1.5 Ohm linear), 10 MOhm Hi-Z
+B_GH_UP bst gh I = V(n_hs_en) * V(n_h_drv) * 0.75 * tanh(V(bst,gh) / 4.5)
+B_GH_DN gh  sh I = V(n_hs_en) * (1 - V(n_h_drv)) * 1.50 * tanh(V(gh,sh) / 2.25)
+R_GH_HIZ gh sh 10Meg
+C_GH_PAR gh sh 10p
+
+* Low-side gate driver (GLx): 0.75A source (6.0 Ohm linear), 1.5A sink (1.5 Ohm linear), 10 MOhm Hi-Z
+B_GL_UP gvdd gl I = V(n_ls_en) * V(n_l_drv) * 0.75 * tanh(V(gvdd,gl) / 4.5)
+B_GL_DN gl  gnd I = V(n_ls_en) * (1 - V(n_l_drv)) * 1.50 * tanh(V(gl,gnd) / 2.25)
+R_GL_HIZ gl gnd 10Meg
+C_GL_PAR gl gnd 10p
+
+.MODEL D_DRV_BST D (IS=1e-14 N=1.15 RS=15 BV=130 IBV=100u CJO=10p VJ=0.7 M=0.4 TT=15n)
+.ENDS DRV8300_PHASE
