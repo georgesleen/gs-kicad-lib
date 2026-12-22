@@ -22,8 +22,8 @@
 		(uuid "c9017b49-94cc-476b-ad3c-a87cd35aa48d")
 		(effects
 			(font
-				(size 0.25 0.25)
-				(thickness 0.0625)
+				(size 0.6 0.6)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -53,16 +53,17 @@
 	)
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
-	(fp_circle
-		(center -1.09 0)
-		(end -1.04 0)
+	(fp_poly
+		(pts
+			(xy -1.04 0) (xy -1.37 -0.24) (xy -1.37 0.24)
+		)
 		(stroke
-			(width 0.1)
+			(width 0.12)
 			(type solid)
 		)
-		(fill no)
+		(fill yes)
 		(layer "F.SilkS")
-		(uuid "f9c4b900-1bd2-4cd7-b68a-9a5a3212d150")
+		(uuid "a48c0cd0-1b84-416d-9118-c0380d8e77ce")
 	)
 	(fp_line
 		(start -0.93 -0.47)
@@ -171,7 +172,7 @@
 		(effects
 			(font
 				(size 0.25 0.25)
-				(thickness 0.04)
+				(thickness 0.06)
 			)
 		)
 	)

@@ -13,19 +13,19 @@
 		(effects
 			(font
 				(size 0.6 0.6)
-				(thickness 0.075)
+				(thickness 0.15)
 			)
 		)
 	)
-	(property "Value" "${REFERENCE}"
-		(at 0 1.25 0)
+	(property "Value" "MSK12CO2"
+		(at 0 4.25 0)
 		(unlocked yes)
 		(layer "F.Fab")
 		(uuid "6665b775-e82a-41d1-8077-d23197711e78")
 		(effects
 			(font
 				(size 0.6 0.6)
-				(thickness 0.075)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -177,6 +177,18 @@
 		(layer "F.SilkS")
 		(uuid "ed56d73d-c130-476d-ab31-440a869511c4")
 	)
+	(fp_poly
+		(pts
+			(xy -1.485 -1.52) (xy -1.815 -1.76) (xy -1.815 -1.28)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "89764987-81b1-4255-a721-4264995dddd4")
+	)
 	(fp_circle
 		(center -1.375 0.28)
 		(end -1.185 0.28)
@@ -289,6 +301,17 @@
 		(fill no)
 		(layer "F.Fab")
 		(uuid "f05a5aaa-112c-495f-bcb9-b9711a76545b")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.125 0.5 0)
+		(layer "F.Fab")
+		(uuid "9dff5141-9236-45f1-966d-ad437f351a91")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
 	)
 	(pad "" np_thru_hole circle
 		(at -1.375 0.28)

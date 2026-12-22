@@ -413,6 +413,18 @@
 		(layer "F.SilkS")
 		(uuid "0df15143-e30e-42f1-b0d9-0108fcddac88")
 	)
+	(fp_poly
+		(pts
+			(xy -5.13 -1.78) (xy -5.46 -2.02) (xy -5.46 -1.54)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "d8007ecc-7264-4bdb-939e-ea2ee89e9c57")
+	)
 	(fp_circle
 		(center -3 -2.38)
 		(end -2.85 -2.38)

@@ -22,8 +22,8 @@
 		(uuid "60bf2443-a5ca-4004-86b4-961d852b2742")
 		(effects
 			(font
-				(size 0.4 0.4)
-				(thickness 0.1)
+				(size 0.6 0.6)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -203,7 +203,7 @@
 		(uuid "1600caf7-d436-4d97-b717-e1bb3181e092")
 		(effects
 			(font
-				(size 0.4 0.4)
+				(size 0.6 0.6)
 				(thickness 0.15)
 			)
 		)

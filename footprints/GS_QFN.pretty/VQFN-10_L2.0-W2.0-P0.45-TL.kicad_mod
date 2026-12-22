@@ -140,17 +140,6 @@
 		(layer "F.SilkS")
 		(uuid "c973b748-aa48-492b-a187-ef190220bb48")
 	)
-	(fp_circle
-		(center -1 -1)
-		(end -0.97 -1)
-		(stroke
-			(width 0.06)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.SilkS")
-		(uuid "7c21497d-8371-4810-a881-b899afa484cb")
-	)
 	(fp_poly
 		(pts
 			(xy -1.524 -1.016) (xy -1.778 -1.27) (xy -1.778 -0.762)
@@ -220,8 +209,8 @@
 		(uuid "51e789bc-7ea9-4420-86d6-919252be0258")
 		(effects
 			(font
-				(size 0.6 0.6)
-				(thickness 0.15)
+				(size 0.5 0.5)
+				(thickness 0.12)
 			)
 		)
 	)

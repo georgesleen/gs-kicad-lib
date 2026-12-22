@@ -11,7 +11,7 @@
 		(uuid "79190826-681c-4fdc-b12c-3f8b6154fbab")
 		(effects
 			(font
-				(size 1 1)
+				(size 0.6 0.6)
 				(thickness 0.15)
 			)
 		)
@@ -22,7 +22,7 @@
 		(uuid "7c6bb9df-d0fb-4fc6-85db-faa2fbb7e2da")
 		(effects
 			(font
-				(size 1 1)
+				(size 0.6 0.6)
 				(thickness 0.15)
 			)
 		)
@@ -231,8 +231,8 @@
 		(uuid "8c174789-8e4c-4a28-9d51-3650bdcb2856")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.15)
+				(size 0.45 0.45)
+				(thickness 0.11)
 			)
 		)
 	)
