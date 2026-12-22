@@ -7,6 +7,11 @@ resolution-markers = [
 ]
 
 [[package]]
+name = "askiff"
+version = "0.0.0"
+source = { git = "https://github.com/georgesleen/askiff?rev=45aa532cb9be8a9d8e131a957967d57bffac723b#45aa532cb9be8a9d8e131a957967d57bffac723b" }
+
+[[package]]
 name = "easyeda2kicad"
 version = "1.0.1"
 source = { registry = "https://pypi.org/simple" }
@@ -29,8 +34,9 @@ requires-dist = [{ name = "kicad-partsmith", git = "https://github.com/georgesle
 [[package]]
 name = "kicad-partsmith"
 version = "0.1.0"
-source = { git = "https://github.com/georgesleen/kicad-partsmith#3f6e1fc9bba71fb82fdd78709ed6ec16645dae4d" }
+source = { git = "https://github.com/georgesleen/kicad-partsmith#3d8194a4fd02ea789cd7b8020ab0fabdaa20ca6c" }
 dependencies = [
+    { name = "askiff" },
     { name = "easyeda2kicad" },
     { name = "prompt-toolkit" },
 ]

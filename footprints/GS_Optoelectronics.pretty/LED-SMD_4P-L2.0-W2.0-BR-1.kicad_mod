@@ -9,7 +9,7 @@
 		(uuid "d9942cb8-6881-440a-8ab7-be37ee62e528")
 		(effects
 			(font
-				(size 1 1)
+				(size 0.6 0.6)
 				(thickness 0.15)
 			)
 		)
@@ -20,7 +20,7 @@
 		(uuid "fbb38df7-5c9e-4c5d-a0db-504cc09fbf56")
 		(effects
 			(font
-				(size 1 1)
+				(size 0.6 0.6)
 				(thickness 0.15)
 			)
 		)
@@ -79,17 +79,6 @@
 		)
 		(layer "F.SilkS")
 		(uuid "12ff536c-8c2e-444d-a3c6-ed935db79789")
-	)
-	(fp_circle
-		(center 1 1)
-		(end 1.03 1)
-		(stroke
-			(width 0.06)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.SilkS")
-		(uuid "768c522f-bd13-4e86-8013-f38f0371171d")
 	)
 	(fp_poly
 		(pts
@@ -174,8 +163,8 @@
 		(uuid "750373d5-289b-44fe-88e3-0a68cf4e6b75")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.15)
+				(size 0.5 0.5)
+				(thickness 0.12)
 			)
 		)
 	)

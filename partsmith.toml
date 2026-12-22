@@ -35,3 +35,12 @@ Diodes = "discrete diodes and rectifiers"
 # value = "USB_C_Socket_{capability_short}"
 # description = ["USB Type-C receptacle", "{capability}", "{contacts} contacts", "{mounting}"]
 # reference = "J"
+
+# Footprint conventions that `partsmith fp check` enforces and `partsmith fp fix`
+# applies. Text sizes are in millimetres; exclude holds globs relative to the
+# footprint directory.
+[tool.partsmith.footprint]
+text_size = 0.6
+text_thickness = 0.15
+pin1_marker = "arrow"
+exclude = ["GS_Virtual.pretty/*"]
