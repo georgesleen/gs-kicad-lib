@@ -1,0 +1,87 @@
+* Datasheet-calibrated ngspice behavioral model for Nexperia 74LVC1G74DP,125 (LCSC C458768)
+* Single Positive-Edge-Triggered D Flip-Flop with Async Set (~SD) & Reset (~RD) (TSSOP-8)
+* Based on Nexperia 74LVC1G74 Rev. 16 typical 25 C specifications (VCC = 3.3V):
+*   - Supply range: 1.65V to 5.5V, I_CC ~ 20 uA
+*   - 5.5V-tolerant inputs: 10 MOhm || 4 pF with lower ESD diode only (NO upper clamp to VCC)
+*   - Classic 6-NAND positive-edge-triggered master-slave D-FF with async active-LOW ~SD and ~RD
+*   - Propagation delay: t_pd(CP->Q) ~ 3.5 ns, t_pd(~RD->Q) ~ 3.0 ns
+*   - Push-pull outputs Q and ~Q (~15 Ohm source/sink, swinging rail-to-rail [GND, VCC])
+*
+* Pin order matches GS_Logic:74LVC1G74DP and TSSOP-8:
+*   1=CP  2=D  3=QN (~Q)  4=GND  5=Q  6=RDN (~RD)  7=SDN (~SD)  8=VCC
+.SUBCKT 74LVC1G74 1 2 3 4 5 6 7 8
+* Supply-valid gate and quiescent current (~20 uA when VCC - GND > 1.0 V)
+B_PWR n_pwr 0 V = 0.5 * (1 + tanh((V(8,4) - 1.0) / 0.1))
+B_ICC 8 4 I = 20u * V(n_pwr) + V(8,4) / 10Meg
+
+* 5.5V-tolerant inputs (10 MOhm || 4 pF, lower ESD diode only)
+R_CP  1 4 10Meg
+C_CP  1 4 4p
+D_CP  4 1 D_LVC74_ESD
+
+R_D   2 4 10Meg
+C_D   2 4 4p
+D_D   4 2 D_LVC74_ESD
+
+R_RDN 6 4 10Meg
+C_RDN 6 4 4p
+D_RDN 4 6 D_LVC74_ESD
+
+R_SDN 7 4 10Meg
+C_SDN 7 4 4p
+D_SDN 4 7 D_LVC74_ESD
+
+* Smooth CMOS input thresholds centered at 0.5 * V(VCC, GND)
+B_IC  n_c 0 V = 0.5 * (1 + tanh((V(1,4) - 0.5 * V(8,4)) / 0.08))
+B_ID  n_d 0 V = 0.5 * (1 + tanh((V(2,4) - 0.5 * V(8,4)) / 0.08))
+B_IR  n_r 0 V = 0.5 * (1 + tanh((V(6,4) - 0.5 * V(8,4)) / 0.08))
+B_IS  n_s 0 V = 0.5 * (1 + tanh((V(7,4) - 0.5 * V(8,4)) / 0.08))
+
+* 6-NAND positive-edge-triggered master-slave D flip-flop core (~1.0 ns/gate RC delay)
+* Master latch 1 (Set side): n1 = NAND3(S, n4, n2), n2 = NAND3(n1, C, R)
+B_G1 n1_raw 0 V = 0.5 * (1 + tanh((0.50 - V(n_s) * V(n4) * V(n2)) / 0.10))
+R_G1 n1_raw n1 1k
+C_G1 n1 0 1.4p
+
+B_G2 n2_raw 0 V = 0.5 * (1 + tanh((0.50 - V(n1) * V(n_c) * V(n_r)) / 0.10))
+R_G2 n2_raw n2 1k
+C_G2 n2 0 1.4p
+
+* Master latch 2 (Reset side): n3 = NAND3(n2, C, n4), n4 = NAND3(n3, D, R)
+B_G3 n3_raw 0 V = 0.5 * (1 + tanh((0.50 - V(n2) * V(n_c) * V(n4)) / 0.10))
+R_G3 n3_raw n3 1k
+C_G3 n3 0 1.4p
+
+B_G4 n4_raw 0 V = 0.5 * (1 + tanh((0.50 - V(n3) * V(n_d) * V(n_r)) / 0.10))
+R_G4 n4_raw n4 1k
+C_G4 n4 0 1.4p
+
+* Slave output latch: q = NAND3(S, n2, qn), qn = NAND3(q, n3, R)
+* Slight deterministic threshold offset (0.48 vs 0.52) breaks .op symmetry cleanly when ~SD=~RD=1
+B_G5 nq_raw  0 V = 0.5 * (1 + tanh((0.48 - V(n_s) * V(n2) * V(nqn)) / 0.10))
+R_G5 nq_raw  nq  1k
+C_G5 nq  0 1.5p
+
+B_G6 nqn_raw 0 V = 0.5 * (1 + tanh((0.52 - V(nq) * V(n3) * V(n_r)) / 0.10))
+R_G6 nqn_raw nqn 1k
+C_G6 nqn 0 1.5p
+
+* Output buffer sharp drivers (enabled when VCC valid)
+B_DRV_Q  n_drv_q  0 V = V(n_pwr) * 0.5 * (1 + tanh((V(nq)  - 0.5) / 0.06))
+B_DRV_QN n_drv_qn 0 V = V(n_pwr) * 0.5 * (1 + tanh((V(nqn) - 0.5) / 0.06))
+
+* Rail-to-rail push-pull output stages (~15 Ohm source/sink, energy-conserving)
+* Q = pin 5
+B_Q_OH  8 5 I = V(n_drv_q) * V(8,5) / 15.0
+B_Q_OL  5 4 I = (1 - V(n_drv_q)) * V(5,4) / 15.0
+R_Q_LK  5 4 10Meg
+C_Q_PAR 5 4 3p
+
+* ~Q = pin 3
+B_QN_OH  8 3 I = V(n_drv_qn) * V(8,3) / 15.0
+B_QN_OL  3 4 I = (1 - V(n_drv_qn)) * V(3,4) / 15.0
+R_QN_LK  3 4 10Meg
+C_QN_PAR 3 4 3p
+
+.MODEL D_LVC74_ESD D (IS=1e-12 N=1.1 RS=5)
+.ENDS 74LVC1G74

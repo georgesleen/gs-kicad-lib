@@ -1,0 +1,46 @@
+* Datasheet-calibrated ngspice behavioral model for Microchip MCP6567T-E/SN (LCSC C623754)
+* Dual 34ns, 1.8V-5.5V, Low-Power, Rail-to-Rail Input, Open-Drain Output Comparator (SOIC-8)
+* Based on Microchip DS20002143G typical 25 C specifications (VDD = 5.0V):
+*   - Supply range: 1.8V to 5.5V, IQ ~ 100 uA per channel (200 uA total)
+*   - Rail-to-rail inputs: 10 MOhm || 4 pF modeled per input
+*   - Internal input hysteresis: ~2.5 mV (+/- 1.25 mV around threshold)
+*   - Propagation delay: ~34 ns (RC pole + smooth tanh output buffer)
+*   - True open-drain output: pulls down to VSS via ~30 Ohm when V(IN+) < V(IN-)
+*     (V_OL ~ 0.10 V @ 3.3 mA); 10 MOhm || 8 pF to VSS when OFF with ZERO upper
+*     clamp diode to VDD (supports mixed-rail pull-up e.g. 3.3V pull-up on 5V VDD)
+*
+* Pin order matches GS_Comparators:MCP6567T-E_SN and SOIC-8:
+*   1=OUTA  2=INA-  3=INA+  4=VSS  5=INB+  6=INB-  7=OUTB  8=VDD
+.SUBCKT MCP6567 1 2 3 4 5 6 7 8
+* Supply-valid gate (smoothly enabled above ~1.4 V) and total quiescent current (~200 uA)
+B_SUP_OK n_sup_ok 0 V = 0.5 * (1 + tanh((V(8,4) - 1.4) / 0.15))
+B_IQ     8 4 I = 200u * V(n_sup_ok) + V(8,4) / 10Meg
+
+* Two independent open-drain comparator channels
+X_CHA 3 2 1 8 4 n_sup_ok MCP6567_CH
+X_CHB 5 6 7 8 4 n_sup_ok MCP6567_CH
+.ENDS MCP6567
+
+.SUBCKT MCP6567_CH inp inn out vdd vss sup_ok
+* High-Z rail-to-rail inputs (10 MOhm || 4 pF per input)
+R_INP  inp vss 10Meg
+C_INP  inp vss 4p
+R_INN  inn vss 10Meg
+C_INN  inn vss 4p
+R_DIFF inp inn 10Meg
+
+* Comparator gain stage with ~2.5 mV internal hysteresis (+/- 1.25 mV smooth feedback)
+B_CMP n_cmp 0 V = 0.5 * (1 + tanh((V(inp,inn) + 1.25m * (2 * V(n_del) - 1)) / 0.25m))
+
+* ~34 ns propagation delay pole (1k * 48p * ln(2) = 33.3 ns)
+R_DEL n_cmp n_del 1k
+C_DEL n_del 0     48p
+
+* Smooth output gate drive: V(n_drv) = 1 when V(inp) > V(inn) (OFF/Hi-Z), 0 when V(inp) < V(inn) (ON/pull-down)
+B_DRV n_drv 0 V = 0.5 * (1 + tanh((V(n_del) - 0.5) / 0.04))
+
+* True open-drain NMOS pull-down to VSS only (R_on ~ 30 Ohm, NO path to VDD)
+B_OD     out vss I = V(sup_ok) * (1 - V(n_drv)) * (V(out,vss) / 30.0)
+R_OD_LK  out vss 10Meg
+C_OD_PAR out vss 8p
+.ENDS MCP6567_CH

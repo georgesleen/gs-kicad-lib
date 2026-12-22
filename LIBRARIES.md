@@ -12,7 +12,7 @@
 | [GS_Capacitor_0805](#gs-capacitor-0805) | 2 |
 | [GS_Capacitor_1206](#gs-capacitor-1206) | 1 |
 | [GS_Capacitor_THT](#gs-capacitor-tht) | 2 |
-| [GS_Comparators](#gs-comparators) | 2 |
+| [GS_Comparators](#gs-comparators) | 3 |
 | [GS_Connectors](#gs-connectors) | 10 |
 | [GS_Development_Boards](#gs-development-boards) | 3 |
 | [GS_Diodes](#gs-diodes) | 6 |
@@ -24,7 +24,7 @@
 | [GS_Inductors](#gs-inductors) | 5 |
 | [GS_LED_Drivers](#gs-led-drivers) | 1 |
 | [GS_Linear_Regulators](#gs-linear-regulators) | 4 |
-| [GS_Logic](#gs-logic) | 1 |
+| [GS_Logic](#gs-logic) | 2 |
 | [GS_MCU](#gs-mcu) | 2 |
 | [GS_Optoelectronic](#gs-optoelectronic) | 9 |
 | [GS_Oscillators](#gs-oscillators) | 1 |
@@ -94,6 +94,7 @@
 
 - **LM311** — Voltage Comparator, DIP-8/SOIC-8
 - **TLV3201AIDBVR** — 40ns push-pull comparator, 2.7V-5.5V, rail-to-rail input, 40uA Iq, SOT-23-5, JLC Extended
+- **MCP6567T-E_SN** — Dual 34ns open-drain comparator, 1.8V-5.5V, rail-to-rail input, 100uA/ch Iq, SOIC-8, JLC Extended
 
 ## GS_Connectors
 
@@ -170,6 +171,7 @@
 ## GS_Logic
 
 - **74LVC08APW** — Quad 2-input AND gate, 1.2V-3.6V supply, 5.5V-tolerant inputs, +/-24mA output, TSSOP-14, JLC Extended
+- **74LVC1G74DP** — Single positive-edge-triggered D flip-flop with async set/reset, 1.65V-5.5V, 5.5V-tolerant inputs, +/-24mA output, TSSOP-8, JLC Extended
 
 ## GS_MCU
 
