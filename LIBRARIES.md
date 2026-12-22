@@ -39,7 +39,7 @@
 | [GS_Switches](#gs-switches) | 4 |
 | [GS_Switching_Regulators](#gs-switching-regulators) | 7 |
 | [GS_Transistors](#gs-transistors) | 7 |
-| [GS_Virtual](#gs-virtual) | 4 |
+| [GS_Virtual](#gs-virtual) | 5 |
 | [GS_Voltage_References](#gs-voltage-references) | 1 |
 
 ## GS_ADC
@@ -334,6 +334,7 @@
 
 - **ENPH253_Logo** — ENPH 253 Team Logo
 - **NetTie_2** — Net tie, 2 pins
+- **SolderJumper_2_Open** — 2-pole Solder Jumper, open
 - **SolderJumper_3_Bridged12** — 3-pole Solder Jumper, pins 1+2 closed/bridged
 - **UBC_Sailbot_Logo** — UBC Sailbot Logo
 

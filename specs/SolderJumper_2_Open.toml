@@ -1,0 +1,12 @@
+# Rebuild with: partsmith sym apply --replace specs/SolderJumper_2_Open.toml
+symbol = "GS_Virtual:SolderJumper_2_Open"
+template = "Jumper:SolderJumper_2_Open"
+
+[fields]
+"Value" = { value = "SolderJumper_2_Open", hidden = false }
+"Footprint" = { value = "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm", hidden = true }
+"Datasheet" = { value = "", hidden = true }
+"Description" = { value = "2-pole Solder Jumper, open", hidden = true }
+"SPICE Warning Override" = { value = "Virtual Part", hidden = true }
+"ki_keywords" = { value = "Solder Jumper SPST", hidden = true }
+"ki_fp_filters" = { value = "SolderJumper*Open*", hidden = true }
