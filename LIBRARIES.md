@@ -7,7 +7,7 @@
 | [GS_ADC](#gs-adc) | 1 |
 | [GS_Acoustic](#gs-acoustic) | 1 |
 | [GS_Amplifiers](#gs-amplifiers) | 1 |
-| [GS_Capacitor_0402](#gs-capacitor-0402) | 3 |
+| [GS_Capacitor_0402](#gs-capacitor-0402) | 8 |
 | [GS_Capacitor_0603](#gs-capacitor-0603) | 14 |
 | [GS_Capacitor_0805](#gs-capacitor-0805) | 2 |
 | [GS_Capacitor_1206](#gs-capacitor-1206) | 1 |
@@ -31,7 +31,7 @@
 | [GS_PMIC](#gs-pmic) | 5 |
 | [GS_Power_Symbols](#gs-power-symbols) | 30 |
 | [GS_Protection_Circuitry](#gs-protection-circuitry) | 1 |
-| [GS_Resistor_0402](#gs-resistor-0402) | 6 |
+| [GS_Resistor_0402](#gs-resistor-0402) | 21 |
 | [GS_Resistor_0603](#gs-resistor-0603) | 26 |
 | [GS_Resistor_0805](#gs-resistor-0805) | 2 |
 | [GS_Resistor_2512](#gs-resistor-2512) | 2 |
@@ -56,9 +56,14 @@
 
 ## GS_Capacitor_0402
 
-- **C_0402_100nF** — 100nF 10% Unpolarized Capacitor, 16V Max Voltage, X7R, JLC Basic
+- **C_0402_100nF** — 100nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R
 - **C_0402_14pF** — 14pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Extended
 - **C_0402_4.7uF** — 4.7uF 20% Unpolarized Capacitor, 10V Max Voltage, X5R, JLC Basic
+- **C_0402_1uF** — 1uF 10% Unpolarized Capacitor, 25V Max Voltage, X5R
+- **C_0402_10nF** — 10nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R
+- **C_0402_10pF** — 10pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G
+- **C_0402_33pF** — 33pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G
+- **C_0402_3.3nF** — 3.3nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R
 
 ## GS_Capacitor_0603
 
@@ -261,6 +266,21 @@
 - **R_0402_10k** — 10k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic
 - **R_0402_330R** — 330R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic
 - **R_0402_5.1k** — 5.1k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic
+- **R_0402_0R** — 0R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 800ppm
+- **R_0402_10R** — 10R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 200ppm
+- **R_0402_33R** — 33R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
+- **R_0402_100R** — 100R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
+- **R_0402_120R** — 120R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
+- **R_0402_470R** — 470R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
+- **R_0402_680R** — 680R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
+- **R_0402_2k** — 2k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
+- **R_0402_15k** — 15k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
+- **R_0402_27k** — 27k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
+- **R_0402_51k** — 51k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
+- **R_0402_120k** — 120k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
+- **R_0402_150k** — 150k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
+- **R_0402_470k** — 470k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
+- **R_0402_1M** — 1M 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
 
 ## GS_Resistor_0603
 
