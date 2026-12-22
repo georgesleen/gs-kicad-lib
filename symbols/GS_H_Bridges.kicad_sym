@@ -105,7 +105,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "Motor Driver ICs"
+		(property "JLCPCB Part Class" "Extended"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -116,13 +116,15 @@
 				)
 			)
 		)
-		(property "JLCPCB Part Class" "Extended"
+		(property "ki_keywords" "Motor Driver ICs"
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(symbol "DRV8876PWPR_0_1"

@@ -1,13 +1,17 @@
 (kicad_symbol_lib
-	(version 20241209)
+	(version 20251024)
 	(generator "kicad_symbol_editor")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(symbol "ESP32-PICO-KIT-1"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
 			(at 12.7 29.718 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16,6 +20,8 @@
 		)
 		(property "Value" "ESP32_PICO-1"
 			(at 8.89 -30.226 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24,47 +30,57 @@
 		)
 		(property "Footprint" "GS_Development_Boards:ESP32_PICO_1_DEV_KIT"
 			(at -0.254 35.814 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" "https://docs.espressif.com/projects/esp-idf/en/v4.4/esp32/hw-reference/esp32/get-started-pico-kit-1.html"
 			(at -0.508 41.148 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "ESP32 development board"
 			(at -0.254 45.974 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "development board esp32"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 		(property "Field Validation Override" "Breakout board"
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "ki_keywords" "development board esp32"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "ESP32-PICO-KIT-1_1_1"
@@ -80,180 +96,278 @@
 				)
 			)
 			(pin bidirectional line
-				(at -17.78 19.05 0)
+				(at -17.78 -13.97 0)
 				(length 3.81)
-				(name "GPIO36"
+				(name "GPIO0"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "VP"
+				(number "0"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(alternate "ADC1_CH0" input line)
-				(alternate "RTC_GPIO0" bidirectional line)
+				(alternate "ADC2_CH1" input line)
+				(alternate "CLK_OUT1" output clock)
+				(alternate "EMAC_TX_CLK" bidirectional clock)
+				(alternate "RTC_GPIO11" bidirectional line)
+				(alternate "TOUCH1" input line)
+			)
+			(pin output line
+				(at 17.78 -6.35 180)
+				(length 3.81)
+				(name "TX0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CLK_OUT3" output clock)
+				(alternate "EMAC_RXD2" input line)
+				(alternate "GPIO1" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -17.78 16.51 0)
+				(at -17.78 -8.89 0)
 				(length 3.81)
-				(name "GPIO39"
+				(name "GPIO2"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "VN"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(alternate "ADC1_CH3" input line)
-				(alternate "RTC_GPIO3" bidirectional line)
+				(alternate "ADC2_CH2" input line)
+				(alternate "HS2_DATA0" bidirectional line)
+				(alternate "HSPIWP" bidirectional line)
+				(alternate "RTC_GPIO12" bidirectional line)
+				(alternate "SD_DATA0" bidirectional line)
+				(alternate "TOUCH2" input line)
+			)
+			(pin input line
+				(at 17.78 -3.81 180)
+				(length 3.81)
+				(name "RX0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CLK_OUT2" output clock)
+				(alternate "GPIO3" bidirectional line)
+			)
+			(pin power_in line
+				(at -10.16 31.75 270)
+				(length 3.81)
+				(name "3V3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3V3"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 31.75 270)
+				(length 3.81)
+				(name "3V3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3V3"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
 			)
 			(pin bidirectional line
-				(at -17.78 13.97 0)
+				(at -17.78 -11.43 0)
 				(length 3.81)
-				(name "GPIO25"
+				(name "GPIO4"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "25"
+				(number "4"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(alternate "ADC2_CH8" input line)
-				(alternate "DAC_1" output line)
-				(alternate "EMAC_RXD0" input line)
-				(alternate "RTC_GPIO6" bidirectional line)
+				(alternate "ADC2_CH0" input line)
+				(alternate "EMAC_TX_ER" output line)
+				(alternate "HS2_DATA1" bidirectional line)
+				(alternate "HSPIHD" bidirectional line)
+				(alternate "RTC_GPIO10" bidirectional line)
+				(alternate "SD_DATA1" bidirectional line)
+				(alternate "TOUCH0" input line)
 			)
 			(pin bidirectional line
-				(at -17.78 11.43 0)
+				(at 17.78 3.81 180)
 				(length 3.81)
-				(name "GPIO26"
+				(name "GPIO5"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "26"
+				(number "5"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(alternate "ADC2_CH9" input line)
-				(alternate "DAC_2" output line)
-				(alternate "EMAC_RXD1" input line)
-				(alternate "RTC_GPIO7" bidirectional line)
+				(alternate "EMAC_RX_CLK" bidirectional clock)
+				(alternate "HS1_DATA6" bidirectional line)
+				(alternate "VSPICS0" output line)
+			)
+			(pin power_in line
+				(at 5.08 31.75 270)
+				(length 3.81)
+				(name "5V"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5V"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
 			)
 			(pin bidirectional line
-				(at -17.78 8.89 0)
+				(at 17.78 6.35 180)
 				(length 3.81)
-				(name "GPIO32"
+				(name "GPIO7"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "32"
+				(number "7"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(alternate "32K_XP" bidirectional line)
-				(alternate "ADC1_CH4" input line)
-				(alternate "RTC_GPIO9" bidirectional line)
-				(alternate "TOUCH9" input line)
+				(alternate "HS1_DATA0" bidirectional line)
+				(alternate "SD_DATA0" bidirectional line)
+				(alternate "U2RTS" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -17.78 6.35 0)
+				(at 17.78 8.89 180)
 				(length 3.81)
-				(name "GPIO33"
+				(name "GPIO8"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "33"
+				(number "8"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(alternate "32K_XN" bidirectional line)
-				(alternate "ADC1_CH5" input line)
-				(alternate "RTC_GPIO8" bidirectional line)
-				(alternate "TOUCH8" input line)
+				(alternate "HS1_DATA1" bidirectional line)
+				(alternate "SD_DATA1" bidirectional line)
+				(alternate "U2CTS" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -17.78 3.81 0)
+				(at 17.78 -1.27 180)
 				(length 3.81)
-				(name "GPIO27"
+				(name "GPIO9"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "27"
+				(number "9"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(alternate "ADC2_CH7" input line)
-				(alternate "EMAC_RX_DV" bidirectional line)
-				(alternate "RTC_GPIO17" bidirectional line)
-				(alternate "TOUCH7" input line)
+				(alternate "HS1_DATA2" bidirectional line)
+				(alternate "SD_DATA2" bidirectional line)
+				(alternate "SPIHD" bidirectional line)
+				(alternate "U1RXD" input line)
 			)
 			(pin bidirectional line
-				(at -17.78 1.27 0)
+				(at 17.78 1.27 180)
 				(length 3.81)
-				(name "GPIO14"
+				(name "GPIO10"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "14"
+				(number "10"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(alternate "ADC2_CH6" input line)
-				(alternate "EMAC_TXD2" output line)
-				(alternate "HS2_CLK" bidirectional clock)
-				(alternate "HSPICLK" bidirectional clock)
-				(alternate "MTMS" bidirectional line)
-				(alternate "RTC_GPIO16" bidirectional line)
-				(alternate "SD_CLK" bidirectional clock)
-				(alternate "TOUCH6" input line)
+				(alternate "HS1_DATA3" bidirectional line)
+				(alternate "SD_DATA3" bidirectional line)
+				(alternate "SPIWP" output line)
+				(alternate "U1TXD" output line)
 			)
 			(pin bidirectional line
 				(at -17.78 -1.27 0)
@@ -308,6 +422,32 @@
 				(alternate "TOUCH4" input line)
 			)
 			(pin bidirectional line
+				(at -17.78 1.27 0)
+				(length 3.81)
+				(name "GPIO14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC2_CH6" input line)
+				(alternate "EMAC_TXD2" output line)
+				(alternate "HS2_CLK" bidirectional clock)
+				(alternate "HSPICLK" bidirectional clock)
+				(alternate "MTMS" bidirectional line)
+				(alternate "RTC_GPIO16" bidirectional line)
+				(alternate "SD_CLK" bidirectional clock)
+				(alternate "TOUCH6" input line)
+			)
+			(pin bidirectional line
 				(at -17.78 -6.35 0)
 				(length 3.81)
 				(name "GPIO15"
@@ -334,166 +474,25 @@
 				(alternate "TOUCH3" input line)
 			)
 			(pin bidirectional line
-				(at -17.78 -8.89 0)
+				(at 17.78 11.43 180)
 				(length 3.81)
-				(name "GPIO2"
+				(name "GPIO19"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "2"
+				(number "19"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(alternate "ADC2_CH2" input line)
-				(alternate "HS2_DATA0" bidirectional line)
-				(alternate "HSPIWP" bidirectional line)
-				(alternate "RTC_GPIO12" bidirectional line)
-				(alternate "SD_DATA0" bidirectional line)
-				(alternate "TOUCH2" input line)
-			)
-			(pin bidirectional line
-				(at -17.78 -11.43 0)
-				(length 3.81)
-				(name "GPIO4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(alternate "ADC2_CH0" input line)
-				(alternate "EMAC_TX_ER" output line)
-				(alternate "HS2_DATA1" bidirectional line)
-				(alternate "HSPIHD" bidirectional line)
-				(alternate "RTC_GPIO10" bidirectional line)
-				(alternate "SD_DATA1" bidirectional line)
-				(alternate "TOUCH0" input line)
-			)
-			(pin bidirectional line
-				(at -17.78 -13.97 0)
-				(length 3.81)
-				(name "GPIO0"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "0"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(alternate "ADC2_CH1" input line)
-				(alternate "CLK_OUT1" output clock)
-				(alternate "EMAC_TX_CLK" bidirectional clock)
-				(alternate "RTC_GPIO11" bidirectional line)
-				(alternate "TOUCH1" input line)
-			)
-			(pin input line
-				(at -17.78 -20.32 0)
-				(length 3.81)
-				(name "CHIP_PU"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "EN"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -10.16 31.75 270)
-				(length 3.81)
-				(name "3V3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3V3"
-					(effects
-						(font
-							(size 0 0)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -5.08 31.75 270)
-				(length 3.81)
-				(name "3V3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3V3"
-					(effects
-						(font
-							(size 0 0)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 0 -31.75 90)
-				(length 3.81)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "GND"
-					(effects
-						(font
-							(size 0 0)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 5.08 31.75 270)
-				(length 3.81)
-				(name "5V"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "5V"
-					(effects
-						(font
-							(size 0 0)
-						)
-					)
-				)
+				(alternate "EMAC_TXD0" output line)
+				(alternate "U0CTS" bidirectional line)
+				(alternate "VSPIQ" bidirectional line)
 			)
 			(pin bidirectional line
 				(at 17.78 19.05 180)
@@ -555,193 +554,114 @@
 				(alternate "VSPIWP" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 17.78 11.43 180)
+				(at -17.78 13.97 0)
 				(length 3.81)
-				(name "GPIO19"
+				(name "GPIO25"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "19"
+				(number "25"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(alternate "EMAC_TXD0" output line)
-				(alternate "U0CTS" bidirectional line)
-				(alternate "VSPIQ" bidirectional line)
+				(alternate "ADC2_CH8" input line)
+				(alternate "DAC_1" output line)
+				(alternate "EMAC_RXD0" input line)
+				(alternate "RTC_GPIO6" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 17.78 8.89 180)
+				(at -17.78 11.43 0)
 				(length 3.81)
-				(name "GPIO8"
+				(name "GPIO26"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "8"
+				(number "26"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(alternate "HS1_DATA1" bidirectional line)
-				(alternate "SD_DATA1" bidirectional line)
-				(alternate "U2CTS" bidirectional line)
+				(alternate "ADC2_CH9" input line)
+				(alternate "DAC_2" output line)
+				(alternate "EMAC_RXD1" input line)
+				(alternate "RTC_GPIO7" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 17.78 6.35 180)
+				(at -17.78 3.81 0)
 				(length 3.81)
-				(name "GPIO7"
+				(name "GPIO27"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "7"
+				(number "27"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(alternate "HS1_DATA0" bidirectional line)
-				(alternate "SD_DATA0" bidirectional line)
-				(alternate "U2RTS" bidirectional line)
+				(alternate "ADC2_CH7" input line)
+				(alternate "EMAC_RX_DV" bidirectional line)
+				(alternate "RTC_GPIO17" bidirectional line)
+				(alternate "TOUCH7" input line)
 			)
 			(pin bidirectional line
-				(at 17.78 3.81 180)
+				(at -17.78 8.89 0)
 				(length 3.81)
-				(name "GPIO5"
+				(name "GPIO32"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "5"
+				(number "32"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(alternate "EMAC_RX_CLK" bidirectional clock)
-				(alternate "HS1_DATA6" bidirectional line)
-				(alternate "VSPICS0" output line)
+				(alternate "32K_XP" bidirectional line)
+				(alternate "ADC1_CH4" input line)
+				(alternate "RTC_GPIO9" bidirectional line)
+				(alternate "TOUCH9" input line)
 			)
 			(pin bidirectional line
-				(at 17.78 1.27 180)
+				(at -17.78 6.35 0)
 				(length 3.81)
-				(name "GPIO10"
+				(name "GPIO33"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "10"
+				(number "33"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(alternate "HS1_DATA3" bidirectional line)
-				(alternate "SD_DATA3" bidirectional line)
-				(alternate "SPIWP" output line)
-				(alternate "U1TXD" output line)
-			)
-			(pin bidirectional line
-				(at 17.78 -1.27 180)
-				(length 3.81)
-				(name "GPIO9"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "9"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(alternate "HS1_DATA2" bidirectional line)
-				(alternate "SD_DATA2" bidirectional line)
-				(alternate "SPIHD" bidirectional line)
-				(alternate "U1RXD" input line)
-			)
-			(pin input line
-				(at 17.78 -3.81 180)
-				(length 3.81)
-				(name "RX0"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(alternate "CLK_OUT2" output clock)
-				(alternate "GPIO3" bidirectional line)
-			)
-			(pin output line
-				(at 17.78 -6.35 180)
-				(length 3.81)
-				(name "TX0"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(alternate "CLK_OUT3" output clock)
-				(alternate "EMAC_RXD2" input line)
-				(alternate "GPIO1" bidirectional line)
-			)
-			(pin bidirectional line
-				(at 17.78 -8.89 180)
-				(length 3.81)
-				(name "GPIO35"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "35"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(alternate "ADC1_CH7" input line)
-				(alternate "RTC_GPIO5" bidirectional line)
+				(alternate "32K_XN" bidirectional line)
+				(alternate "ADC1_CH5" input line)
+				(alternate "RTC_GPIO8" bidirectional line)
+				(alternate "TOUCH8" input line)
 			)
 			(pin bidirectional line
 				(at 17.78 -11.43 180)
@@ -764,24 +684,24 @@
 				(alternate "RTC_GPIO4" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 17.78 -13.97 180)
+				(at 17.78 -8.89 180)
 				(length 3.81)
-				(name "GPIO38"
+				(name "GPIO35"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "38"
+				(number "35"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(alternate "ADC1_CH2" input line)
-				(alternate "RTC_GPIO2" bidirectional line)
+				(alternate "ADC1_CH7" input line)
+				(alternate "RTC_GPIO5" bidirectional line)
 			)
 			(pin bidirectional line
 				(at 17.78 -16.51 180)
@@ -803,6 +723,102 @@
 				(alternate "ADC1_CH1" input line)
 				(alternate "RTC_GPIO1" bidirectional line)
 			)
+			(pin bidirectional line
+				(at 17.78 -13.97 180)
+				(length 3.81)
+				(name "GPIO38"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "38"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC1_CH2" input line)
+				(alternate "RTC_GPIO2" bidirectional line)
+			)
+			(pin input line
+				(at -17.78 -20.32 0)
+				(length 3.81)
+				(name "CHIP_PU"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "EN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -31.75 90)
+				(length 3.81)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "GND"
+					(effects
+						(font
+							(size 0 0)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 16.51 0)
+				(length 3.81)
+				(name "GPIO39"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "VN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC1_CH3" input line)
+				(alternate "RTC_GPIO3" bidirectional line)
+			)
+			(pin bidirectional line
+				(at -17.78 19.05 0)
+				(length 3.81)
+				(name "GPIO36"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "VP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC1_CH0" input line)
+				(alternate "RTC_GPIO0" bidirectional line)
+			)
 		)
 		(embedded_fonts no)
 	)
@@ -810,8 +826,12 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
 			(at 0 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -820,6 +840,8 @@
 		)
 		(property "Value" "ESP32S3-R8N8-LCKFB"
 			(at 13.97 -27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -828,186 +850,93 @@
 		)
 		(property "Footprint" "GS_Development_Boards:ESP32S3-N8R8-LCKFB"
 			(at 0 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C20626143.pdf"
 			(at 0 51.054 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "ESP32-S3 Development Board, JLC Extended"
 			(at 0 48.514 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "LCSC ID" "C20626143"
 			(at 0 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "ESP32"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_fp_filters" "ESP32S3-N8R8-LCKFB"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 		(property "Field Validation Override" "Breakout board"
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "JLCPCB Part Class" "Extended"
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "ki_keywords" "ESP32"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "ESP32S3-N8R8-LCKFB"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "ESP32S3-R8N8-LCKFB_0_1"
-			(pin input line
-				(at -19.05 -19.05 0)
-				(length 5.08)
-				(name "RST"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "16"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -19.05 -21.59 0)
-				(length 5.08)
-				(name "BOOT"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "25"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -11.43 30.48 270)
-				(length 5.08)
-				(name "5V"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "24"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -8.89 30.48 270)
-				(length 5.08)
-				(name "5V"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "23"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -6.35 30.48 270)
-				(length 5.08)
-				(name "5V"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "22"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at 0 -30.48 90)
-				(length 5.08)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "32"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at 0 -30.48 90)
 				(length 5.08)
@@ -1027,8 +956,26 @@
 					)
 				)
 			)
+			(pin input line
+				(at -19.05 -19.05 0)
+				(length 5.08)
+				(name "RST"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin power_out line
-				(at 6.35 30.48 270)
+				(at 11.43 30.48 270)
 				(length 5.08)
 				(name "3.3V"
 					(effects
@@ -1037,7 +984,7 @@
 						)
 					)
 				)
-				(number "19"
+				(number "17"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1064,7 +1011,7 @@
 				)
 			)
 			(pin power_out line
-				(at 11.43 30.48 270)
+				(at 6.35 30.48 270)
 				(length 5.08)
 				(name "3.3V"
 					(effects
@@ -1073,7 +1020,98 @@
 						)
 					)
 				)
-				(number "17"
+				(number "19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -6.35 30.48 270)
+				(length 5.08)
+				(name "5V"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -8.89 30.48 270)
+				(length 5.08)
+				(name "5V"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -11.43 30.48 270)
+				(length 5.08)
+				(name "5V"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -19.05 -21.59 0)
+				(length 5.08)
+				(name "BOOT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 0 -30.48 90)
+				(length 5.08)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "32"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1412,222 +1450,16 @@
 				)
 			)
 			(pin bidirectional line
-				(at 19.05 17.78 180)
+				(at 19.05 -15.24 180)
 				(length 5.08)
-				(name "GPIO46"
+				(name "GPIO48"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "40"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 19.05 15.24 180)
-				(length 5.08)
-				(name "GPIO45"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "39"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 19.05 12.7 180)
-				(length 5.08)
-				(name "GPIO42"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "38"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(alternate "MTMS" input line)
-			)
-			(pin bidirectional line
-				(at 19.05 10.16 180)
-				(length 5.08)
-				(name "GPIO41"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "37"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(alternate "MTDI" input line)
-			)
-			(pin bidirectional line
-				(at 19.05 7.62 180)
-				(length 5.08)
-				(name "GPIO15"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "36"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(alternate "ADC2-CH4" input line)
-			)
-			(pin bidirectional line
-				(at 19.05 5.08 180)
-				(length 5.08)
-				(name "GPIO16"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "35"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(alternate "ADC2-CH5" input line)
-			)
-			(pin bidirectional line
-				(at 19.05 2.54 180)
-				(length 5.08)
-				(name "GPIO17"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "34"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(alternate "ADC2-CH6" input line)
-			)
-			(pin bidirectional line
-				(at 19.05 0 180)
-				(length 5.08)
-				(name "GPIO18"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "33"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(alternate "ADC2-CH7" input line)
-			)
-			(pin bidirectional line
-				(at 19.05 -2.54 180)
-				(length 5.08)
-				(name "GPIO21"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "31"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 19.05 -5.08 180)
-				(length 5.08)
-				(name "GPIO40"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "30"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(alternate "MTDO" output line)
-			)
-			(pin bidirectional line
-				(at 19.05 -7.62 180)
-				(length 5.08)
-				(name "GPIO39"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "29"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(alternate "MTCK" input line)
-			)
-			(pin bidirectional line
-				(at 19.05 -10.16 180)
-				(length 5.08)
-				(name "GPIO38"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "28"
+				(number "26"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1654,16 +1486,222 @@
 				)
 			)
 			(pin bidirectional line
-				(at 19.05 -15.24 180)
+				(at 19.05 -10.16 180)
 				(length 5.08)
-				(name "GPIO48"
+				(name "GPIO38"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "26"
+				(number "28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 19.05 -7.62 180)
+				(length 5.08)
+				(name "GPIO39"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "MTCK" input line)
+			)
+			(pin bidirectional line
+				(at 19.05 -5.08 180)
+				(length 5.08)
+				(name "GPIO40"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "MTDO" output line)
+			)
+			(pin bidirectional line
+				(at 19.05 -2.54 180)
+				(length 5.08)
+				(name "GPIO21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 19.05 0 180)
+				(length 5.08)
+				(name "GPIO18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "33"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC2-CH7" input line)
+			)
+			(pin bidirectional line
+				(at 19.05 2.54 180)
+				(length 5.08)
+				(name "GPIO17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "34"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC2-CH6" input line)
+			)
+			(pin bidirectional line
+				(at 19.05 5.08 180)
+				(length 5.08)
+				(name "GPIO16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "35"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC2-CH5" input line)
+			)
+			(pin bidirectional line
+				(at 19.05 7.62 180)
+				(length 5.08)
+				(name "GPIO15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "36"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC2-CH4" input line)
+			)
+			(pin bidirectional line
+				(at 19.05 10.16 180)
+				(length 5.08)
+				(name "GPIO41"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "37"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "MTDI" input line)
+			)
+			(pin bidirectional line
+				(at 19.05 12.7 180)
+				(length 5.08)
+				(name "GPIO42"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "38"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "MTMS" input line)
+			)
+			(pin bidirectional line
+				(at 19.05 15.24 180)
+				(length 5.08)
+				(name "GPIO45"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "39"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 19.05 17.78 180)
+				(length 5.08)
+				(name "GPIO46"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "40"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1678,8 +1716,12 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "G"
 			(at 11.684 8.89 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1688,6 +1730,8 @@
 		)
 		(property "Value" "SSD1306_OLED"
 			(at 8.382 -9.144 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1696,47 +1740,57 @@
 		)
 		(property "Footprint" "GS_Development_Boards:ADAFRUIT_SSD1306_OLED"
 			(at 0 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/SSD1306.pdf"
 			(at 0.254 24.384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "0.96 inch OLED display"
 			(at 0 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "display oled 0.96"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 		(property "Field Validation Override" "Breakout board"
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "ki_keywords" "display oled 0.96"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "SSD1306_Breakout_1_1"
@@ -1749,6 +1803,42 @@
 				)
 				(fill
 					(type background)
+				)
+			)
+			(pin power_in line
+				(at 0 -10.16 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 10.16 270)
+				(length 2.54)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
 				)
 			)
 			(pin open_collector line
@@ -1780,42 +1870,6 @@
 					)
 				)
 				(number "4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 0 10.16 270)
-				(length 2.54)
-				(name "VCC"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 0 -10.16 90)
-				(length 2.54)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)

@@ -1,12 +1,14 @@
 (footprint "R_2512_6332Metric"
 	(version 20260206)
-	(generator "kicad-footprint-generator")
+	(generator "pcbnew")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "Resistor SMD 2512 (6332 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 	(tags "resistor")
 	(property "Reference" "REF**"
 		(at 0 -2.63 0)
 		(layer "F.SilkS")
+		(uuid "5f6eb35f-5579-43df-bb79-c3851c7c913f")
 		(effects
 			(font
 				(size 1 1)
@@ -17,6 +19,7 @@
 	(property "Value" "R_2512_6332Metric"
 		(at 0 2.63 0)
 		(layer "F.Fab")
+		(uuid "1db6f2ec-26f0-45a2-ac20-2462543befde")
 		(effects
 			(font
 				(size 1 1)
@@ -24,10 +27,33 @@
 			)
 		)
 	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8a38eb10-df36-47aa-ac69-5437b9a1c0b0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "79708aff-dc1c-4939-80dc-446b075c6624")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
 	(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
+		(uuid "539451eb-913e-4cd6-9636-3d081549f13f")
 		(effects
 			(font
 				(size 1 1)
@@ -45,6 +71,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
+		(uuid "6c6d9f3b-b5a4-4c27-97fb-5b4d8656ef28")
 	)
 	(fp_line
 		(start -2.177064 1.71)
@@ -54,6 +81,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
+		(uuid "79e77bd4-7b98-4b99-b384-eb36173ff5dc")
 	)
 	(fp_rect
 		(start -3.83 -1.93)
@@ -64,6 +92,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
+		(uuid "c9de45ad-4d72-49db-9089-da4eb9dc3edc")
 	)
 	(fp_rect
 		(start -3.15 -1.6)
@@ -74,10 +103,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
+		(uuid "ed58b2fc-17df-435b-a743-f91ac443417b")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
+		(uuid "fc895759-1043-48ff-80fe-abc9f411aa8d")
 		(effects
 			(font
 				(size 1 1)
@@ -90,12 +121,14 @@
 		(size 1.225 3.35)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.204082)
+		(uuid "66465f61-97b1-46a7-afb6-b0727ce94fcc")
 	)
 	(pad "2" smd roundrect
 		(at 2.9625 0)
 		(size 1.225 3.35)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.204082)
+		(uuid "a29fcc0d-5e2b-4a65-a10c-4ca61c8fdadb")
 	)
 	(embedded_fonts no)
 	(model "${GS_3DMODEL_DIR}/R_2512_6332Metric.stpZ"

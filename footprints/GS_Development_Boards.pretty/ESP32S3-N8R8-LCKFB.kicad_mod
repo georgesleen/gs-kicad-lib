@@ -1,7 +1,7 @@
 (footprint "ESP32S3-N8R8-LCKFB"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
 		(at 0 -28.13 0)
@@ -50,6 +50,7 @@
 		)
 	)
 	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_rect
 		(start -11.176 -25.908)
 		(end 11.176 25.908)
@@ -156,10 +157,10 @@
 		(layer "F.Fab")
 		(uuid "a1aca874-ca14-4e02-a729-7c918884afe0")
 	)
-	(fp_text user "USB"
-		(at 0 23.114 0)
+	(fp_text user "ANTENNA"
+		(at 0 -24.257 0)
 		(layer "F.SilkS")
-		(uuid "0dacad8e-cb8e-468b-b321-6d4879dd2245")
+		(uuid "f54375c8-d340-4ee3-ab7d-39442a57fab2")
 		(effects
 			(font
 				(size 1 1)
@@ -167,10 +168,10 @@
 			)
 		)
 	)
-	(fp_text user "ANTENNA"
-		(at 0 -24.257 0)
+	(fp_text user "USB"
+		(at 0 23.114 0)
 		(layer "F.SilkS")
-		(uuid "f54375c8-d340-4ee3-ab7d-39442a57fab2")
+		(uuid "0dacad8e-cb8e-468b-b321-6d4879dd2245")
 		(effects
 			(font
 				(size 1 1)

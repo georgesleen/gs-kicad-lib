@@ -1,4 +1,4 @@
-.PHONY: run help validate install import passive libraries update-tools
+.PHONY: run help validate install import passive libraries normalize update-tools
 
 run:
 	uv run partsmith
@@ -10,6 +10,7 @@ help:
 	@echo "passive      : add a derived passive symbol from an LCSC ID (skips the menu)."
 	@echo "libraries    : regenerate LIBRARIES.md from the symbols."
 	@echo "validate     : check the symbol fields against the conventions."
+	@echo "normalize    : re-save every symbol and footprint library as KiCad writes it."
 	@echo "update-tools : update partsmith to the latest commit on its main branch."
 
 install:
@@ -27,6 +28,10 @@ libraries:
 
 validate:
 	uv run partsmith validate
+
+normalize:
+	@for library in symbols/*.kicad_sym; do kicad-cli sym upgrade --force "$$library" >/dev/null; done
+	@for library in footprints/*.pretty; do kicad-cli fp upgrade --force "$$library" >/dev/null; done
 
 update-tools:
 	uv lock --upgrade-package kicad-partsmith

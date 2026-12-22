@@ -63,19 +63,19 @@
 ## GS_Capacitor_0603
 
 - **C_0603_100nF** — 100nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic
+- **C_0603_1.6nF** — 1.6nF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Extended
+- **C_0603_10nF** — 10nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic
 - **C_0603_10pF** — 10pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Basic
 - **C_0603_10uF** — 10uF 10% Unpolarized Capacitor, 25V Max Voltage, X5R, JLC Basic
 - **C_0603_1uF** — 1uF 10% Unpolarized Capacitor, 50V Max Voltage, X5R, JLC Basic
+- **C_0603_22nF** — 22nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic
 - **C_0603_22uF** — 22uF 20% Unpolarized Capacitor, 25V Max Voltage, X5S, JLC Extended
+- **C_0603_3.3nF** — 3.3nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic
+- **C_0603_33pF** — 33pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G
 - **C_0603_4.7nF** — 4.7nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Extended
 - **C_0603_4.7uF** — 4.7uF 10% Unpolarized Capacitor, 16V Max Voltage, X5R, JLC Basic
-- **C_0603_47nF** — 47nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic
-- **C_0603_3.3nF** — 3.3nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic
-- **C_0603_1.6nF** — 1.6nF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Extended
-- **C_0603_22nF** — 22nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic
-- **C_0603_10nF** — 10nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic
 - **C_0603_470nF** — 470nF 10% Unpolarized Capacitor, 25V Max Voltage, X7R
-- **C_0603_33pF** — 33pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G
+- **C_0603_47nF** — 47nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic
 
 ## GS_Capacitor_0805
 
@@ -94,15 +94,19 @@
 ## GS_Comparators
 
 - **LM311** — Voltage Comparator, DIP-8/SOIC-8
-- **TLV3201AIDBVR** — 40ns push-pull comparator, 2.7V-5.5V, rail-to-rail input, 40uA Iq, SOT-23-5, JLC Extended
 - **MCP6567T-E_SN** — Dual 34ns open-drain comparator, 1.8V-5.5V, rail-to-rail input, 100uA/ch Iq, SOIC-8, JLC Extended
+- **TLV3201AIDBVR** — 40ns push-pull comparator, 2.7V-5.5V, rail-to-rail input, 40uA Iq, SOT-23-5, JLC Extended
 
 ## GS_Connectors
 
+- **FTSH-105-01-L-DV-K-TR** — Cortex debug connector, 2x05, 1.27mm pitch, SWD/JTAG, SMD, JLC Extended
+- **MX762-7.62-03P** — Screw terminal block, 3 position, 7.62mm pitch, 30A, through hole, JLC Extended
+- **PinHeader_1x03_P2.54mm_Vertical** — Pin header, 1x03, 2.54mm pitch, through hole, vertical, JLC Extended
 - **S2B-XH-A-1** — Connector Header 2 position 2.5mm Pitch 3A Right Angle, JLC Extended
 - **S3B-XH-A-1** — Connector Header 3 position 2.5mm Pitch 3A Right Angle, JLC Extended
 - **S4B-XH-A-1** — Connector Header 4 position 2.5mm Pitch 3A Right Angle, JLC Extended
 - **S6B-XH-A-1** — Connector Header 6 position 2.5mm Pitch 3A Right Angle, JLC Extended
+- **SH-GH1.25-4PWB** — Connector header, 4 position, 1.25mm pitch (JST GH compatible), SMD, right angle, JLC Extended
 - **Screw_Terminal_01x02_2.54mm_Xinya** — Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)
 - **USB_C_Socket_PowerOnly** — USB Type-C receptacle, power only, 6 contacts, SMD right angle, JLC Extended
 - **USB_C_Socket_SS** — USB Type-C receptacle, USB 3.2, 24 contacts, SMD right angle, JLC Extended
@@ -112,10 +116,6 @@
 - **ZX-SH1.0-3PWT** — Connector header, 3 position, 1.0mm pitch (JST SH compatible), SMD, right angle, JLC Extended
 - **ZX-SH1.0-4PWT** — Connector header, 4 position, 1.0mm pitch (JST SH compatible), SMD, right angle, JLC Extended
 - **ZX-SH1.0-6PWT** — Connector header, 6 position, 1.0mm pitch (JST SH compatible), SMD, right angle, JLC Extended
-- **SH-GH1.25-4PWB** — Connector header, 4 position, 1.25mm pitch (JST GH compatible), SMD, right angle, JLC Extended
-- **PinHeader_1x03_P2.54mm_Vertical** — Pin header, 1x03, 2.54mm pitch, through hole, vertical, JLC Extended
-- **MX762-7.62-03P** — Screw terminal block, 3 position, 7.62mm pitch, 30A, through hole, JLC Extended
-- **FTSH-105-01-L-DV-K-TR** — Cortex debug connector, 2x05, 1.27mm pitch, SWD/JTAG, SMD, JLC Extended
 
 ## GS_Development_Boards
 
@@ -126,12 +126,12 @@
 ## GS_Diodes
 
 - **D_Schottky_580mV_1A** — Schottky diode, 40V Vr, 1A If, 580mV Vf at 0.2A, 50uA Ir, SOD-123, JLC Extended
-- **D_Zener_6.2V_150mW** — 6.2V, 150mW, Zener diode, JLC Extended
-- **D_Schottky_550mV_3A** — Schottky Diode, 550mV Forward Drop at 3A, 40V Max Voltage, 3A Max Current, 500uA Reverse Leakage at 40V, JLC Basic
+- **D_Schottky_600mV_1A_SOD323** — Schottky diode, 40V Vr, 1A If, 600mV max Vf at 1A, SOD-323, JLC Basic
 - **D_Switching_100V_150mA** — Fast switching diode, 100V Vr, 150mA If, 4ns trr, SOD-323, JLC Basic
 - **D_TVS_22V_600W** — Unidirectional TVS diode, 22V VRWM, 24.4-26.9V VBR, 35.5V VC @ 16.9A, 600W (10/1000us), SMB (DO-214AA), JLC Extended
-- **D_Schottky_600mV_1A_SOD323** — Schottky diode, 40V Vr, 1A If, 600mV max Vf at 1A, SOD-323, JLC Basic
+- **D_Zener_6.2V_150mW** — 6.2V, 150mW, Zener diode, JLC Extended
 - **NUP2105L** — Dual bidirectional TVS for CAN bus, 24V VRWM, 350W (8/20us), SOT-23, JLC Extended
+- **D_Schottky_550mV_3A** — Schottky Diode, 550mV Forward Drop at 3A, 40V Max Voltage, 3A Max Current, 500uA Reverse Leakage at 40V, JLC Basic
 
 ## GS_EEPROM
 
@@ -139,8 +139,8 @@
 
 ## GS_Gate_Drivers
 
-- **LT1161** — 8-48V Quad Protected High-Side MOSFET Driver
 - **DRV8300DRGER** — 100V three-phase BLDC MOSFET gate driver, 0.75A source / 1.5A sink, integrated bootstrap diodes, adjustable deadtime, VQFN-24-EP, JLC Extended
+- **LT1161** — 8-48V Quad Protected High-Side MOSFET Driver
 
 ## GS_H_Bridges
 
@@ -150,9 +150,9 @@
 
 - **CAP1188** — 8 channel capacitive touch sensor and 8 channel LED driver, JLC Extended
 - **LM555** — Precision Timers, 555 compatible,  PDIP-8
+- **SN65HVD230DR** — 3.3V CAN transceiver, ISO 11898-2, 1Mbps, slope control and standby via Rs, SOIC-8, JLC Extended
 - **TLC59116** — LED Driver 17V I2C 16 120mA 3V~5.5V TSSOP-28
 - **USBLC6-2P6** — Very low capacitance ESD protection diode, 2 data-line, SOT-666, JLC Extended
-- **SN65HVD230DR** — 3.3V CAN transceiver, ISO 11898-2, 1Mbps, slope control and standby via Rs, SOIC-8, JLC Extended
 
 ## GS_IMU
 
@@ -164,9 +164,9 @@
 - **FB_0805_120R** — Ferrite bead, JLC Extended
 - **L_1008_2.2uH** — Inductor, 2.15A Rated Current, 2.2uH 20%, 3A Saturation Current, 100mR DC Resistance, JLC Extended
 - **L_12x12mm_27uH** — Inductor, 4A Rated Current, 27uH 20%, 4A Saturation Current, 46mR DC Resistance, JLC Extended
-- **FB_0603_120R** — Ferrite bead, JLC Extended
-- **L_6x6mm_15uH** — Inductor, 2.5A Rated Current, 15uH 20%, 3.1A Saturation Current, 75mR DC Resistance, Shielded, JLC Extended
 - **L_2016_3.3uH** — Inductor, 2.1A Rated Current, 3.3uH 20%, 2.4A Saturation Current, 140mR DC Resistance, Shielded, Polarity Dot on Pin 1, JLC Extended
+- **L_6x6mm_15uH** — Inductor, 2.5A Rated Current, 15uH 20%, 3.1A Saturation Current, 75mR DC Resistance, Shielded, JLC Extended
+- **FB_0603_120R** — Ferrite bead, JLC Extended
 
 ## GS_LED_Drivers
 
@@ -194,13 +194,13 @@
 
 - **IRM-V838M3-C_TR1** — Infrared Remote Receiver (IRM) 38kHz, JLC Extended
 - **LED_0402_Green** — Light emitting diode, JLC Extended
-- **LED_2.7x3mm_IR_Horizontal** — IR Light emitting diode, JLC Extended
-- **MCT6** — DC Optocoupler, DIP-8
-- **LED_0402_Red** — Light emitting diode, JLC Extended
 - **LED_0805_Green** — Emerald Green 0805 SMD LED, 525nm, 2.6-3.1V Vf, 430mcd, JLC Basic
 - **LED_0805_Red** — Red 0805 SMD LED, 630nm, 1.6-2.6V Vf, 195mcd, JLC Basic
 - **LED_0805_White** — White 0805 SMD LED, cool white, 2.6-3.2V Vf, 350mcd, JLC Basic
 - **LED_0805_Yellow** — Yellow 0805 SMD LED, 590nm, 1.8-2.4V Vf, 175mcd, JLC Basic
+- **LED_2.7x3mm_IR_Horizontal** — IR Light emitting diode, JLC Extended
+- **MCT6** — DC Optocoupler, DIP-8
+- **LED_0402_Red** — Light emitting diode, JLC Extended
 
 ## GS_Oscillators
 
@@ -210,42 +210,42 @@
 ## GS_PMIC
 
 - **DZDH0401DW-7** — Ideal diode controller, 1 Channel, 300mA, 40V Max
-- **LM74502DDFR** — Low-IQ reverse polarity protection controller with charge pump, 3.2V-65V, UVLO/OVLO, TSOT-23-8
-- **MCP73831T-2ACI/OT** — Single cell, Li-Ion/Li-Po charge management controller, 4.20V, Tri-State Status Output, in SOT23-5 package
 - **HUSB238_002DD** — USB Type-C PD 3.0 sink controller, 3V-25V, 5A, I2C/resistor programmable, DFN-10L, JLC Extended
 - **LM66200DRLR** — Dual ideal diode power ORing controller, 1.6V-5.5V, 2.5A, 37mOhm, automatic switchover, SOT-583-8, JLC Extended
+- **LM74502DDFR** — Low-IQ reverse polarity protection controller with charge pump, 3.2V-65V, UVLO/OVLO, TSOT-23-8
+- **MCP73831T-2ACI/OT** — Single cell, Li-Ion/Li-Po charge management controller, 4.20V, Tri-State Status Output, in SOT23-5 package
 
 ## GS_Power_Symbols
 
 - **+3.3V** — Power symbol creates a local label with name \
-- **GND** — Power symbol creates a local label with name \
 - **-5V** — Power symbol creates a local label with name \
+- **GND** — Power symbol creates a local label with name \
 - **+1.2V** — Power symbol creates a local label with name \
 - **+1.8V** — Power symbol creates a local label with name \
-- **+2.5V** — Power symbol creates a local label with name \
-- **2.5V_REF** — Power symbol creates a local label with name \
-- **+2.75V** — Power symbol creates a local label with name \
-- **+4.5V** — Power symbol creates a local label with name \
-- **+5V** — Power symbol creates a local label with name \
-- **+9V** — Power symbol creates a local label with name \
 - **+10V** — Power symbol creates a local label with name \
 - **+12V** — Power symbol creates a local label with name \
 - **+15V** — Power symbol creates a local label with name \
+- **+2.5V** — Power symbol creates a local label with name \
+- **+2.75V** — Power symbol creates a local label with name \
 - **+20V** — Power symbol creates a local label with name \
 - **+24V** — Power symbol creates a local label with name \
-- **VIN** — Power symbol creates a local label with name \
-- **VBUS** — Power symbol creates a local label with name \
-- **VBAT** — Power symbol creates a local label with name \
-- **VCC** — Power symbol creates a local label with name \
-- **VDD** — Power symbol creates a local label with name \
-- **VREF** — Power symbol creates a local label with name \
-- **USB_VBUS** — Power symbol creates a local label with name \
+- **+4.5V** — Power symbol creates a local label with name \
+- **+5V** — Power symbol creates a local label with name \
+- **+9V** — Power symbol creates a local label with name \
+- **-12V** — Power symbol creates a local label with name \
+- **-15V** — Power symbol creates a local label with name \
+- **-3.3V** — Power symbol creates a local label with name \
+- **2.5V_REF** — Power symbol creates a local label with name \
 - **AGND** — Power symbol creates a local label with name \
 - **DGND** — Power symbol creates a local label with name \
 - **PGND** — Power symbol creates a local label with name \
-- **-3.3V** — Power symbol creates a local label with name \
-- **-12V** — Power symbol creates a local label with name \
-- **-15V** — Power symbol creates a local label with name \
+- **USB_VBUS** — Power symbol creates a local label with name \
+- **VBAT** — Power symbol creates a local label with name \
+- **VBUS** — Power symbol creates a local label with name \
+- **VCC** — Power symbol creates a local label with name \
+- **VDD** — Power symbol creates a local label with name \
+- **VIN** — Power symbol creates a local label with name \
+- **VREF** — Power symbol creates a local label with name \
 
 ## GS_Protection_Circuitry
 
@@ -262,32 +262,32 @@
 
 ## GS_Resistor_0603
 
+- **NTC_0603_10k** — NTC thermistor, 10k 1% at 25C, B25/50 3380K, 0603, JLC Extended
 - **R_0603_5.1k** — 5.1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
+- **R_0603_0R** — 0R 1% Resistor, 100mW Max Power, 75V Max Voltage
 - **R_0603_1.47M** — 1.47M 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Extended
 - **R_0603_1.69k** — 1.69k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Extended
+- **R_0603_100R** — 100R 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
 - **R_0603_100k** — 100k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
+- **R_0603_10R** — 10R 1% Resistor, 100mW Max Power, 75V Max Voltage, 400ppm, JLC Basic
 - **R_0603_10k** — 10k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
+- **R_0603_120R** — 120R 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
+- **R_0603_120k** — 120k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
 - **R_0603_150k** — 150k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
+- **R_0603_15k** — 15k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
 - **R_0603_1M** — 1M 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
+- **R_0603_1k** — 1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
+- **R_0603_243k** — 243k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Extended
+- **R_0603_27R** — 27R 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
+- **R_0603_27k** — 27k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
+- **R_0603_2k** — 2k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
+- **R_0603_33R** — 33R 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
+- **R_0603_470R** — 470R 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
+- **R_0603_470k** — 470k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
+- **R_0603_51k** — 51k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
+- **R_0603_680R** — 680R 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
 - **R_0603_78.7k** — 78.7k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Extended
 - **R_0603_86.6k** — 86.6k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Extended
-- **R_0603_243k** — 243k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Extended
-- **R_0603_1k** — 1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
-- **R_0603_51k** — 51k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
-- **R_0603_10R** — 10R 1% Resistor, 100mW Max Power, 75V Max Voltage, 400ppm, JLC Basic
-- **R_0603_27k** — 27k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
-- **R_0603_470k** — 470k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
-- **R_0603_680R** — 680R 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
-- **R_0603_120k** — 120k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
-- **R_0603_15k** — 15k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
-- **R_0603_2k** — 2k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic
-- **R_0603_0R** — 0R 1% Resistor, 100mW Max Power, 75V Max Voltage
-- **R_0603_27R** — 27R 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
-- **R_0603_33R** — 33R 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
-- **R_0603_100R** — 100R 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
-- **R_0603_120R** — 120R 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
-- **R_0603_470R** — 470R 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm
-- **NTC_0603_10k** — NTC thermistor, 10k 1% at 25C, B25/50 3380K, 0603, JLC Extended
 
 ## GS_Resistor_0805
 
@@ -306,29 +306,29 @@
 ## GS_Switches
 
 - **SW_Push_B3U-1000P** — Push button switch, generic, two pins, JLC Extended
+- **SW_Push_TS-1187A-B-A-B** — Tactile switch, SPST-NO, 160gf, 5.1x5.1x1.5mm, SMD, JLC Basic
 - **SW_SPDT_MSK12CO2** — Switch, single pole double throw, JLC Extended
 - **SW_SPDT_XKB_WK1-X-TIAIHUA** — Limit switch, single pole double throw, Tiaihua
-- **SW_Push_TS-1187A-B-A-B** — Tactile switch, SPST-NO, 160gf, 5.1x5.1x1.5mm, SMD, JLC Basic
 
 ## GS_Switching_Regulators
 
 - **AP63203WU-7** — 1.1MHz switching buck regulator, 2A 3.3V output voltage, 3.8V~32V input voltage, JLC Extended
 - **AP63301WU-7** — 500kHz Adjustable Buck Converter, 3A Max Current, 3.8V-32V Input Voltage, JLC Extended
 - **LM2596_Breakout** — 12V 3A Step-Down Voltage Regulator, TO-263
+- **TPS54160DGQR** — Adjustable step-down buck converter, 3.5V-60V input, 1.5A output, 100kHz-2.5MHz, external COMP, MSOP-10-EP, JLC Extended
 - **TPS54360DDAR** — 2.5MHz Adjustable Buck Converter, 4.5V-60V Input Voltage, 3.5A Max Current, JLC Extended
 - **TPS55340PWPR** — 1.14MHz Adjustable Boost Converter, 2.9V - 32V Input, 5A Max Current, 2.9V - 38V Output, JLC Extended
 - **TPS63700** — 1.38MHz Inverting Buck Boost, 2.7V - 5.5V Input Voltage, -15V - -2V Output Voltage, JLC Extended
-- **TPS54160DGQR** — Adjustable step-down buck converter, 3.5V-60V input, 1.5A output, 100kHz-2.5MHz, external COMP, MSOP-10-EP, JLC Extended
 
 ## GS_Transistors
 
 - **BJT_NPN_40V_200mA** — NPN bipolar junction transistor
-- **MOSFET_N-Ch_60V_0.23A_7500mR_2.5Vth** — N-Channel MOSFET, 60V Vds, 0.23A Id, 7.5R Rds(on), 2.5V Vth, TO-92
+- **MOSFET_N-Ch_30V_5.7A_26.5mR_1.45Vth** — N-Channel MOSFET, 30V Vds, 5.7A Id, 26.5mR Rds(on), 1.45V Vth, SOT-23, JLC Basic
+- **MOSFET_N-Ch_40V_200A_1.4mR_2Vth** — N-Channel MOSFET, 40V Vds, 200A Id, 1.4mR Rds(on), 2V Vth, DFN5x6 (SO-8FL), JLC Extended
 - **MOSFET_N-Ch_55V_49A_17.5mR_4Vth** — N-Channel MOSFET, 55V Vds, 49A Id, 17.5mR Rds(on), 4V Vth, TO-220AB, JLC Extended
+- **MOSFET_N-Ch_60V_0.23A_7500mR_2.5Vth** — N-Channel MOSFET, 60V Vds, 0.23A Id, 7.5R Rds(on), 2.5V Vth, TO-92
 - **MOSFET_P-Ch_-20V_4.8A_37mR_-1.2Vth** — P-Channel MOSFET, -20V Vds, -4.8A Id, 37mR Rds(on), -1.2V Vth, SOT-23, JLC Extended
 - **MOSFET_P-Ch_-30V_2A_80mR_-2Vth** — P-Channel MOSFET, -30V Vds, -2A Id, 80mR Rds(on), -2V Vth, SOT-23, JLC Extended
-- **MOSFET_N-Ch_40V_200A_1.4mR_2Vth** — N-Channel MOSFET, 40V Vds, 200A Id, 1.4mR Rds(on), 2V Vth, DFN5x6 (SO-8FL), JLC Extended
-- **MOSFET_N-Ch_30V_5.7A_26.5mR_1.45Vth** — N-Channel MOSFET, 30V Vds, 5.7A Id, 26.5mR Rds(on), 1.45V Vth, SOT-23, JLC Basic
 
 ## GS_Virtual
 
