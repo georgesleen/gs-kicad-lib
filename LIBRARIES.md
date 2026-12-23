@@ -56,14 +56,14 @@
 
 ## GS_Capacitor_0402
 
-- **C_0402_100nF** — 100nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R
+- **C_0402_100nF** — 100nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic
 - **C_0402_14pF** — 14pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Extended
 - **C_0402_4.7uF** — 4.7uF 20% Unpolarized Capacitor, 10V Max Voltage, X5R, JLC Basic
-- **C_0402_1uF** — 1uF 10% Unpolarized Capacitor, 25V Max Voltage, X5R
-- **C_0402_10nF** — 10nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R
-- **C_0402_10pF** — 10pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G
-- **C_0402_33pF** — 33pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G
-- **C_0402_3.3nF** — 3.3nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R
+- **C_0402_1uF** — 1uF 10% Unpolarized Capacitor, 25V Max Voltage, X5R, JLC Basic
+- **C_0402_10nF** — 10nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic
+- **C_0402_10pF** — 10pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Basic
+- **C_0402_33pF** — 33pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Basic
+- **C_0402_3.3nF** — 3.3nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Extended
 
 ## GS_Capacitor_0603
 
@@ -266,21 +266,21 @@
 - **R_0402_10k** — 10k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic
 - **R_0402_330R** — 330R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic
 - **R_0402_5.1k** — 5.1k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic
-- **R_0402_0R** — 0R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 800ppm
-- **R_0402_10R** — 10R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 200ppm
-- **R_0402_33R** — 33R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
-- **R_0402_100R** — 100R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
-- **R_0402_120R** — 120R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
-- **R_0402_470R** — 470R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
-- **R_0402_680R** — 680R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
-- **R_0402_2k** — 2k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
-- **R_0402_15k** — 15k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
-- **R_0402_27k** — 27k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
-- **R_0402_51k** — 51k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
-- **R_0402_120k** — 120k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
-- **R_0402_150k** — 150k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
-- **R_0402_470k** — 470k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
-- **R_0402_1M** — 1M 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm
+- **R_0402_0R** — 0R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 800ppm, JLC Basic
+- **R_0402_10R** — 10R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 200ppm, JLC Basic
+- **R_0402_33R** — 33R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic
+- **R_0402_100R** — 100R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic
+- **R_0402_120R** — 120R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic
+- **R_0402_470R** — 470R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic
+- **R_0402_680R** — 680R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Extended
+- **R_0402_2k** — 2k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic
+- **R_0402_15k** — 15k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic
+- **R_0402_27k** — 27k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Extended
+- **R_0402_51k** — 51k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic
+- **R_0402_120k** — 120k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Extended
+- **R_0402_150k** — 150k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Extended
+- **R_0402_470k** — 470k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Extended
+- **R_0402_1M** — 1M 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic
 
 ## GS_Resistor_0603
 
