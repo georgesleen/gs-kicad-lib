@@ -105,57 +105,57 @@ table = [
 ]
 
 [pins.alternates]
-GPIO4 = ["SPI0_RX:input", "UART1_TX:output", "I2C0_SDA:bidirectional", "PWM2_A:output", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "TRACEDATA2:output", "USB_VBUS_DET:input"]
-GPIO5 = ["SPI0_CSn:bidirectional", "UART1_RX:input", "I2C0_SCL:bidirectional", "PWM2_B:bidirectional", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "TRACEDATA3:output", "USB_VBUS_EN:output"]
-GPIO6 = ["SPI0_SCK:bidirectional", "UART1_CTS:input", "I2C1_SDA:bidirectional", "PWM3_A:output", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_OVCUR_DET:input", "UART1_TX:output"]
-GPIO7 = ["SPI0_TX:output", "UART1_RTS:output", "I2C1_SCL:bidirectional", "PWM3_B:bidirectional", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_VBUS_DET:input", "UART1_RX:input"]
-GPIO8 = ["SPI1_RX:input", "UART1_TX:output", "I2C0_SDA:bidirectional", "PWM4_A:output", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "QMI_CS1n:output", "USB_VBUS_EN:output"]
-GPIO9 = ["SPI1_CSn:bidirectional", "UART1_RX:input", "I2C0_SCL:bidirectional", "PWM4_B:bidirectional", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_OVCUR_DET:input"]
-GPIO10 = ["SPI1_SCK:bidirectional", "UART1_CTS:input", "I2C1_SDA:bidirectional", "PWM5_A:output", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_VBUS_DET:input", "UART1_TX:output"]
-GPIO11 = ["SPI1_TX:output", "UART1_RTS:output", "I2C1_SCL:bidirectional", "PWM5_B:bidirectional", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_VBUS_EN:output", "UART1_RX:input"]
-GPIO12 = ["HSTX:output", "SPI1_RX:input", "UART0_TX:output", "I2C0_SDA:bidirectional", "PWM6_A:output", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "CLOCK_GPIN0:input", "USB_OVCUR_DET:input"]
-GPIO13 = ["HSTX:output", "SPI1_CSn:bidirectional", "UART0_RX:input", "I2C0_SCL:bidirectional", "PWM6_B:bidirectional", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "CLOCK_GPOUT0:output", "USB_VBUS_DET:input"]
-GPIO14 = ["HSTX:output", "SPI1_SCK:bidirectional", "UART0_CTS:input", "I2C1_SDA:bidirectional", "PWM7_A:output", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "CLOCK_GPIN1:input", "USB_VBUS_EN:output", "UART0_TX:output"]
-GPIO15 = ["HSTX:output", "SPI1_TX:output", "UART0_RTS:output", "I2C1_SCL:bidirectional", "PWM7_B:bidirectional", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "CLOCK_GPOUT1:output", "USB_OVCUR_DET:input", "UART0_RX:input"]
-GPIO16 = ["HSTX:output", "SPI0_RX:input", "UART0_TX:output", "I2C0_SDA:bidirectional", "PWM0_A:output", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_VBUS_DET:input"]
-GPIO17 = ["HSTX:output", "SPI0_CSn:bidirectional", "UART0_RX:input", "I2C0_SCL:bidirectional", "PWM0_B:bidirectional", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_VBUS_EN:output"]
-GPIO18 = ["HSTX:output", "SPI0_SCK:bidirectional", "UART0_CTS:input", "I2C1_SDA:bidirectional", "PWM1_A:output", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_OVCUR_DET:input", "UART0_TX:output"]
-GPIO19 = ["HSTX:output", "SPI0_TX:output", "UART0_RTS:output", "I2C1_SCL:bidirectional", "PWM1_B:bidirectional", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "QMI_CS1n:output", "USB_VBUS_DET:input", "UART0_RX:input"]
-GPIO20 = ["SPI0_RX:input", "UART1_TX:output", "I2C0_SDA:bidirectional", "PWM2_A:output", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "CLOCK_GPIN0:input", "USB_VBUS_EN:output"]
-GPIO21 = ["SPI0_CSn:bidirectional", "UART1_RX:input", "I2C0_SCL:bidirectional", "PWM2_B:bidirectional", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "CLOCK_GPOUT0:output", "USB_OVCUR_DET:input"]
-GPIO22 = ["SPI0_SCK:bidirectional", "UART1_CTS:input", "I2C1_SDA:bidirectional", "PWM3_A:output", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "CLOCK_GPIN1:input", "USB_VBUS_DET:input", "UART1_TX:output"]
-GPIO23 = ["SPI0_TX:output", "UART1_RTS:output", "I2C1_SCL:bidirectional", "PWM3_B:bidirectional", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "CLOCK_GPOUT1:output", "USB_VBUS_EN:output", "UART1_RX:input"]
-GPIO24 = ["SPI1_RX:input", "UART1_TX:output", "I2C0_SDA:bidirectional", "PWM4_A:output", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "CLOCK_GPOUT2:output", "USB_OVCUR_DET:input"]
-GPIO25 = ["SPI1_CSn:bidirectional", "UART1_RX:input", "I2C0_SCL:bidirectional", "PWM4_B:bidirectional", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "CLOCK_GPOUT3:output", "USB_VBUS_DET:input"]
-GPIO26 = ["SPI1_SCK:bidirectional", "UART1_CTS:input", "I2C1_SDA:bidirectional", "PWM5_A:output", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_VBUS_EN:output", "UART1_TX:output"]
-GPIO27 = ["SPI1_TX:output", "UART1_RTS:output", "I2C1_SCL:bidirectional", "PWM5_B:bidirectional", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_OVCUR_DET:input", "UART1_RX:input"]
-GPIO28 = ["SPI1_RX:input", "UART0_TX:output", "I2C0_SDA:bidirectional", "PWM6_A:output", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_VBUS_DET:input"]
-GPIO29 = ["SPI1_CSn:bidirectional", "UART0_RX:input", "I2C0_SCL:bidirectional", "PWM6_B:bidirectional", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_VBUS_EN:output"]
-GPIO30 = ["SPI1_SCK:bidirectional", "UART0_CTS:input", "I2C1_SDA:bidirectional", "PWM7_A:output", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_OVCUR_DET:input", "UART0_TX:output"]
-GPIO31 = ["SPI1_TX:output", "UART0_RTS:output", "I2C1_SCL:bidirectional", "PWM7_B:bidirectional", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_VBUS_DET:input", "UART0_RX:input"]
-GPIO32 = ["SPI0_RX:input", "UART0_TX:output", "I2C0_SDA:bidirectional", "PWM8_A:output", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_VBUS_EN:output"]
-GPIO33 = ["SPI0_CSn:bidirectional", "UART0_RX:input", "I2C0_SCL:bidirectional", "PWM8_B:bidirectional", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_OVCUR_DET:input"]
-GPIO34 = ["SPI0_SCK:bidirectional", "UART0_CTS:input", "I2C1_SDA:bidirectional", "PWM9_A:output", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_VBUS_DET:input", "UART0_TX:output"]
-GPIO35 = ["SPI0_TX:output", "UART0_RTS:output", "I2C1_SCL:bidirectional", "PWM9_B:bidirectional", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_VBUS_EN:output", "UART0_RX:input"]
-GPIO36 = ["SPI0_RX:input", "UART1_TX:output", "I2C0_SDA:bidirectional", "PWM10_A:output", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_OVCUR_DET:input"]
-GPIO37 = ["SPI0_CSn:bidirectional", "UART1_RX:input", "I2C0_SCL:bidirectional", "PWM10_B:bidirectional", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_VBUS_DET:input"]
-GPIO38 = ["SPI0_SCK:bidirectional", "UART1_CTS:input", "I2C1_SDA:bidirectional", "PWM11_A:output", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_VBUS_EN:output", "UART1_TX:output"]
-GPIO39 = ["SPI0_TX:output", "UART1_RTS:output", "I2C1_SCL:bidirectional", "PWM11_B:bidirectional", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_OVCUR_DET:input", "UART1_RX:input"]
-GPIO40_ADC0 = ["SPI1_RX:input", "UART1_TX:output", "I2C0_SDA:bidirectional", "PWM8_A:output", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_VBUS_DET:input"]
-GPIO41_ADC1 = ["SPI1_CSn:bidirectional", "UART1_RX:input", "I2C0_SCL:bidirectional", "PWM8_B:bidirectional", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_VBUS_EN:output"]
-GPIO42_ADC2 = ["SPI1_SCK:bidirectional", "UART1_CTS:input", "I2C1_SDA:bidirectional", "PWM9_A:output", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_OVCUR_DET:input", "UART1_TX:output"]
-GPIO43_ADC3 = ["SPI1_TX:output", "UART1_RTS:output", "I2C1_SCL:bidirectional", "PWM9_B:bidirectional", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_VBUS_DET:input", "UART1_RX:input"]
-GPIO44_ADC4 = ["SPI1_RX:input", "UART0_TX:output", "I2C0_SDA:bidirectional", "PWM10_A:output", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_VBUS_EN:output"]
-GPIO45_ADC5 = ["SPI1_CSn:bidirectional", "UART0_RX:input", "I2C0_SCL:bidirectional", "PWM10_B:bidirectional", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_OVCUR_DET:input"]
-GPIO46_ADC6 = ["SPI1_SCK:bidirectional", "UART0_CTS:input", "I2C1_SDA:bidirectional", "PWM11_A:output", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "USB_VBUS_DET:input", "UART0_TX:output"]
-GPIO47_ADC7 = ["SPI1_TX:output", "UART0_RTS:output", "I2C1_SCL:bidirectional", "PWM11_B:bidirectional", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "QMI_CS1n:output", "USB_VBUS_EN:output", "UART0_RX:input"]
-GPIO0 = ["SPI0_RX:input", "UART0_TX:output", "I2C0_SDA:bidirectional", "PWM0_A:output", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "QMI_CS1n:output", "USB_OVCUR_DET:input"]
-GPIO1 = ["SPI0_CSn:bidirectional", "UART0_RX:input", "I2C0_SCL:bidirectional", "PWM0_B:bidirectional", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "TRACECLK:output", "USB_VBUS_DET:input"]
-GPIO2 = ["SPI0_SCK:bidirectional", "UART0_CTS:input", "I2C1_SDA:bidirectional", "PWM1_A:output", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "TRACEDATA0:output", "USB_VBUS_EN:output", "UART0_TX:output"]
-GPIO3 = ["SPI0_TX:output", "UART0_RTS:output", "I2C1_SCL:bidirectional", "PWM1_B:bidirectional", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "TRACEDATA1:output", "USB_OVCUR_DET:input", "UART0_RX:input"]
+GPIO4 = ["GPIO4_SPI0_RX:input", "GPIO4_UART1_TX:output", "GPIO4_I2C0_SDA:bidirectional", "GPIO4_PWM2_A:output", "GPIO4_SIO:bidirectional", "GPIO4_PIO0:bidirectional", "GPIO4_PIO1:bidirectional", "GPIO4_PIO2:bidirectional", "GPIO4_TRACEDATA2:output", "GPIO4_USB_VBUS_DET:input"]
+GPIO5 = ["GPIO5_SPI0_CSn:bidirectional", "GPIO5_UART1_RX:input", "GPIO5_I2C0_SCL:bidirectional", "GPIO5_PWM2_B:bidirectional", "GPIO5_SIO:bidirectional", "GPIO5_PIO0:bidirectional", "GPIO5_PIO1:bidirectional", "GPIO5_PIO2:bidirectional", "GPIO5_TRACEDATA3:output", "GPIO5_USB_VBUS_EN:output"]
+GPIO6 = ["GPIO6_SPI0_SCK:bidirectional", "GPIO6_UART1_CTS:input", "GPIO6_I2C1_SDA:bidirectional", "GPIO6_PWM3_A:output", "GPIO6_SIO:bidirectional", "GPIO6_PIO0:bidirectional", "GPIO6_PIO1:bidirectional", "GPIO6_PIO2:bidirectional", "GPIO6_USB_OVCUR_DET:input", "GPIO6_UART1_TX:output"]
+GPIO7 = ["GPIO7_SPI0_TX:output", "GPIO7_UART1_RTS:output", "GPIO7_I2C1_SCL:bidirectional", "GPIO7_PWM3_B:bidirectional", "GPIO7_SIO:bidirectional", "GPIO7_PIO0:bidirectional", "GPIO7_PIO1:bidirectional", "GPIO7_PIO2:bidirectional", "GPIO7_USB_VBUS_DET:input", "GPIO7_UART1_RX:input"]
+GPIO8 = ["GPIO8_SPI1_RX:input", "GPIO8_UART1_TX:output", "GPIO8_I2C0_SDA:bidirectional", "GPIO8_PWM4_A:output", "GPIO8_SIO:bidirectional", "GPIO8_PIO0:bidirectional", "GPIO8_PIO1:bidirectional", "GPIO8_PIO2:bidirectional", "GPIO8_QMI_CS1n:output", "GPIO8_USB_VBUS_EN:output"]
+GPIO9 = ["GPIO9_SPI1_CSn:bidirectional", "GPIO9_UART1_RX:input", "GPIO9_I2C0_SCL:bidirectional", "GPIO9_PWM4_B:bidirectional", "GPIO9_SIO:bidirectional", "GPIO9_PIO0:bidirectional", "GPIO9_PIO1:bidirectional", "GPIO9_PIO2:bidirectional", "GPIO9_USB_OVCUR_DET:input"]
+GPIO10 = ["GPIO10_SPI1_SCK:bidirectional", "GPIO10_UART1_CTS:input", "GPIO10_I2C1_SDA:bidirectional", "GPIO10_PWM5_A:output", "GPIO10_SIO:bidirectional", "GPIO10_PIO0:bidirectional", "GPIO10_PIO1:bidirectional", "GPIO10_PIO2:bidirectional", "GPIO10_USB_VBUS_DET:input", "GPIO10_UART1_TX:output"]
+GPIO11 = ["GPIO11_SPI1_TX:output", "GPIO11_UART1_RTS:output", "GPIO11_I2C1_SCL:bidirectional", "GPIO11_PWM5_B:bidirectional", "GPIO11_SIO:bidirectional", "GPIO11_PIO0:bidirectional", "GPIO11_PIO1:bidirectional", "GPIO11_PIO2:bidirectional", "GPIO11_USB_VBUS_EN:output", "GPIO11_UART1_RX:input"]
+GPIO12 = ["GPIO12_HSTX:output", "GPIO12_SPI1_RX:input", "GPIO12_UART0_TX:output", "GPIO12_I2C0_SDA:bidirectional", "GPIO12_PWM6_A:output", "GPIO12_SIO:bidirectional", "GPIO12_PIO0:bidirectional", "GPIO12_PIO1:bidirectional", "GPIO12_PIO2:bidirectional", "GPIO12_CLOCK_GPIN0:input", "GPIO12_USB_OVCUR_DET:input"]
+GPIO13 = ["GPIO13_HSTX:output", "GPIO13_SPI1_CSn:bidirectional", "GPIO13_UART0_RX:input", "GPIO13_I2C0_SCL:bidirectional", "GPIO13_PWM6_B:bidirectional", "GPIO13_SIO:bidirectional", "GPIO13_PIO0:bidirectional", "GPIO13_PIO1:bidirectional", "GPIO13_PIO2:bidirectional", "GPIO13_CLOCK_GPOUT0:output", "GPIO13_USB_VBUS_DET:input"]
+GPIO14 = ["GPIO14_HSTX:output", "GPIO14_SPI1_SCK:bidirectional", "GPIO14_UART0_CTS:input", "GPIO14_I2C1_SDA:bidirectional", "GPIO14_PWM7_A:output", "GPIO14_SIO:bidirectional", "GPIO14_PIO0:bidirectional", "GPIO14_PIO1:bidirectional", "GPIO14_PIO2:bidirectional", "GPIO14_CLOCK_GPIN1:input", "GPIO14_USB_VBUS_EN:output", "GPIO14_UART0_TX:output"]
+GPIO15 = ["GPIO15_HSTX:output", "GPIO15_SPI1_TX:output", "GPIO15_UART0_RTS:output", "GPIO15_I2C1_SCL:bidirectional", "GPIO15_PWM7_B:bidirectional", "GPIO15_SIO:bidirectional", "GPIO15_PIO0:bidirectional", "GPIO15_PIO1:bidirectional", "GPIO15_PIO2:bidirectional", "GPIO15_CLOCK_GPOUT1:output", "GPIO15_USB_OVCUR_DET:input", "GPIO15_UART0_RX:input"]
+GPIO16 = ["GPIO16_HSTX:output", "GPIO16_SPI0_RX:input", "GPIO16_UART0_TX:output", "GPIO16_I2C0_SDA:bidirectional", "GPIO16_PWM0_A:output", "GPIO16_SIO:bidirectional", "GPIO16_PIO0:bidirectional", "GPIO16_PIO1:bidirectional", "GPIO16_PIO2:bidirectional", "GPIO16_USB_VBUS_DET:input"]
+GPIO17 = ["GPIO17_HSTX:output", "GPIO17_SPI0_CSn:bidirectional", "GPIO17_UART0_RX:input", "GPIO17_I2C0_SCL:bidirectional", "GPIO17_PWM0_B:bidirectional", "GPIO17_SIO:bidirectional", "GPIO17_PIO0:bidirectional", "GPIO17_PIO1:bidirectional", "GPIO17_PIO2:bidirectional", "GPIO17_USB_VBUS_EN:output"]
+GPIO18 = ["GPIO18_HSTX:output", "GPIO18_SPI0_SCK:bidirectional", "GPIO18_UART0_CTS:input", "GPIO18_I2C1_SDA:bidirectional", "GPIO18_PWM1_A:output", "GPIO18_SIO:bidirectional", "GPIO18_PIO0:bidirectional", "GPIO18_PIO1:bidirectional", "GPIO18_PIO2:bidirectional", "GPIO18_USB_OVCUR_DET:input", "GPIO18_UART0_TX:output"]
+GPIO19 = ["GPIO19_HSTX:output", "GPIO19_SPI0_TX:output", "GPIO19_UART0_RTS:output", "GPIO19_I2C1_SCL:bidirectional", "GPIO19_PWM1_B:bidirectional", "GPIO19_SIO:bidirectional", "GPIO19_PIO0:bidirectional", "GPIO19_PIO1:bidirectional", "GPIO19_PIO2:bidirectional", "GPIO19_QMI_CS1n:output", "GPIO19_USB_VBUS_DET:input", "GPIO19_UART0_RX:input"]
+GPIO20 = ["GPIO20_SPI0_RX:input", "GPIO20_UART1_TX:output", "GPIO20_I2C0_SDA:bidirectional", "GPIO20_PWM2_A:output", "GPIO20_SIO:bidirectional", "GPIO20_PIO0:bidirectional", "GPIO20_PIO1:bidirectional", "GPIO20_PIO2:bidirectional", "GPIO20_CLOCK_GPIN0:input", "GPIO20_USB_VBUS_EN:output"]
+GPIO21 = ["GPIO21_SPI0_CSn:bidirectional", "GPIO21_UART1_RX:input", "GPIO21_I2C0_SCL:bidirectional", "GPIO21_PWM2_B:bidirectional", "GPIO21_SIO:bidirectional", "GPIO21_PIO0:bidirectional", "GPIO21_PIO1:bidirectional", "GPIO21_PIO2:bidirectional", "GPIO21_CLOCK_GPOUT0:output", "GPIO21_USB_OVCUR_DET:input"]
+GPIO22 = ["GPIO22_SPI0_SCK:bidirectional", "GPIO22_UART1_CTS:input", "GPIO22_I2C1_SDA:bidirectional", "GPIO22_PWM3_A:output", "GPIO22_SIO:bidirectional", "GPIO22_PIO0:bidirectional", "GPIO22_PIO1:bidirectional", "GPIO22_PIO2:bidirectional", "GPIO22_CLOCK_GPIN1:input", "GPIO22_USB_VBUS_DET:input", "GPIO22_UART1_TX:output"]
+GPIO23 = ["GPIO23_SPI0_TX:output", "GPIO23_UART1_RTS:output", "GPIO23_I2C1_SCL:bidirectional", "GPIO23_PWM3_B:bidirectional", "GPIO23_SIO:bidirectional", "GPIO23_PIO0:bidirectional", "GPIO23_PIO1:bidirectional", "GPIO23_PIO2:bidirectional", "GPIO23_CLOCK_GPOUT1:output", "GPIO23_USB_VBUS_EN:output", "GPIO23_UART1_RX:input"]
+GPIO24 = ["GPIO24_SPI1_RX:input", "GPIO24_UART1_TX:output", "GPIO24_I2C0_SDA:bidirectional", "GPIO24_PWM4_A:output", "GPIO24_SIO:bidirectional", "GPIO24_PIO0:bidirectional", "GPIO24_PIO1:bidirectional", "GPIO24_PIO2:bidirectional", "GPIO24_CLOCK_GPOUT2:output", "GPIO24_USB_OVCUR_DET:input"]
+GPIO25 = ["GPIO25_SPI1_CSn:bidirectional", "GPIO25_UART1_RX:input", "GPIO25_I2C0_SCL:bidirectional", "GPIO25_PWM4_B:bidirectional", "GPIO25_SIO:bidirectional", "GPIO25_PIO0:bidirectional", "GPIO25_PIO1:bidirectional", "GPIO25_PIO2:bidirectional", "GPIO25_CLOCK_GPOUT3:output", "GPIO25_USB_VBUS_DET:input"]
+GPIO26 = ["GPIO26_SPI1_SCK:bidirectional", "GPIO26_UART1_CTS:input", "GPIO26_I2C1_SDA:bidirectional", "GPIO26_PWM5_A:output", "GPIO26_SIO:bidirectional", "GPIO26_PIO0:bidirectional", "GPIO26_PIO1:bidirectional", "GPIO26_PIO2:bidirectional", "GPIO26_USB_VBUS_EN:output", "GPIO26_UART1_TX:output"]
+GPIO27 = ["GPIO27_SPI1_TX:output", "GPIO27_UART1_RTS:output", "GPIO27_I2C1_SCL:bidirectional", "GPIO27_PWM5_B:bidirectional", "GPIO27_SIO:bidirectional", "GPIO27_PIO0:bidirectional", "GPIO27_PIO1:bidirectional", "GPIO27_PIO2:bidirectional", "GPIO27_USB_OVCUR_DET:input", "GPIO27_UART1_RX:input"]
+GPIO28 = ["GPIO28_SPI1_RX:input", "GPIO28_UART0_TX:output", "GPIO28_I2C0_SDA:bidirectional", "GPIO28_PWM6_A:output", "GPIO28_SIO:bidirectional", "GPIO28_PIO0:bidirectional", "GPIO28_PIO1:bidirectional", "GPIO28_PIO2:bidirectional", "GPIO28_USB_VBUS_DET:input"]
+GPIO29 = ["GPIO29_SPI1_CSn:bidirectional", "GPIO29_UART0_RX:input", "GPIO29_I2C0_SCL:bidirectional", "GPIO29_PWM6_B:bidirectional", "GPIO29_SIO:bidirectional", "GPIO29_PIO0:bidirectional", "GPIO29_PIO1:bidirectional", "GPIO29_PIO2:bidirectional", "GPIO29_USB_VBUS_EN:output"]
+GPIO30 = ["GPIO30_SPI1_SCK:bidirectional", "GPIO30_UART0_CTS:input", "GPIO30_I2C1_SDA:bidirectional", "GPIO30_PWM7_A:output", "GPIO30_SIO:bidirectional", "GPIO30_PIO0:bidirectional", "GPIO30_PIO1:bidirectional", "GPIO30_PIO2:bidirectional", "GPIO30_USB_OVCUR_DET:input", "GPIO30_UART0_TX:output"]
+GPIO31 = ["GPIO31_SPI1_TX:output", "GPIO31_UART0_RTS:output", "GPIO31_I2C1_SCL:bidirectional", "GPIO31_PWM7_B:bidirectional", "GPIO31_SIO:bidirectional", "GPIO31_PIO0:bidirectional", "GPIO31_PIO1:bidirectional", "GPIO31_PIO2:bidirectional", "GPIO31_USB_VBUS_DET:input", "GPIO31_UART0_RX:input"]
+GPIO32 = ["GPIO32_SPI0_RX:input", "GPIO32_UART0_TX:output", "GPIO32_I2C0_SDA:bidirectional", "GPIO32_PWM8_A:output", "GPIO32_SIO:bidirectional", "GPIO32_PIO0:bidirectional", "GPIO32_PIO1:bidirectional", "GPIO32_PIO2:bidirectional", "GPIO32_USB_VBUS_EN:output"]
+GPIO33 = ["GPIO33_SPI0_CSn:bidirectional", "GPIO33_UART0_RX:input", "GPIO33_I2C0_SCL:bidirectional", "GPIO33_PWM8_B:bidirectional", "GPIO33_SIO:bidirectional", "GPIO33_PIO0:bidirectional", "GPIO33_PIO1:bidirectional", "GPIO33_PIO2:bidirectional", "GPIO33_USB_OVCUR_DET:input"]
+GPIO34 = ["GPIO34_SPI0_SCK:bidirectional", "GPIO34_UART0_CTS:input", "GPIO34_I2C1_SDA:bidirectional", "GPIO34_PWM9_A:output", "GPIO34_SIO:bidirectional", "GPIO34_PIO0:bidirectional", "GPIO34_PIO1:bidirectional", "GPIO34_PIO2:bidirectional", "GPIO34_USB_VBUS_DET:input", "GPIO34_UART0_TX:output"]
+GPIO35 = ["GPIO35_SPI0_TX:output", "GPIO35_UART0_RTS:output", "GPIO35_I2C1_SCL:bidirectional", "GPIO35_PWM9_B:bidirectional", "GPIO35_SIO:bidirectional", "GPIO35_PIO0:bidirectional", "GPIO35_PIO1:bidirectional", "GPIO35_PIO2:bidirectional", "GPIO35_USB_VBUS_EN:output", "GPIO35_UART0_RX:input"]
+GPIO36 = ["GPIO36_SPI0_RX:input", "GPIO36_UART1_TX:output", "GPIO36_I2C0_SDA:bidirectional", "GPIO36_PWM10_A:output", "GPIO36_SIO:bidirectional", "GPIO36_PIO0:bidirectional", "GPIO36_PIO1:bidirectional", "GPIO36_PIO2:bidirectional", "GPIO36_USB_OVCUR_DET:input"]
+GPIO37 = ["GPIO37_SPI0_CSn:bidirectional", "GPIO37_UART1_RX:input", "GPIO37_I2C0_SCL:bidirectional", "GPIO37_PWM10_B:bidirectional", "GPIO37_SIO:bidirectional", "GPIO37_PIO0:bidirectional", "GPIO37_PIO1:bidirectional", "GPIO37_PIO2:bidirectional", "GPIO37_USB_VBUS_DET:input"]
+GPIO38 = ["GPIO38_SPI0_SCK:bidirectional", "GPIO38_UART1_CTS:input", "GPIO38_I2C1_SDA:bidirectional", "GPIO38_PWM11_A:output", "GPIO38_SIO:bidirectional", "GPIO38_PIO0:bidirectional", "GPIO38_PIO1:bidirectional", "GPIO38_PIO2:bidirectional", "GPIO38_USB_VBUS_EN:output", "GPIO38_UART1_TX:output"]
+GPIO39 = ["GPIO39_SPI0_TX:output", "GPIO39_UART1_RTS:output", "GPIO39_I2C1_SCL:bidirectional", "GPIO39_PWM11_B:bidirectional", "GPIO39_SIO:bidirectional", "GPIO39_PIO0:bidirectional", "GPIO39_PIO1:bidirectional", "GPIO39_PIO2:bidirectional", "GPIO39_USB_OVCUR_DET:input", "GPIO39_UART1_RX:input"]
+GPIO40_ADC0 = ["GPIO40_SPI1_RX:input", "GPIO40_UART1_TX:output", "GPIO40_I2C0_SDA:bidirectional", "GPIO40_PWM8_A:output", "GPIO40_SIO:bidirectional", "GPIO40_PIO0:bidirectional", "GPIO40_PIO1:bidirectional", "GPIO40_PIO2:bidirectional", "GPIO40_USB_VBUS_DET:input"]
+GPIO41_ADC1 = ["GPIO41_SPI1_CSn:bidirectional", "GPIO41_UART1_RX:input", "GPIO41_I2C0_SCL:bidirectional", "GPIO41_PWM8_B:bidirectional", "GPIO41_SIO:bidirectional", "GPIO41_PIO0:bidirectional", "GPIO41_PIO1:bidirectional", "GPIO41_PIO2:bidirectional", "GPIO41_USB_VBUS_EN:output"]
+GPIO42_ADC2 = ["GPIO42_SPI1_SCK:bidirectional", "GPIO42_UART1_CTS:input", "GPIO42_I2C1_SDA:bidirectional", "GPIO42_PWM9_A:output", "GPIO42_SIO:bidirectional", "GPIO42_PIO0:bidirectional", "GPIO42_PIO1:bidirectional", "GPIO42_PIO2:bidirectional", "GPIO42_USB_OVCUR_DET:input", "GPIO42_UART1_TX:output"]
+GPIO43_ADC3 = ["GPIO43_SPI1_TX:output", "GPIO43_UART1_RTS:output", "GPIO43_I2C1_SCL:bidirectional", "GPIO43_PWM9_B:bidirectional", "GPIO43_SIO:bidirectional", "GPIO43_PIO0:bidirectional", "GPIO43_PIO1:bidirectional", "GPIO43_PIO2:bidirectional", "GPIO43_USB_VBUS_DET:input", "GPIO43_UART1_RX:input"]
+GPIO44_ADC4 = ["GPIO44_SPI1_RX:input", "GPIO44_UART0_TX:output", "GPIO44_I2C0_SDA:bidirectional", "GPIO44_PWM10_A:output", "GPIO44_SIO:bidirectional", "GPIO44_PIO0:bidirectional", "GPIO44_PIO1:bidirectional", "GPIO44_PIO2:bidirectional", "GPIO44_USB_VBUS_EN:output"]
+GPIO45_ADC5 = ["GPIO45_SPI1_CSn:bidirectional", "GPIO45_UART0_RX:input", "GPIO45_I2C0_SCL:bidirectional", "GPIO45_PWM10_B:bidirectional", "GPIO45_SIO:bidirectional", "GPIO45_PIO0:bidirectional", "GPIO45_PIO1:bidirectional", "GPIO45_PIO2:bidirectional", "GPIO45_USB_OVCUR_DET:input"]
+GPIO46_ADC6 = ["GPIO46_SPI1_SCK:bidirectional", "GPIO46_UART0_CTS:input", "GPIO46_I2C1_SDA:bidirectional", "GPIO46_PWM11_A:output", "GPIO46_SIO:bidirectional", "GPIO46_PIO0:bidirectional", "GPIO46_PIO1:bidirectional", "GPIO46_PIO2:bidirectional", "GPIO46_USB_VBUS_DET:input", "GPIO46_UART0_TX:output"]
+GPIO47_ADC7 = ["GPIO47_SPI1_TX:output", "GPIO47_UART0_RTS:output", "GPIO47_I2C1_SCL:bidirectional", "GPIO47_PWM11_B:bidirectional", "GPIO47_SIO:bidirectional", "GPIO47_PIO0:bidirectional", "GPIO47_PIO1:bidirectional", "GPIO47_PIO2:bidirectional", "GPIO47_QMI_CS1n:output", "GPIO47_USB_VBUS_EN:output", "GPIO47_UART0_RX:input"]
+GPIO0 = ["GPIO0_SPI0_RX:input", "GPIO0_UART0_TX:output", "GPIO0_I2C0_SDA:bidirectional", "GPIO0_PWM0_A:output", "GPIO0_SIO:bidirectional", "GPIO0_PIO0:bidirectional", "GPIO0_PIO1:bidirectional", "GPIO0_PIO2:bidirectional", "GPIO0_QMI_CS1n:output", "GPIO0_USB_OVCUR_DET:input"]
+GPIO1 = ["GPIO1_SPI0_CSn:bidirectional", "GPIO1_UART0_RX:input", "GPIO1_I2C0_SCL:bidirectional", "GPIO1_PWM0_B:bidirectional", "GPIO1_SIO:bidirectional", "GPIO1_PIO0:bidirectional", "GPIO1_PIO1:bidirectional", "GPIO1_PIO2:bidirectional", "GPIO1_TRACECLK:output", "GPIO1_USB_VBUS_DET:input"]
+GPIO2 = ["GPIO2_SPI0_SCK:bidirectional", "GPIO2_UART0_CTS:input", "GPIO2_I2C1_SDA:bidirectional", "GPIO2_PWM1_A:output", "GPIO2_SIO:bidirectional", "GPIO2_PIO0:bidirectional", "GPIO2_PIO1:bidirectional", "GPIO2_PIO2:bidirectional", "GPIO2_TRACEDATA0:output", "GPIO2_USB_VBUS_EN:output", "GPIO2_UART0_TX:output"]
+GPIO3 = ["GPIO3_SPI0_TX:output", "GPIO3_UART0_RTS:output", "GPIO3_I2C1_SCL:bidirectional", "GPIO3_PWM1_B:bidirectional", "GPIO3_SIO:bidirectional", "GPIO3_PIO0:bidirectional", "GPIO3_PIO1:bidirectional", "GPIO3_PIO2:bidirectional", "GPIO3_TRACEDATA1:output", "GPIO3_USB_OVCUR_DET:input", "GPIO3_UART0_RX:input"]
 
 [layout]
-width = 66.04
+width = 76.2
 height = 137.16
 align = { left = "top", top = "left" }
 left = [
@@ -163,19 +163,28 @@ left = [
   "",
   "",
   "",
-  "RUN",
+  "XIN",
+  "XOUT",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "USB_DP",
+  "USB_DM",
+  "",
   "",
   "",
   "SWCLK",
   "SWDIO",
-  "",
-  "",
-  "USB_DM",
-  "USB_DP",
-  "",
-  "",
-  "XIN",
-  "XOUT",
   "",
   "",
   "QSPI_SCLK",
@@ -184,6 +193,9 @@ left = [
   "QSPI_SD2",
   "QSPI_SD3",
   "QSPI_SS",
+  "",
+  "",
+  "RUN",
 ]
 right = [
   "GPIO0",
@@ -242,14 +254,15 @@ right = [
 ]
 top = [
   "",
-  "VREG_VIN",
-  "VREG_AVDD",
-  "",
   "VREG_LX",
   "VREG_FB",
   "DVDD",
   "DVDD",
   "DVDD",
+  "",
+  "",
+  "VREG_AVDD",
+  "VREG_VIN",
   "",
   "IOVDD",
   "IOVDD",
