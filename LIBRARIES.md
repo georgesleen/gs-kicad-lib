@@ -34,6 +34,7 @@
 | [GS_Resistor_0402](#gs-resistor-0402) | 21 |
 | [GS_Resistor_0603](#gs-resistor-0603) | 26 |
 | [GS_Resistor_0805](#gs-resistor-0805) | 2 |
+| [GS_Resistor_1206](#gs-resistor-1206) | 1 |
 | [GS_Resistor_2512](#gs-resistor-2512) | 2 |
 | [GS_Resistor_THT](#gs-resistor-tht) | 1 |
 | [GS_Switches](#gs-switches) | 4 |
@@ -315,6 +316,10 @@
 
 - **R_0805_1k** — 1k 1% Resistor, 125mW Max Power, 150V Max Voltage, 100ppm, JLC Basic
 - **R_0805_10k** — 10k 1% Resistor, 125mW Max Power, 150V Max Voltage, 100ppm, JLC Basic
+
+## GS_Resistor_1206
+
+- **R_1206_1R** — 1R 1% Resistor, 250mW Max Power, 200V Max Voltage, 200ppm, JLC Basic
 
 ## GS_Resistor_2512
 
