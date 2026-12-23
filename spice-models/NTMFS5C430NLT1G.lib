@@ -18,6 +18,8 @@ L_D  5     d_pad 0.0105n
 R_D  d_pad d_int 0.05m
 
 M1 d_int g_int s_int NTMFS5C430NL_VDMOS
+* Avalanche in its own diode, because TT also stores charge for breakdown current
+D_AV s_int d_int NTMFS5C430NL_AVALANCHE
 
 .MODEL NTMFS5C430NL_VDMOS VDMOS
 + VTO=2.3302
@@ -39,6 +41,6 @@ M1 d_int g_int s_int NTMFS5C430NL_VDMOS
 + N=1.05
 + RB=2.0m
 + TT=61n
-+ BV=40
-+ IBV=250u
+
+.MODEL NTMFS5C430NL_AVALANCHE D (IS=1e-16 N=1.05 RS=2m BV=40 IBV=250u)
 .ENDS NTMFS5C430NLT1G
