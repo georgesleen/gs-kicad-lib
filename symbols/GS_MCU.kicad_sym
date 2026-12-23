@@ -2832,6 +2832,50 @@
 				)
 			)
 		)
+		(property "Sim.Library" "${GS_SPICE_MODEL_DIR}/RP2354B.lib"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "RP2354B"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8 9=9 10=10 11=11 12=12 13=13 14=14 15=15 16=16 17=17 18=18 19=19 20=20 21=21 22=22 23=23 24=24 25=25 26=26 27=27 28=28 29=29 30=30 31=31 32=32 33=33 34=34 35=35 36=36 37=37 38=38 39=39 40=40 41=41 42=42 43=43 44=44 45=45 46=46 47=47 48=48 49=49 50=50 51=51 52=52 53=53 54=54 55=55 56=56 57=57 58=58 59=59 60=60 61=61 62=62 63=63 64=64 65=65 66=66 67=67 68=68 69=69 70=70 71=71 72=72 73=73 74=74 75=75 76=76 77=77 78=78 79=79 80=80 81=81"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Raspberry Pi"
 			(at 0 0 0)
 			(show_name no)
@@ -2887,50 +2931,6 @@
 				)
 			)
 		)
-		(property "Sim.Library" "${GS_SPICE_MODEL_DIR}/RP2354B.lib"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Name" "RP2354B"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "SUBCKT"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8 9=9 10=10 11=11 12=12 13=13 14=14 15=15 16=16 17=17 18=18 19=19 20=20 21=21 22=22 23=23 24=24 25=25 26=26 27=27 28=28 29=29 30=30 31=31 32=32 33=33 34=34 35=35 36=36 37=37 38=38 39=39 40=40 41=41 42=42 43=43 44=44 45=45 46=46 47=47 48=48 49=49 50=50 51=51 52=52 53=53 54=54 55=55 56=56 57=57 58=58 59=59 60=60 61=61 62=62 63=63 64=64 65=65 66=66 67=67 68=68 69=69 70=70 71=71 72=72 73=73 74=74 75=75 76=76 77=77 78=78 79=79 80=80 81=81"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "ki_keywords" "RP2350 RP2354 microcontroller MCU Cortex-M33 RISC-V Hazard3 USB QSPI PIO ADC"
 			(at 0 0 0)
 			(show_name no)
@@ -2955,8 +2955,8 @@
 		)
 		(symbol "RP2354B_0_1"
 			(rectangle
-				(start -25.4 68.58)
-				(end 25.4 -68.58)
+				(start -33.02 68.58)
+				(end 33.02 -68.58)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -2968,7 +2968,7 @@
 		)
 		(symbol "RP2354B_1_1"
 			(pin bidirectional line
-				(at 27.94 55.88 180)
+				(at 35.56 55.88 180)
 				(length 2.54)
 				(name "GPIO4"
 					(effects
@@ -2996,7 +2996,7 @@
 				(alternate "USB_VBUS_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 53.34 180)
+				(at 35.56 53.34 180)
 				(length 2.54)
 				(name "GPIO5"
 					(effects
@@ -3024,7 +3024,7 @@
 				(alternate "USB_VBUS_EN" output line)
 			)
 			(pin bidirectional line
-				(at 27.94 50.8 180)
+				(at 35.56 50.8 180)
 				(length 2.54)
 				(name "GPIO6"
 					(effects
@@ -3052,7 +3052,7 @@
 				(alternate "USB_OVCUR_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 48.26 180)
+				(at 35.56 48.26 180)
 				(length 2.54)
 				(name "GPIO7"
 					(effects
@@ -3080,7 +3080,7 @@
 				(alternate "USB_VBUS_DET" input line)
 			)
 			(pin power_in line
-				(at -7.62 71.12 270)
+				(at -5.08 71.12 270)
 				(length 2.54)
 				(name "IOVDD"
 					(effects
@@ -3098,7 +3098,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 27.94 43.18 180)
+				(at 35.56 43.18 180)
 				(length 2.54)
 				(name "GPIO8"
 					(effects
@@ -3126,7 +3126,7 @@
 				(alternate "USB_VBUS_EN" output line)
 			)
 			(pin bidirectional line
-				(at 27.94 40.64 180)
+				(at 35.56 40.64 180)
 				(length 2.54)
 				(name "GPIO9"
 					(effects
@@ -3153,7 +3153,7 @@
 				(alternate "USB_OVCUR_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 38.1 180)
+				(at 35.56 38.1 180)
 				(length 2.54)
 				(name "GPIO10"
 					(effects
@@ -3181,7 +3181,7 @@
 				(alternate "USB_VBUS_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 35.56 180)
+				(at 35.56 35.56 180)
 				(length 2.54)
 				(name "GPIO11"
 					(effects
@@ -3227,7 +3227,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 27.94 33.02 180)
+				(at 35.56 33.02 180)
 				(length 2.54)
 				(name "GPIO12"
 					(effects
@@ -3256,7 +3256,7 @@
 				(alternate "USB_OVCUR_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 30.48 180)
+				(at 35.56 30.48 180)
 				(length 2.54)
 				(name "GPIO13"
 					(effects
@@ -3285,7 +3285,7 @@
 				(alternate "USB_VBUS_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 27.94 180)
+				(at 35.56 27.94 180)
 				(length 2.54)
 				(name "GPIO14"
 					(effects
@@ -3315,7 +3315,7 @@
 				(alternate "USB_VBUS_EN" output line)
 			)
 			(pin bidirectional line
-				(at 27.94 25.4 180)
+				(at 35.56 25.4 180)
 				(length 2.54)
 				(name "GPIO15"
 					(effects
@@ -3345,7 +3345,7 @@
 				(alternate "USB_OVCUR_DET" input line)
 			)
 			(pin passive line
-				(at -5.08 71.12 270)
+				(at -2.54 71.12 270)
 				(length 2.54)
 				(name "IOVDD"
 					(effects
@@ -3363,7 +3363,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 27.94 20.32 180)
+				(at 35.56 20.32 180)
 				(length 2.54)
 				(name "GPIO16"
 					(effects
@@ -3391,7 +3391,7 @@
 				(alternate "USB_VBUS_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 17.78 180)
+				(at 35.56 17.78 180)
 				(length 2.54)
 				(name "GPIO17"
 					(effects
@@ -3419,7 +3419,7 @@
 				(alternate "USB_VBUS_EN" output line)
 			)
 			(pin bidirectional line
-				(at 27.94 15.24 180)
+				(at 35.56 15.24 180)
 				(length 2.54)
 				(name "GPIO18"
 					(effects
@@ -3448,7 +3448,7 @@
 				(alternate "USB_OVCUR_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 12.7 180)
+				(at 35.56 12.7 180)
 				(length 2.54)
 				(name "GPIO19"
 					(effects
@@ -3478,7 +3478,7 @@
 				(alternate "USB_VBUS_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 10.16 180)
+				(at 35.56 10.16 180)
 				(length 2.54)
 				(name "GPIO20"
 					(effects
@@ -3506,7 +3506,7 @@
 				(alternate "USB_VBUS_EN" output line)
 			)
 			(pin bidirectional line
-				(at 27.94 7.62 180)
+				(at 35.56 7.62 180)
 				(length 2.54)
 				(name "GPIO21"
 					(effects
@@ -3534,7 +3534,7 @@
 				(alternate "USB_OVCUR_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 5.08 180)
+				(at 35.56 5.08 180)
 				(length 2.54)
 				(name "GPIO22"
 					(effects
@@ -3563,7 +3563,7 @@
 				(alternate "USB_VBUS_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 2.54 180)
+				(at 35.56 2.54 180)
 				(length 2.54)
 				(name "GPIO23"
 					(effects
@@ -3592,7 +3592,7 @@
 				(alternate "USB_VBUS_EN" output line)
 			)
 			(pin passive line
-				(at -2.54 71.12 270)
+				(at 0 71.12 270)
 				(length 2.54)
 				(name "IOVDD"
 					(effects
@@ -3610,7 +3610,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 27.94 -2.54 180)
+				(at 35.56 -2.54 180)
 				(length 2.54)
 				(name "GPIO24"
 					(effects
@@ -3638,7 +3638,7 @@
 				(alternate "USB_OVCUR_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 -5.08 180)
+				(at 35.56 -5.08 180)
 				(length 2.54)
 				(name "GPIO25"
 					(effects
@@ -3666,7 +3666,7 @@
 				(alternate "USB_VBUS_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 -7.62 180)
+				(at 35.56 -7.62 180)
 				(length 2.54)
 				(name "GPIO26"
 					(effects
@@ -3694,7 +3694,7 @@
 				(alternate "USB_VBUS_EN" output line)
 			)
 			(pin bidirectional line
-				(at 27.94 -10.16 180)
+				(at 35.56 -10.16 180)
 				(length 2.54)
 				(name "GPIO27"
 					(effects
@@ -3722,7 +3722,7 @@
 				(alternate "USB_OVCUR_DET" input line)
 			)
 			(pin passive line
-				(at 0 71.12 270)
+				(at 2.54 71.12 270)
 				(length 2.54)
 				(name "IOVDD"
 					(effects
@@ -3740,7 +3740,7 @@
 				)
 			)
 			(pin input line
-				(at -27.94 27.94 0)
+				(at -35.56 27.94 0)
 				(length 2.54)
 				(name "XIN"
 					(effects
@@ -3758,7 +3758,7 @@
 				)
 			)
 			(pin passive line
-				(at -27.94 25.4 0)
+				(at -35.56 25.4 0)
 				(length 2.54)
 				(name "XOUT"
 					(effects
@@ -3794,7 +3794,7 @@
 				)
 			)
 			(pin input line
-				(at -27.94 48.26 0)
+				(at -35.56 48.26 0)
 				(length 2.54)
 				(name "SWCLK"
 					(effects
@@ -3812,7 +3812,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -27.94 45.72 0)
+				(at -35.56 45.72 0)
 				(length 2.54)
 				(name "SWDIO"
 					(effects
@@ -3830,7 +3830,7 @@
 				)
 			)
 			(pin input line
-				(at -27.94 55.88 0)
+				(at -35.56 55.88 0)
 				(length 2.54)
 				(name "RUN"
 					(effects
@@ -3848,7 +3848,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 27.94 -12.7 180)
+				(at 35.56 -12.7 180)
 				(length 2.54)
 				(name "GPIO28"
 					(effects
@@ -3875,7 +3875,7 @@
 				(alternate "USB_VBUS_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 -15.24 180)
+				(at 35.56 -15.24 180)
 				(length 2.54)
 				(name "GPIO29"
 					(effects
@@ -3902,7 +3902,7 @@
 				(alternate "USB_VBUS_EN" output line)
 			)
 			(pin bidirectional line
-				(at 27.94 -17.78 180)
+				(at 35.56 -17.78 180)
 				(length 2.54)
 				(name "GPIO30"
 					(effects
@@ -3930,7 +3930,7 @@
 				(alternate "USB_OVCUR_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 -20.32 180)
+				(at 35.56 -20.32 180)
 				(length 2.54)
 				(name "GPIO31"
 					(effects
@@ -3958,7 +3958,7 @@
 				(alternate "USB_VBUS_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 -25.4 180)
+				(at 35.56 -25.4 180)
 				(length 2.54)
 				(name "GPIO32"
 					(effects
@@ -3985,7 +3985,7 @@
 				(alternate "USB_VBUS_EN" output line)
 			)
 			(pin passive line
-				(at 2.54 71.12 270)
+				(at 5.08 71.12 270)
 				(length 2.54)
 				(name "IOVDD"
 					(effects
@@ -4003,7 +4003,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 27.94 -27.94 180)
+				(at 35.56 -27.94 180)
 				(length 2.54)
 				(name "GPIO33"
 					(effects
@@ -4030,7 +4030,7 @@
 				(alternate "USB_OVCUR_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 -30.48 180)
+				(at 35.56 -30.48 180)
 				(length 2.54)
 				(name "GPIO34"
 					(effects
@@ -4058,7 +4058,7 @@
 				(alternate "USB_VBUS_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 -33.02 180)
+				(at 35.56 -33.02 180)
 				(length 2.54)
 				(name "GPIO35"
 					(effects
@@ -4086,7 +4086,7 @@
 				(alternate "USB_VBUS_EN" output line)
 			)
 			(pin bidirectional line
-				(at 27.94 -35.56 180)
+				(at 35.56 -35.56 180)
 				(length 2.54)
 				(name "GPIO36"
 					(effects
@@ -4113,7 +4113,7 @@
 				(alternate "USB_OVCUR_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 -38.1 180)
+				(at 35.56 -38.1 180)
 				(length 2.54)
 				(name "GPIO37"
 					(effects
@@ -4140,7 +4140,7 @@
 				(alternate "USB_VBUS_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 -40.64 180)
+				(at 35.56 -40.64 180)
 				(length 2.54)
 				(name "GPIO38"
 					(effects
@@ -4168,7 +4168,7 @@
 				(alternate "USB_VBUS_EN" output line)
 			)
 			(pin bidirectional line
-				(at 27.94 -43.18 180)
+				(at 35.56 -43.18 180)
 				(length 2.54)
 				(name "GPIO39"
 					(effects
@@ -4196,7 +4196,7 @@
 				(alternate "USB_OVCUR_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 -48.26 180)
+				(at 35.56 -48.26 180)
 				(length 2.54)
 				(name "GPIO40_ADC0"
 					(effects
@@ -4223,7 +4223,7 @@
 				(alternate "USB_VBUS_DET" input line)
 			)
 			(pin passive line
-				(at 5.08 71.12 270)
+				(at 7.62 71.12 270)
 				(length 2.54)
 				(name "IOVDD"
 					(effects
@@ -4259,7 +4259,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 27.94 -50.8 180)
+				(at 35.56 -50.8 180)
 				(length 2.54)
 				(name "GPIO41_ADC1"
 					(effects
@@ -4286,7 +4286,7 @@
 				(alternate "USB_VBUS_EN" output line)
 			)
 			(pin bidirectional line
-				(at 27.94 -53.34 180)
+				(at 35.56 -53.34 180)
 				(length 2.54)
 				(name "GPIO42_ADC2"
 					(effects
@@ -4314,7 +4314,7 @@
 				(alternate "USB_OVCUR_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 -55.88 180)
+				(at 35.56 -55.88 180)
 				(length 2.54)
 				(name "GPIO43_ADC3"
 					(effects
@@ -4342,7 +4342,7 @@
 				(alternate "USB_VBUS_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 -58.42 180)
+				(at 35.56 -58.42 180)
 				(length 2.54)
 				(name "GPIO44_ADC4"
 					(effects
@@ -4369,7 +4369,7 @@
 				(alternate "USB_VBUS_EN" output line)
 			)
 			(pin bidirectional line
-				(at 27.94 -60.96 180)
+				(at 35.56 -60.96 180)
 				(length 2.54)
 				(name "GPIO45_ADC5"
 					(effects
@@ -4396,7 +4396,7 @@
 				(alternate "USB_OVCUR_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 -63.5 180)
+				(at 35.56 -63.5 180)
 				(length 2.54)
 				(name "GPIO46_ADC6"
 					(effects
@@ -4424,7 +4424,7 @@
 				(alternate "USB_VBUS_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 -66.04 180)
+				(at 35.56 -66.04 180)
 				(length 2.54)
 				(name "GPIO47_ADC7"
 					(effects
@@ -4453,7 +4453,7 @@
 				(alternate "USB_VBUS_EN" output line)
 			)
 			(pin power_in line
-				(at -17.78 71.12 270)
+				(at 22.86 71.12 270)
 				(length 2.54)
 				(name "ADC_AVDD"
 					(effects
@@ -4471,7 +4471,7 @@
 				)
 			)
 			(pin passive line
-				(at 7.62 71.12 270)
+				(at 10.16 71.12 270)
 				(length 2.54)
 				(name "IOVDD"
 					(effects
@@ -4489,7 +4489,7 @@
 				)
 			)
 			(pin power_in line
-				(at -10.16 -71.12 90)
+				(at -25.4 71.12 270)
 				(length 2.54)
 				(name "VREG_AVDD"
 					(effects
@@ -4507,7 +4507,7 @@
 				)
 			)
 			(pin power_in line
-				(at 10.16 -71.12 90)
+				(at 0 -71.12 90)
 				(length 2.54)
 				(name "VREG_PGND"
 					(effects
@@ -4525,7 +4525,7 @@
 				)
 			)
 			(pin power_out line
-				(at -2.54 -71.12 90)
+				(at -20.32 71.12 270)
 				(length 2.54)
 				(name "VREG_LX"
 					(effects
@@ -4543,7 +4543,7 @@
 				)
 			)
 			(pin power_in line
-				(at -7.62 -71.12 90)
+				(at -27.94 71.12 270)
 				(length 2.54)
 				(name "VREG_VIN"
 					(effects
@@ -4561,7 +4561,7 @@
 				)
 			)
 			(pin input line
-				(at 5.08 -71.12 90)
+				(at -17.78 71.12 270)
 				(length 2.54)
 				(name "VREG_FB"
 					(effects
@@ -4579,7 +4579,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -27.94 38.1 0)
+				(at -35.56 38.1 0)
 				(length 2.54)
 				(name "USB_DM"
 					(effects
@@ -4597,7 +4597,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -27.94 35.56 0)
+				(at -35.56 35.56 0)
 				(length 2.54)
 				(name "USB_DP"
 					(effects
@@ -4615,7 +4615,7 @@
 				)
 			)
 			(pin power_in line
-				(at 15.24 71.12 270)
+				(at 17.78 71.12 270)
 				(length 2.54)
 				(name "USB_OTP_VDD"
 					(effects
@@ -4633,7 +4633,7 @@
 				)
 			)
 			(pin power_in line
-				(at 12.7 71.12 270)
+				(at 15.24 71.12 270)
 				(length 2.54)
 				(name "QSPI_IOVDD"
 					(effects
@@ -4651,7 +4651,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -27.94 7.62 0)
+				(at -35.56 7.62 0)
 				(length 2.54)
 				(name "QSPI_SD3"
 					(effects
@@ -4669,7 +4669,7 @@
 				)
 			)
 			(pin output line
-				(at -27.94 17.78 0)
+				(at -35.56 17.78 0)
 				(length 2.54)
 				(name "QSPI_SCLK"
 					(effects
@@ -4687,7 +4687,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -27.94 15.24 0)
+				(at -35.56 15.24 0)
 				(length 2.54)
 				(name "QSPI_SD0"
 					(effects
@@ -4705,7 +4705,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -27.94 10.16 0)
+				(at -35.56 10.16 0)
 				(length 2.54)
 				(name "QSPI_SD2"
 					(effects
@@ -4723,7 +4723,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -27.94 12.7 0)
+				(at -35.56 12.7 0)
 				(length 2.54)
 				(name "QSPI_SD1"
 					(effects
@@ -4741,7 +4741,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -27.94 5.08 0)
+				(at -35.56 5.08 0)
 				(length 2.54)
 				(name "QSPI_SS"
 					(effects
@@ -4759,7 +4759,7 @@
 				)
 			)
 			(pin passive line
-				(at 10.16 71.12 270)
+				(at 12.7 71.12 270)
 				(length 2.54)
 				(name "IOVDD"
 					(effects
@@ -4777,7 +4777,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 27.94 66.04 180)
+				(at 35.56 66.04 180)
 				(length 2.54)
 				(name "GPIO0"
 					(effects
@@ -4805,7 +4805,7 @@
 				(alternate "USB_OVCUR_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 63.5 180)
+				(at 35.56 63.5 180)
 				(length 2.54)
 				(name "GPIO1"
 					(effects
@@ -4833,7 +4833,7 @@
 				(alternate "USB_VBUS_DET" input line)
 			)
 			(pin bidirectional line
-				(at 27.94 60.96 180)
+				(at 35.56 60.96 180)
 				(length 2.54)
 				(name "GPIO2"
 					(effects
@@ -4862,7 +4862,7 @@
 				(alternate "USB_VBUS_EN" output line)
 			)
 			(pin bidirectional line
-				(at 27.94 58.42 180)
+				(at 35.56 58.42 180)
 				(length 2.54)
 				(name "GPIO3"
 					(effects
@@ -4891,7 +4891,7 @@
 				(alternate "USB_OVCUR_DET" input line)
 			)
 			(pin power_in line
-				(at 7.62 -71.12 90)
+				(at -2.54 -71.12 90)
 				(length 2.54)
 				(name "GND"
 					(effects

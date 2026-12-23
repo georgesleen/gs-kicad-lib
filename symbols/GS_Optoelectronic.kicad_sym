@@ -2607,25 +2607,25 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "D"
-			(at 5.08 5.715 0)
+			(at 1.27 11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "XL-2020RGBC-WS2812B"
-			(at 1.27 -5.715 0)
+			(at 1.27 8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
+				(justify left bottom)
 			)
 		)
 		(property "Footprint" "GS_Optoelectronics:LED-SMD_4P-L2.0-W2.0-BR-1"
@@ -2784,10 +2784,10 @@
 		)
 		(symbol "XL-2020RGBC-WS2812B_0_0"
 			(text "RGB"
-				(at 2.286 -4.191 0)
+				(at 0 -2.54 0)
 				(effects
 					(font
-						(size 0.762 0.762)
+						(size 1.016 1.016)
 					)
 				)
 			)
@@ -2795,10 +2795,10 @@
 		(symbol "XL-2020RGBC-WS2812B_0_1"
 			(polyline
 				(pts
-					(xy 1.27 -2.54) (xy 1.778 -2.54)
+					(xy -0.508 2.032) (xy 2.032 2.032) (xy 0.762 -0.254) (xy -0.508 2.032)
 				)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
@@ -2807,10 +2807,10 @@
 			)
 			(polyline
 				(pts
-					(xy 1.27 -3.556) (xy 1.778 -3.556)
+					(xy -0.508 -0.254) (xy 2.032 -0.254)
 				)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
@@ -2819,10 +2819,10 @@
 			)
 			(polyline
 				(pts
-					(xy 2.286 -1.524) (xy 1.27 -2.54) (xy 1.27 -2.032)
+					(xy 0.762 2.794) (xy 0.762 -1.016)
 				)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
@@ -2831,10 +2831,10 @@
 			)
 			(polyline
 				(pts
-					(xy 2.286 -2.54) (xy 1.27 -3.556) (xy 1.27 -3.048)
+					(xy -0.762 1.524) (xy -2.032 0.254)
 				)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
@@ -2843,10 +2843,10 @@
 			)
 			(polyline
 				(pts
-					(xy 3.683 -1.016) (xy 3.683 -3.556) (xy 3.683 -4.064)
+					(xy -2.032 0.762) (xy -2.032 0.254) (xy -1.524 0.254)
 				)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
@@ -2855,10 +2855,10 @@
 			)
 			(polyline
 				(pts
-					(xy 4.699 -1.524) (xy 2.667 -1.524) (xy 3.683 -3.556) (xy 4.699 -1.524)
+					(xy -0.762 0.254) (xy -2.032 -1.016)
 				)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
@@ -2867,10 +2867,10 @@
 			)
 			(polyline
 				(pts
-					(xy 4.699 -3.556) (xy 2.667 -3.556)
+					(xy -2.032 -0.508) (xy -2.032 -1.016) (xy -1.524 -1.016)
 				)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
@@ -2878,8 +2878,8 @@
 				)
 			)
 			(rectangle
-				(start 5.08 5.08)
-				(end -5.08 -5.08)
+				(start -10.16 7.62)
+				(end 10.16 -7.62)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -2891,7 +2891,7 @@
 		)
 		(symbol "XL-2020RGBC-WS2812B_1_1"
 			(pin output line
-				(at 7.62 0 180)
+				(at 12.7 0 180)
 				(length 2.54)
 				(name "DOUT"
 					(effects
@@ -2909,7 +2909,7 @@
 				)
 			)
 			(pin power_in line
-				(at 0 -7.62 90)
+				(at 0 -10.16 90)
 				(length 2.54)
 				(name "VSS"
 					(effects
@@ -2927,7 +2927,7 @@
 				)
 			)
 			(pin input line
-				(at -7.62 0 0)
+				(at -12.7 0 0)
 				(length 2.54)
 				(name "DIN"
 					(effects
@@ -2945,7 +2945,7 @@
 				)
 			)
 			(pin power_in line
-				(at 0 7.62 270)
+				(at 0 10.16 270)
 				(length 2.54)
 				(name "VDD"
 					(effects

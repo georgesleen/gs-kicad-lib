@@ -155,9 +155,9 @@ GPIO2 = ["SPI0_SCK:bidirectional", "UART0_CTS:input", "I2C1_SDA:bidirectional", 
 GPIO3 = ["SPI0_TX:output", "UART0_RTS:output", "I2C1_SCL:bidirectional", "PWM1_B:bidirectional", "SIO:bidirectional", "PIO0:bidirectional", "PIO1:bidirectional", "PIO2:bidirectional", "TRACEDATA1:output", "USB_OVCUR_DET:input", "UART0_RX:input"]
 
 [layout]
-width = 50.8
+width = 66.04
 height = 137.16
-align = { left = "top" }
+align = { left = "top", top = "left" }
 left = [
   "",
   "",
@@ -241,10 +241,16 @@ right = [
   "GPIO47_ADC7",
 ]
 top = [
-  "ADC_AVDD",
+  "",
+  "VREG_VIN",
+  "VREG_AVDD",
+  "",
+  "VREG_LX",
+  "VREG_FB",
   "DVDD",
   "DVDD",
   "DVDD",
+  "",
   "IOVDD",
   "IOVDD",
   "IOVDD",
@@ -255,15 +261,11 @@ top = [
   "IOVDD",
   "QSPI_IOVDD",
   "USB_OTP_VDD",
+  "",
+  "ADC_AVDD",
 ]
 bottom = [
-  "VREG_AVDD",
-  "VREG_VIN",
-  "",
-  "VREG_LX",
-  "",
-  "",
-  "VREG_FB",
   "GND",
   "VREG_PGND",
 ]
+

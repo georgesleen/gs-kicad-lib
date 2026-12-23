@@ -2329,14 +2329,6 @@
 					(type none)
 				)
 			)
-			(text "Mounting"
-				(at 0 -6.731 0)
-				(effects
-					(font
-						(size 0.381 0.381)
-					)
-				)
-			)
 			(pin passive line
 				(at -5.08 2.54 0)
 				(length 3.81)
@@ -5545,14 +5537,6 @@
 					(type none)
 				)
 			)
-			(text "Mounting"
-				(at 0 -4.191 0)
-				(effects
-					(font
-						(size 0.381 0.381)
-					)
-				)
-			)
 			(pin passive line
 				(at -5.08 2.54 0)
 				(length 3.81)
@@ -5846,14 +5830,6 @@
 				)
 				(fill
 					(type none)
-				)
-			)
-			(text "Mounting"
-				(at 0 -6.731 0)
-				(effects
-					(font
-						(size 0.381 0.381)
-					)
 				)
 			)
 			(pin passive line
@@ -6189,14 +6165,6 @@
 				)
 				(fill
 					(type none)
-				)
-			)
-			(text "Mounting"
-				(at 0 -9.271 0)
-				(effects
-					(font
-						(size 0.381 0.381)
-					)
 				)
 			)
 			(pin passive line
