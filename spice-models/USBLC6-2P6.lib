@@ -1,0 +1,22 @@
+* Behavioral model for the USBLC6-2P6 dual-line USB ESD array (SOT-666).
+*
+* Each line has a steering diode up to the VBUS pin and one down to GND, and a
+* zener clamps VBUS to GND. Pins 1 and 6 are one line, pins 3 and 4 the other.
+* Datasheet (ST USBLC6-2, the original of this part):
+*   VRWM 5.25 V with 10 nA typ, VBR 6 V min at 1 mA, VF 1.1 V max at 10 mA,
+*   VC 12 V max at 1 A and 17 V max at 5 A (8 x 20 us, I/O to GND),
+*   CI/O-GND 2.5 pF typ at 1.65 V.
+* BV sits just above the VBR minimum, the earliest conduction the part allows.
+*
+* Pin order: 1=IO1 2=GND 3=IO2 4=IO2 5=VBUS 6=IO1
+.SUBCKT USBLC6-2P6 1 2 3 4 5 6
+R_IO1  1 6 10m
+R_IO2  3 4 10m
+D_1H   1 5 USBLC6_STEER
+D_1L   2 1 USBLC6_STEER
+D_2H   3 5 USBLC6_STEER
+D_2L   2 3 USBLC6_STEER
+D_Z    2 5 USBLC6_ZENER
+.MODEL USBLC6_STEER D(IS=1e-14 N=1 RS=0.5 BV=100 CJO=1.6p VJ=0.7 M=0.33)
+.MODEL USBLC6_ZENER D(IS=1e-14 N=1 RS=0.5 BV=6.1 IBV=1m CJO=50p VJ=0.7 M=0.33)
+.ENDS USBLC6-2P6
