@@ -34,10 +34,11 @@ R_MODE 5 6 200k
 C_MODE 5 6 10p
 B_MODE n_mode 0 V = 0.5 * (1 + tanh((V(5,6) - 2.15) / 0.15))
 
-* GVDDUV comparator with smooth hysteresis: 4.60V rising / 4.35V falling (mid=4.475V, +/-0.125V)
+* GVDDUV comparator with smooth hysteresis: 4.60V rising / 4.35V falling (mid=4.475V, +/-0.125V),
+* 10 us typical deglitch (1k * 14.4n * ln(2))
 B_GUV_RAW n_guv_raw 0 V = 0.5 * (1 + tanh((V(4,6) - 4.475 + 0.125 * (2 * V(n_guv) - 1)) / 0.02))
 R_GUV n_guv_raw n_guv 1k
-C_GUV n_guv 0 50p
+C_GUV n_guv 0 14.4n
 
 * Three independent half-bridge gate driver channels
 *                     inh inl gvdd gnd bst gh sh gl mode   guv
@@ -84,10 +85,11 @@ B_L_DRV n_l_drv 0 V = 0.5 * (1 + tanh((V(n_l_dt) - 0.5) / 0.03))
 D_BST gvdd bst D_DRV_BST
 R_BST_SH bst sh 200k
 
-* Per-phase BSTUV comparator with smooth hysteresis: 4.20V rising / 4.00V falling (mid=4.10V, +/-0.10V)
+* Per-phase BSTUV comparator with smooth hysteresis: 4.20V rising / 4.00V falling (mid=4.10V, +/-0.10V),
+* 10 us typical deglitch (1k * 14.4n * ln(2))
 B_BUV_RAW n_buv_raw 0 V = 0.5 * (1 + tanh((V(bst,sh) - 4.10 + 0.10 * (2 * V(n_buv) - 1)) / 0.02))
 R_BUV n_buv_raw n_buv 1k
-C_BUV n_buv 0 50p
+C_BUV n_buv 0 14.4n
 
 * Output stage enables (0 -> Hi-Z)
 B_LS_EN n_ls_en 0 V = V(n_guv)

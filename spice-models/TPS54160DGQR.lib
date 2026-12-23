@@ -65,10 +65,12 @@ B_ICLM   n_iclm 0 V = 2.3 - (2.3 - V(n_ipos)) * 0.5 * (1 + tanh((2.3 - V(n_ipos)
 B_HEAD   n_head 0 V = 0.5 * (1 + tanh((V(2,9) - V(10,9) - 0.25) / 0.1))
 B_IPH    n_iph  0 V = V(n_act) * V(n_head) * V(n_iclm)
 
-* Inject controlled current into PH (pin 10); physical low-side ESD/catch diode + 10k damping
+* Inject controlled current into PH (pin 10); low-side ESD/catch diode, high-side
+* FET body diode (holds V(PH) below V(VIN) + 1 V), and 10k damping
 B_PH     9 10 I = V(n_iph)
 R_PH_LK  10 9 10k
 D_PH_LO  9 10 D_ESD
+D_PH_HI  10 2 D_ESD
 
 * Averaged buck input current drawn from VIN (pin 2): I_Q + (V_PH / V_IN) * I_PH / eta
 B_VPH_OK n_vph_ok 0 V = 0.5 * (1 + tanh(V(10,9) / 0.2))
