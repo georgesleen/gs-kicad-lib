@@ -1121,7 +1121,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+		(property "Footprint" "GS_SOT:TO-220-3_Vertical"
 			(at 5.08 39.116 0)
 			(show_name no)
 			(do_not_autoplace no)

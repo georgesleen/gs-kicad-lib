@@ -4556,7 +4556,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "GS_Connectors:USB-C-SMD"
+		(property "Footprint" "GS_Connectors:USB-C-SMD-24P"
 			(at 0 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5547,7 +5547,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+		(property "Footprint" "GS_Connectors:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

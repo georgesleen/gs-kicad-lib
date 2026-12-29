@@ -323,26 +323,15 @@
 		(uuid "b88f89bf-18b4-4676-ba5c-7419a0d3983a")
 	)
 	(fp_rect
-		(start -10.795 -22.86)
-		(end -6.985 22.86)
+		(start -11.05 -23.11)
+		(end 11.05 23.11)
 		(stroke
 			(width 0.05)
-			(type default)
+			(type solid)
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "e5f0d22a-5cd9-4259-82ca-713471f0b19c")
-	)
-	(fp_rect
-		(start 6.985 -22.86)
-		(end 10.795 22.86)
-		(stroke
-			(width 0.05)
-			(type default)
-		)
-		(fill no)
-		(layer "F.CrtYd")
-		(uuid "06439831-84fe-4e17-a3dd-38e6da50a31b")
+		(uuid "1351781d-261c-496f-bdf8-795ef1ae8b5d")
 	)
 	(fp_rect
 		(start -10.795 -22.86)

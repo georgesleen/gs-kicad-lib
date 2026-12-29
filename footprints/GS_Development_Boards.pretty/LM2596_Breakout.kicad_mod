@@ -79,15 +79,15 @@
 		(uuid "30ad5dd0-2307-4e7e-8eed-212cc6707592")
 	)
 	(fp_rect
-		(start -10.668 -21.844)
-		(end 10.668 21.844)
+		(start -10.75 -22.05)
+		(end 10.75 22.05)
 		(stroke
 			(width 0.05)
-			(type default)
+			(type solid)
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "52fe72c8-5c48-4312-8cf3-8a6a2ef283a9")
+		(uuid "977b2ceb-8791-4cbc-8acd-330427da319f")
 	)
 	(fp_rect
 		(start -10.5 -21.8)

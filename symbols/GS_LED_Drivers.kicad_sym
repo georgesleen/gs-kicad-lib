@@ -29,7 +29,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-32-1EP_4x4mm_P0.4mm_EP2.65x2.65mm"
+		(property "Footprint" "GS_QFN:QFN-32-1EP_4x4mm_P0.4mm_EP2.65x2.65mm"
 			(at 0 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)

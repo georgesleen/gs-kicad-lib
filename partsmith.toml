@@ -43,4 +43,5 @@ Diodes = "discrete diodes and rectifiers"
 text_size = 0.6
 text_thickness = 0.15
 pin1_marker = "arrow"
-exclude = ["GS_Virtual.pretty/*"]
+courtyard_clearance = 0.15
+exclude = ["GS_Virtual.pretty/*Logo*"]

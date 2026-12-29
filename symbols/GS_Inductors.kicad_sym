@@ -34,7 +34,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
+		(property "Footprint" "GS_Inductors:L_0805_2012Metric"
 			(at -1.778 0 90)
 			(show_name no)
 			(do_not_autoplace no)

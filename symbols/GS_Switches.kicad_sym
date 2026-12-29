@@ -36,7 +36,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_B3U-1000P"
+		(property "Footprint" "GS_Switches:SW_SPST_B3U-1000P"
 			(at 0 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -144,44 +144,55 @@
 		(layer "Cmts.User")
 		(uuid "a7f94a39-ac20-4b63-9eb4-b54d2b8ebc65")
 	)
-	(fp_line
-		(start -1.5 -1.5)
-		(end 1.5 -1.5)
+	(fp_rect
+		(start -1.75 -2.65)
+		(end 1.75 2.65)
 		(stroke
 			(width 0.05)
 			(type solid)
 		)
+		(fill no)
 		(layer "F.CrtYd")
+		(uuid "9aa3621e-d8fb-48a9-848f-c7ebe5c80b7a")
+	)
+	(fp_line
+		(start -1.5 -1.5)
+		(end 1.5 -1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
 		(uuid "49bc949e-a2cf-4609-9811-39357540c06b")
 	)
 	(fp_line
 		(start -1.5 1.5)
 		(end -1.5 -1.5)
 		(stroke
-			(width 0.05)
+			(width 0.1)
 			(type solid)
 		)
-		(layer "F.CrtYd")
+		(layer "F.Fab")
 		(uuid "61f87803-20c0-4f10-aba1-4ee975793979")
 	)
 	(fp_line
 		(start 1.5 -1.5)
 		(end 1.5 1.5)
 		(stroke
-			(width 0.05)
+			(width 0.1)
 			(type solid)
 		)
-		(layer "F.CrtYd")
+		(layer "F.Fab")
 		(uuid "c840150d-35b1-4f64-977c-0d5ab6d45d15")
 	)
 	(fp_line
 		(start 1.5 1.5)
 		(end -1.5 1.5)
 		(stroke
-			(width 0.05)
+			(width 0.1)
 			(type solid)
 		)
-		(layer "F.CrtYd")
+		(layer "F.Fab")
 		(uuid "3b68d273-a873-4d3c-aa72-a1f370a863d9")
 	)
 	(fp_text user "${REFERENCE}"

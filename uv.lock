@@ -34,7 +34,7 @@ requires-dist = [{ name = "kicad-partsmith", git = "https://github.com/georgesle
 [[package]]
 name = "kicad-partsmith"
 version = "0.1.0"
-source = { git = "https://github.com/georgesleen/kicad-partsmith#dba4b5cd7290b6440aef0211d552838d677b7b0d" }
+source = { git = "https://github.com/georgesleen/kicad-partsmith#e7700467a8cfff0f1859015ce756c46468405a60" }
 dependencies = [
     { name = "askiff" },
     { name = "easyeda2kicad" },
