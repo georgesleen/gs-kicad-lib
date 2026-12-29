@@ -1,0 +1,27 @@
+# Rebuild with: partsmith sym apply --replace specs/M24C64-RMN6TP.toml
+symbol = "GS_EEPROM:M24C64-RMN6TP"
+template = "Memory_EEPROM:24LC64"
+
+[fields]
+"Value" = { value = "M24C64-RMN6TP", hidden = false }
+"Footprint" = { value = "GS_SO:SOIC-8_L4.9-W3.9-P1.27-LS6.0-TR", hidden = true }
+"Datasheet" = { value = "https://www.st.com/resource/en/datasheet/m24c64-r.pdf", hidden = true }
+"Description" = { value = "64Kbit I2C EEPROM, 1.8V to 5.5V, 1MHz, SOIC-8, JLC Preferred Extended", hidden = true }
+"Manufacturer" = { value = "ST", hidden = true }
+"MPN" = { value = "M24C64-RMN6TP", hidden = true }
+"LCSC ID" = { value = "C79988", hidden = true }
+"Package" = { value = "SOIC-8", hidden = true }
+"Sim.Library" = "${GS_SPICE_MODEL_DIR}/M24C64.lib"
+"Sim.Name" = "M24C64"
+"Sim.Device" = "SUBCKT"
+"Sim.Pins" = "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8"
+"JLCPCB Part Class" = { value = "Extended", hidden = true }
+"ki_keywords" = { value = "I2C serial EEPROM 64Kb 24C64", hidden = true }
+"ki_fp_filters" = { value = "SOIC*8*P1.27*", hidden = true }
+
+[layout]
+width = 15.24
+left = ["SDA", "SCL"]
+right = ["WP", "", "A0", "A1", "A2"]
+top = ["VCC"]
+bottom = ["GND"]

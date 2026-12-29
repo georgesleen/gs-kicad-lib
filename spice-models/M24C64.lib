@@ -1,0 +1,16 @@
+* Lightweight behavioral ngspice model for the ST M24C64 (SOIC-8)
+* 64 Kbit I2C EEPROM, 1.8V to 5.5V
+*
+* Models the standby supply current and the pin leakage. It does not model the I2C interface.
+*
+* Pin order: 1=E0 2=E1 3=E2 4=VSS 5=SDA 6=SCL 7=WC 8=VCC
+.SUBCKT M24C64 1 2 3 4 5 6 7 8
+B_IQ     8 4 I = 1u * tanh(V(8,4) / 0.5)
+R_VCC_LK 8 4 100Meg
+R_E0_LK  1 4 10Meg
+R_E1_LK  2 4 10Meg
+R_E2_LK  3 4 10Meg
+R_SDA_LK 5 4 10Meg
+R_SCL_LK 6 4 10Meg
+R_WC_LK  7 4 10Meg
+.ENDS M24C64

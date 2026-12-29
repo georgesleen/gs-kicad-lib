@@ -7,16 +7,16 @@
 | [GS_ADC](#gs-adc) | 1 |
 | [GS_Acoustic](#gs-acoustic) | 1 |
 | [GS_Amplifiers](#gs-amplifiers) | 1 |
-| [GS_Capacitor_0402](#gs-capacitor-0402) | 8 |
+| [GS_Capacitor_0402](#gs-capacitor-0402) | 10 |
 | [GS_Capacitor_0603](#gs-capacitor-0603) | 14 |
 | [GS_Capacitor_0805](#gs-capacitor-0805) | 2 |
 | [GS_Capacitor_1206](#gs-capacitor-1206) | 1 |
 | [GS_Capacitor_THT](#gs-capacitor-tht) | 2 |
 | [GS_Comparators](#gs-comparators) | 3 |
-| [GS_Connectors](#gs-connectors) | 17 |
+| [GS_Connectors](#gs-connectors) | 18 |
 | [GS_Development_Boards](#gs-development-boards) | 3 |
 | [GS_Diodes](#gs-diodes) | 7 |
-| [GS_EEPROM](#gs-eeprom) | 1 |
+| [GS_EEPROM](#gs-eeprom) | 2 |
 | [GS_Gate_Drivers](#gs-gate-drivers) | 2 |
 | [GS_H_Bridges](#gs-h-bridges) | 1 |
 | [GS_IC](#gs-ic) | 5 |
@@ -31,7 +31,7 @@
 | [GS_PMIC](#gs-pmic) | 5 |
 | [GS_Power_Symbols](#gs-power-symbols) | 30 |
 | [GS_Protection_Circuitry](#gs-protection-circuitry) | 1 |
-| [GS_Resistor_0402](#gs-resistor-0402) | 21 |
+| [GS_Resistor_0402](#gs-resistor-0402) | 22 |
 | [GS_Resistor_0603](#gs-resistor-0603) | 26 |
 | [GS_Resistor_0805](#gs-resistor-0805) | 2 |
 | [GS_Resistor_1206](#gs-resistor-1206) | 1 |
@@ -65,6 +65,8 @@
 - **C_0402_10pF** — 10pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Basic
 - **C_0402_33pF** — 33pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Basic
 - **C_0402_3.3nF** — 3.3nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Extended
+- **C_0402_15pF** — 15pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Basic
+- **C_0402_100pF** — 100pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Basic
 
 ## GS_Capacitor_0603
 
@@ -105,6 +107,7 @@
 
 ## GS_Connectors
 
+- **Debug_M2_Slot** — PCB Debug Interface slot, DUT side, pinout version 1: 31 analog nodes, SWD/JTAG, UART, I2C, USB pair, 2 fast lines. M.2 key E socket, 67P, 0.5mm pitch, SMD, JLC Extended
 - **FTSH-105-01-L-DV-K-TR** — Cortex debug connector, 2x05, 1.27mm pitch, SWD/JTAG, SMD, JLC Extended
 - **MX762-7.62-03P** — Screw terminal block, 3 position, 7.62mm pitch, 30A, through hole, JLC Extended
 - **PinHeader_1x03_P2.54mm_Vertical** — Pin header, 1x03, 2.54mm pitch, through hole, vertical, JLC Extended
@@ -141,6 +144,7 @@
 
 ## GS_EEPROM
 
+- **M24C64-RMN6TP** — 64Kbit I2C EEPROM, 1.8V to 5.5V, 1MHz, SOIC-8, JLC Preferred Extended
 - **W25Q128JVSIQ** — 128Mbit QSPI Serial EEPROM, SOIC-8, JLC Basic
 
 ## GS_Gate_Drivers
@@ -282,6 +286,7 @@
 - **R_0402_150k** — 150k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Extended
 - **R_0402_470k** — 470k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Extended
 - **R_0402_1M** — 1M 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic
+- **R_0402_47k** — 47k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic
 
 ## GS_Resistor_0603
 
