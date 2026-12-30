@@ -165,6 +165,57 @@
 	)
 	(fp_line
 		(start -11 -0.25)
+		(end -11 29.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "cfe84546-43d1-5bf9-bfd6-71be0696fed3")
+	)
+	(fp_line
+		(start -3.5 29.75)
+		(end 3.5 29.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "8449eb1b-34ab-5d7e-a4b7-36fa7b85ad15")
+	)
+	(fp_line
+		(start 0 26.25)
+		(end 0 33.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "b08c72df-a266-55af-b25d-44ed28de9f84")
+	)
+	(fp_line
+		(start 11 -0.25)
+		(end 11 29.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "9aeaffa3-5045-512d-a57a-0330010a1bf9")
+	)
+	(fp_circle
+		(center 0 29.75)
+		(end 2.78 29.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "95017de2-81c8-583f-9224-a1716b23f44e")
+	)
+	(fp_line
+		(start -11 -0.25)
 		(end 11 -0.25)
 		(stroke
 			(width 0.1)
@@ -243,6 +294,28 @@
 		)
 		(layer "F.Fab")
 		(uuid "9e037a3a-8c73-4f4c-8f7c-3647c95c50c7")
+	)
+	(fp_text user "Card, 22 mm wide, 2.5 mm above the board"
+		(at 0 15 0)
+		(layer "Dwgs.User")
+		(uuid "9961576b-1415-534f-8ba7-38ba756a33d9")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "Standoff, 2230 position"
+		(at 0 25 0)
+		(layer "Dwgs.User")
+		(uuid "108bdfb9-67fe-594f-a8d2-11fe2c5cf0a8")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0.12 0)

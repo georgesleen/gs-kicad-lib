@@ -1,0 +1,18 @@
+# Rebuild with: partsmith sym apply --replace specs/SMTSOM225BTR.toml
+symbol = "GS_Connectors:SMTSOM225BTR"
+template = "Mechanical:MountingHole_Pad"
+
+[fields]
+"Reference" = { value = "H", hidden = false }
+"Value" = { value = "SMTSOM225BTR", hidden = false }
+"Footprint" = { value = "GS_Connectors:Standoff_M2_H2.5mm_SMTSOM225BTR", hidden = true }
+"Datasheet" = { value = "https://datasheet.lcsc.com/datasheet/pdf/7d98e7542ab5d48c53e30579bc76ef79.pdf", hidden = true }
+"Description" = { value = "Solder-down standoff, M2 thread, 2.5mm high, for an M.2 card in a 4.2mm slot. JLC Extended", hidden = true }
+"Manufacturer" = { value = "YIYUAN", hidden = true }
+"MPN" = { value = "SMTSOM225BTR", hidden = true }
+"LCSC ID" = { value = "C5301773", hidden = true }
+"Package" = { value = "SMD, 5.56mm body, 3.73mm hole", hidden = true }
+"SPICE Warning Override" = { value = "Mechanical", hidden = true }
+"JLCPCB Part Class" = { value = "Extended", hidden = true }
+"ki_keywords" = { value = "standoff spacer nut M2 SMTSO M.2 NGFF mounting post", hidden = true }
+"ki_fp_filters" = { value = "Standoff*M2*", hidden = true }

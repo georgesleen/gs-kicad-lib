@@ -13,7 +13,7 @@
 | [GS_Capacitor_1206](#gs-capacitor-1206) | 1 |
 | [GS_Capacitor_THT](#gs-capacitor-tht) | 2 |
 | [GS_Comparators](#gs-comparators) | 3 |
-| [GS_Connectors](#gs-connectors) | 19 |
+| [GS_Connectors](#gs-connectors) | 20 |
 | [GS_Development_Boards](#gs-development-boards) | 3 |
 | [GS_Diodes](#gs-diodes) | 7 |
 | [GS_EEPROM](#gs-eeprom) | 2 |
@@ -116,6 +116,7 @@
 - **S4B-XH-A-1** — Connector Header 4 position 2.5mm Pitch 3A Right Angle, JLC Extended
 - **S6B-XH-A-1** — Connector Header 6 position 2.5mm Pitch 3A Right Angle, JLC Extended
 - **SH-GH1.25-4PWB** — Connector header, 4 position, 1.25mm pitch (JST GH compatible), SMD, right angle, JLC Extended
+- **SMTSOM225BTR** — Solder-down standoff, M2 thread, 2.5mm high, for an M.2 card in a 4.2mm slot. JLC Extended
 - **Screw_Terminal_01x02_2.54mm_Xinya** — Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)
 - **USB_C_Socket_PowerOnly** — USB Type-C receptacle, power only, 6 contacts, SMD right angle, JLC Extended
 - **USB_C_Socket_SS** — USB Type-C receptacle, USB 3.2, 24 contacts, SMD right angle, JLC Extended
