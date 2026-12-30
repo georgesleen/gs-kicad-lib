@@ -1,0 +1,229 @@
+(footprint "CONN-SMD_3P-P1.00_MEGASTAR_ZX-SH1.0-3PLT"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -3.2 0)
+		(layer "F.SilkS")
+		(uuid "2a751fa8-0fb8-5e7e-b73c-891b5dcdbbe4")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CONN-SMD_3P-P1.00_MEGASTAR_ZX-SH1.0-3PLT"
+		(at 0 3.4 0)
+		(layer "F.Fab")
+		(uuid "309807cb-73d3-5986-a76d-1671603f6624")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5dbb5f62-93a0-5fb8-bf45-04044910345c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3e8621fc-563a-5a93-81a0-91bdbb291b35")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C7430452"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "01fc4f86-4516-50bf-ad36-88cac40947af")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.8 0.2)
+		(end -2.8 1.18)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "45e3b7f8-a4f0-5476-81b6-a5e5a8ed3ef2")
+	)
+	(fp_line
+		(start -2.8 1.18)
+		(end -2.15 1.18)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7f3c77c3-2fab-50c9-b940-04a9f9b84629")
+	)
+	(fp_line
+		(start -1.25 -2.13)
+		(end 1.25 -2.13)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d28faa57-d4e5-59fe-b1f2-ddfb849e6e8f")
+	)
+	(fp_line
+		(start 2.8 0.2)
+		(end 2.8 1.18)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6d92e213-dbb1-517a-bc8f-651e606bb37e")
+	)
+	(fp_line
+		(start 2.8 1.18)
+		(end 1.5 1.18)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5a7781eb-c5ee-5ace-a057-12954445b738")
+	)
+	(fp_poly
+		(pts
+			(xy -1.51 1.375) (xy -1.84 1.135) (xy -1.84 1.615)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "72a24ad4-b7a2-4a48-a3df-30a5bcdc413d")
+	)
+	(fp_rect
+		(start -2.95 -2.33)
+		(end 2.95 2.33)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "21c8ffda-c21f-4af8-a8cd-cb4a4efbaced")
+	)
+	(fp_line
+		(start -2.675 -2)
+		(end 2.675 -2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "60c3b59e-b71e-5ad8-9b22-474becbadd95")
+	)
+	(fp_line
+		(start -2.675 1.05)
+		(end -2.675 -2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f5619944-a090-542e-9883-8f69c3c1d851")
+	)
+	(fp_line
+		(start 2.675 -2)
+		(end 2.675 1.05)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3e630153-e8c2-55fc-8996-466f214f04a4")
+	)
+	(fp_line
+		(start 2.675 1.05)
+		(end -2.675 1.05)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5e7e4906-6626-5f52-be00-6d1947fbcc0e")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -0.5 0)
+		(layer "F.Fab")
+		(uuid "0adf1135-7307-5850-a1f0-26553db622ff")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1 1.375)
+		(size 0.5 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "01b5f2a7-7e43-57e2-8845-bad540730355")
+	)
+	(pad "2" smd rect
+		(at 0 1.375)
+		(size 0.5 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3d21b558-212e-5780-8382-c62c56d8c9a1")
+	)
+	(pad "3" smd rect
+		(at 1 1.375)
+		(size 0.5 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "81fcb38d-5038-5edd-b9aa-1f8ade87d46d")
+	)
+	(pad "MP" smd rect
+		(at -2.1 -1.075)
+		(size 1.2 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c1bee613-0d77-5e15-b5ab-94e9d819e1b9")
+	)
+	(pad "MP" smd rect
+		(at 2.1 -1.075)
+		(size 1.2 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f29ed059-c2a6-5ac7-8225-c503eea3f22d")
+	)
+	(embedded_fonts no)
+	(model "${GS_3DMODEL_DIR}/CONN-SMD_3P-P1.00_MEGASTAR_ZX-SH1.0-3PLT.step"
+		(offset
+			(xyz 5.35 1.93 1.4)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 180)
+		)
+	)
+)

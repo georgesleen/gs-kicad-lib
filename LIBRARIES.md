@@ -13,7 +13,7 @@
 | [GS_Capacitor_1206](#gs-capacitor-1206) | 1 |
 | [GS_Capacitor_THT](#gs-capacitor-tht) | 2 |
 | [GS_Comparators](#gs-comparators) | 3 |
-| [GS_Connectors](#gs-connectors) | 18 |
+| [GS_Connectors](#gs-connectors) | 19 |
 | [GS_Development_Boards](#gs-development-boards) | 3 |
 | [GS_Diodes](#gs-diodes) | 7 |
 | [GS_EEPROM](#gs-eeprom) | 2 |
@@ -122,6 +122,7 @@
 - **USB_C_Socket_USB2** — USB Type-C receptacle, USB 2.0, 16 contacts, SMD right angle, JLC Extended
 - **XT60_M** — Vertical XT60 Male Connector, JLC Extended
 - **XT60_M_Horizontal** — Horizontal XT60 Male Connector, JLC Extended
+- **ZX-SH1.0-3PLT** — Connector header, 3 position, 1.0mm pitch (JST SH compatible), SMD, vertical, JLC Extended
 - **ZX-SH1.0-3PWT** — Connector header, 3 position, 1.0mm pitch (JST SH compatible), SMD, right angle, JLC Extended
 - **ZX-SH1.0-4PWT** — Connector header, 4 position, 1.0mm pitch (JST SH compatible), SMD, right angle, JLC Extended
 - **ZX-SH1.0-6PWT** — Connector header, 6 position, 1.0mm pitch (JST SH compatible), SMD, right angle, JLC Extended
