@@ -1,0 +1,48 @@
+# Rebuild with: partsmith sym apply --replace specs/IDC_Header_2x10_P2.54mm_Horizontal.toml
+symbol = "GS_Connectors:IDC_Header_2x10_P2.54mm_Horizontal"
+template = "Connector:Bus_M.2_Socket_E"
+
+[fields]
+"Reference" = { value = "J", hidden = false }
+"Value" = { value = "IDC_Header_2x10", hidden = false }
+"Footprint" = { value = "GS_Connectors:IDC_Header_2x10_P2.54mm_Horizontal", hidden = true }
+"Datasheet" = { value = "https://datasheet.lcsc.com/datasheet/pdf/972737ee7407f9976173a882d8f141f7.pdf", hidden = true }
+"Description" = { value = "Keyed box header for ribbon cable, 2x10, 2.54mm pitch, through hole, right angle, JLC Extended", hidden = true }
+"Manufacturer" = { value = "HCTL", hidden = true }
+"MPN" = { value = "HC-JN254-2-10-W", hidden = true }
+"LCSC ID" = { value = "C5372876", hidden = true }
+"Package" = { value = "Through Hole,Right Angle,P=2.54mm", hidden = true }
+"JLCPCB Part Class" = { value = "Extended", hidden = true }
+"ki_keywords" = { value = "connector IDC box header shrouded keyed ribbon 2x10 20-pin", hidden = true }
+"ki_fp_filters" = { value = "IDC*Header*2x10*P2.54mm*", hidden = true }
+"SPICE Warning Override" = { value = "Connector", hidden = true }
+
+[pins]
+table = [
+  ["1", "Pin_1", "passive"],
+  ["2", "Pin_2", "passive"],
+  ["3", "Pin_3", "passive"],
+  ["4", "Pin_4", "passive"],
+  ["5", "Pin_5", "passive"],
+  ["6", "Pin_6", "passive"],
+  ["7", "Pin_7", "passive"],
+  ["8", "Pin_8", "passive"],
+  ["9", "Pin_9", "passive"],
+  ["10", "Pin_10", "passive"],
+  ["11", "Pin_11", "passive"],
+  ["12", "Pin_12", "passive"],
+  ["13", "Pin_13", "passive"],
+  ["14", "Pin_14", "passive"],
+  ["15", "Pin_15", "passive"],
+  ["16", "Pin_16", "passive"],
+  ["17", "Pin_17", "passive"],
+  ["18", "Pin_18", "passive"],
+  ["19", "Pin_19", "passive"],
+  ["20", "Pin_20", "passive"],
+]
+
+[layout]
+width = 20.32
+align = { left = "top", right = "top" }
+left = ["Pin_1", "Pin_3", "Pin_5", "Pin_7", "Pin_9", "Pin_11", "Pin_13", "Pin_15", "Pin_17", "Pin_19"]
+right = ["Pin_2", "Pin_4", "Pin_6", "Pin_8", "Pin_10", "Pin_12", "Pin_14", "Pin_16", "Pin_18", "Pin_20"]

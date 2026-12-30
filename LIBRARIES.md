@@ -13,7 +13,7 @@
 | [GS_Capacitor_1206](#gs-capacitor-1206) | 1 |
 | [GS_Capacitor_THT](#gs-capacitor-tht) | 2 |
 | [GS_Comparators](#gs-comparators) | 3 |
-| [GS_Connectors](#gs-connectors) | 24 |
+| [GS_Connectors](#gs-connectors) | 25 |
 | [GS_Development_Boards](#gs-development-boards) | 3 |
 | [GS_Diodes](#gs-diodes) | 8 |
 | [GS_EEPROM](#gs-eeprom) | 2 |
@@ -114,6 +114,7 @@
 - **Debug_M2_Card** — PCB Debug Interface card edge, debug PCB side: 30 analog nodes, SWD/JTAG, UART, reset and boot, I2C, USB pair, 2 fast lines. M.2 key E card edge, 67P, 0.5mm pitch, 0.8mm board
 - **Debug_M2_Slot** — PCB Debug Interface slot, DUT side, pinout version 1: 30 analog nodes, SWD/JTAG, UART, reset and boot, I2C, USB pair, 2 fast lines. M.2 key E socket, 67P, 0.5mm pitch, SMD, JLC Extended
 - **FTSH-105-01-L-DV-K-TR** — Cortex debug connector, 2x05, 1.27mm pitch, SWD/JTAG, SMD, JLC Extended
+- **IDC_Header_2x10_P2.54mm_Horizontal** — Keyed box header for ribbon cable, 2x10, 2.54mm pitch, through hole, right angle, JLC Extended
 - **MX762-7.62-03P** — Screw terminal block, 3 position, 7.62mm pitch, 30A, through hole, JLC Extended
 - **PinHeader_1x03_P2.54mm_Vertical** — Pin header, 1x03, 2.54mm pitch, through hole, vertical, JLC Extended
 - **PinHeader_2x08_P2.54mm_Vertical** — Pin header, 2x08, 2.54mm pitch, through hole, vertical, JLC Extended
