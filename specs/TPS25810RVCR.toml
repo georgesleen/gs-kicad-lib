@@ -1,0 +1,53 @@
+# Rebuild with: partsmith sym apply --replace specs/TPS25810RVCR.toml
+symbol = "GS_PMIC:TPS25810RVCR"
+template = "74xGxx:74LVC1G139"
+
+[fields]
+"Reference" = { value = "U", hidden = false }
+"Value" = { value = "TPS25810RVCR", hidden = false }
+"Footprint" = { value = "GS_QFN:WQFN-20-1EP_3x4mm_P0.5mm_EP1.6x2.6mm", hidden = true }
+"Datasheet" = { value = "https://www.ti.com/lit/ds/symlink/tps25810.pdf", hidden = true }
+"Description" = { value = "USB Type-C source port controller and 3A current-limited power switch, WQFN-20, JLC Extended", hidden = true }
+"Manufacturer" = { value = "TI", hidden = true }
+"MPN" = { value = "TPS25810RVCR", hidden = true }
+"LCSC ID" = { value = "C473913", hidden = true }
+"Package" = { value = "WQFN-20-EP(3x4)", hidden = true }
+"JLCPCB Part Class" = { value = "Extended", hidden = true }
+"ki_keywords" = { value = "USB-C Type-C DFP source CC controller VBUS switch", hidden = true }
+"ki_fp_filters" = { value = "*QFN*20*3x4mm*", hidden = true }
+"Sim.Library" = "${GS_SPICE_MODEL_DIR}/TPS25810.lib"
+"Sim.Name" = "TPS25810"
+"Sim.Device" = "SUBCKT"
+"Sim.Pins" = "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8 9=9 10=10 11=11 12=12 13=13 14=14 15=15 16=16 17=17 18=18 19=19 20=20 21=21"
+
+[pins]
+table = [
+  ["1", "~{FAULT}", "open_collector"],
+  ["2", "IN1", "power_in"],
+  ["3", "IN1", "passive"],
+  ["4", "IN2", "power_in"],
+  ["5", "AUX", "power_in"],
+  ["6", "EN", "input"],
+  ["7", "CHG", "input"],
+  ["8", "CHG_HI", "input"],
+  ["9", "REF_RTN", "passive"],
+  ["10", "REF", "passive"],
+  ["11", "CC1", "bidirectional"],
+  ["12", "GND", "power_in"],
+  ["13", "CC2", "bidirectional"],
+  ["14", "OUT", "power_out"],
+  ["15", "OUT", "passive"],
+  ["16", "~{DEBUG}", "open_collector"],
+  ["17", "~{AUDIO}", "open_collector"],
+  ["18", "~{POL}", "open_collector"],
+  ["19", "~{UFP}", "open_collector"],
+  ["20", "~{LD_DET}", "open_collector"],
+  ["21", "GND", "passive"],
+]
+
+[layout]
+width = 20.32
+align = { left = "top", right = "top" }
+left = [["#2", "#3"], "IN2", "AUX", "", "EN", "CHG", "CHG_HI", "", "REF", "", "", "REF_RTN"]
+right = [["#14", "#15"], "", "CC1", "CC2", "", "~{UFP}", "~{FAULT}", "", "~{POL}", "~{LD_DET}", "~{AUDIO}", "~{DEBUG}"]
+bottom = [["#12", "#21"]]

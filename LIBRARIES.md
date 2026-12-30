@@ -6,39 +6,39 @@
 |---|---|
 | [GS_ADC](#gs-adc) | 1 |
 | [GS_Acoustic](#gs-acoustic) | 1 |
-| [GS_Amplifiers](#gs-amplifiers) | 1 |
-| [GS_Capacitor_0402](#gs-capacitor-0402) | 10 |
+| [GS_Amplifiers](#gs-amplifiers) | 2 |
+| [GS_Capacitor_0402](#gs-capacitor-0402) | 11 |
 | [GS_Capacitor_0603](#gs-capacitor-0603) | 14 |
 | [GS_Capacitor_0805](#gs-capacitor-0805) | 2 |
 | [GS_Capacitor_1206](#gs-capacitor-1206) | 1 |
 | [GS_Capacitor_THT](#gs-capacitor-tht) | 2 |
 | [GS_Comparators](#gs-comparators) | 3 |
-| [GS_Connectors](#gs-connectors) | 21 |
+| [GS_Connectors](#gs-connectors) | 23 |
 | [GS_Development_Boards](#gs-development-boards) | 3 |
-| [GS_Diodes](#gs-diodes) | 7 |
+| [GS_Diodes](#gs-diodes) | 8 |
 | [GS_EEPROM](#gs-eeprom) | 2 |
 | [GS_Gate_Drivers](#gs-gate-drivers) | 2 |
 | [GS_H_Bridges](#gs-h-bridges) | 1 |
-| [GS_IC](#gs-ic) | 5 |
+| [GS_IC](#gs-ic) | 7 |
 | [GS_IMU](#gs-imu) | 2 |
 | [GS_Inductors](#gs-inductors) | 6 |
 | [GS_LED_Drivers](#gs-led-drivers) | 1 |
-| [GS_Linear_Regulators](#gs-linear-regulators) | 4 |
-| [GS_Logic](#gs-logic) | 4 |
+| [GS_Linear_Regulators](#gs-linear-regulators) | 5 |
+| [GS_Logic](#gs-logic) | 6 |
 | [GS_MCU](#gs-mcu) | 3 |
 | [GS_Optoelectronic](#gs-optoelectronic) | 10 |
 | [GS_Oscillators](#gs-oscillators) | 2 |
-| [GS_PMIC](#gs-pmic) | 5 |
+| [GS_PMIC](#gs-pmic) | 6 |
 | [GS_Power_Symbols](#gs-power-symbols) | 30 |
 | [GS_Protection_Circuitry](#gs-protection-circuitry) | 1 |
-| [GS_Resistor_0402](#gs-resistor-0402) | 22 |
+| [GS_Resistor_0402](#gs-resistor-0402) | 23 |
 | [GS_Resistor_0603](#gs-resistor-0603) | 26 |
 | [GS_Resistor_0805](#gs-resistor-0805) | 2 |
-| [GS_Resistor_1206](#gs-resistor-1206) | 1 |
+| [GS_Resistor_1206](#gs-resistor-1206) | 2 |
 | [GS_Resistor_2512](#gs-resistor-2512) | 2 |
 | [GS_Resistor_THT](#gs-resistor-tht) | 1 |
 | [GS_Switches](#gs-switches) | 4 |
-| [GS_Switching_Regulators](#gs-switching-regulators) | 7 |
+| [GS_Switching_Regulators](#gs-switching-regulators) | 8 |
 | [GS_Transistors](#gs-transistors) | 7 |
 | [GS_Virtual](#gs-virtual) | 7 |
 | [GS_Voltage_References](#gs-voltage-references) | 1 |
@@ -54,6 +54,7 @@
 ## GS_Amplifiers
 
 - **INA241A3IDDFR** — Bidirectional current-sense amplifier, 50V/V, 1.1MHz, -5V to 110V CM, enhanced PWM rejection, 2.7V-20V, SOT-23-8, JLC Extended
+- **TLV3541IDBVR** — Rail-to-rail op amp, 100MHz GBW, 150V/us, 2.5V to 5.5V, 100mA output, SOT-23-5, JLC Extended
 
 ## GS_Capacitor_0402
 
@@ -67,6 +68,7 @@
 - **C_0402_3.3nF** — 3.3nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Extended
 - **C_0402_15pF** — 15pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Basic
 - **C_0402_100pF** — 100pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Basic
+- **C_0402_1nF** — 1nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Extended
 
 ## GS_Capacitor_0603
 
@@ -107,8 +109,10 @@
 
 ## GS_Connectors
 
-- **Debug_M2_Card** — PCB Debug Interface card edge, debug PCB side: 31 analog nodes, SWD/JTAG, UART, I2C, USB pair, 2 fast lines. M.2 key E card edge, 67P, 0.5mm pitch, 0.8mm board
-- **Debug_M2_Slot** — PCB Debug Interface slot, DUT side, pinout version 1: 31 analog nodes, SWD/JTAG, UART, I2C, USB pair, 2 fast lines. M.2 key E socket, 67P, 0.5mm pitch, SMD, JLC Extended
+- **AD3_Header_2x15** — Box header 2x15, 2.54mm, with the pinout of the Digilent Analog Discovery 3 for a straight 30-way ribbon cable, JLC Extended
+- **BNC-KWE-6** — BNC jack, 50R, 6GHz, right angle, through hole, JLC Extended
+- **Debug_M2_Card** — PCB Debug Interface card edge, debug PCB side: 30 analog nodes, SWD/JTAG, UART, reset and boot, I2C, USB pair, 2 fast lines. M.2 key E card edge, 67P, 0.5mm pitch, 0.8mm board
+- **Debug_M2_Slot** — PCB Debug Interface slot, DUT side, pinout version 1: 30 analog nodes, SWD/JTAG, UART, reset and boot, I2C, USB pair, 2 fast lines. M.2 key E socket, 67P, 0.5mm pitch, SMD, JLC Extended
 - **FTSH-105-01-L-DV-K-TR** — Cortex debug connector, 2x05, 1.27mm pitch, SWD/JTAG, SMD, JLC Extended
 - **MX762-7.62-03P** — Screw terminal block, 3 position, 7.62mm pitch, 30A, through hole, JLC Extended
 - **PinHeader_1x03_P2.54mm_Vertical** — Pin header, 1x03, 2.54mm pitch, through hole, vertical, JLC Extended
@@ -139,6 +143,7 @@
 
 - **D_Schottky_580mV_1A** — Schottky diode, 40V Vr, 1A If, 580mV Vf at 0.2A, 50uA Ir, SOD-123, JLC Extended
 - **D_Schottky_600mV_1A_SOD323** — Schottky diode, 40V Vr, 1A If, 600mV max Vf at 1A, SOD-323, JLC Basic
+- **D_Schottky_Dual_Series_BAT54S** — Dual Schottky diode in series, 30V, 200mA, for clamping a line to two rails, SOT-23, JLC Extended
 - **D_Switching_100V_150mA** — Fast switching diode, 100V Vr, 150mA If, 4ns trr, SOD-323, JLC Basic
 - **D_TVS_22V_600W** — Unidirectional TVS diode, 22V VRWM, 24.4-26.9V VBR, 35.5V VC @ 16.9A, 600W (10/1000us), SMB (DO-214AA), JLC Extended
 - **D_Zener_6.2V_150mW** — 6.2V, 150mW, Zener diode, JLC Extended
@@ -162,6 +167,8 @@
 ## GS_IC
 
 - **CAP1188** — 8 channel capacitive touch sensor and 8 channel LED driver, JLC Extended
+- **CH334F** — USB 2.0 High Speed hub, 4 ports, one transaction translator per port, 3.3V LDO, QFN-24, JLC Extended
+- **INA3221AIRGVR** — 3-channel shunt and bus voltage monitor, I2C, 26V, VQFN-16, JLC Extended
 - **LM555** — Precision Timers, 555 compatible,  PDIP-8
 - **SN65HVD230DR** — 3.3V CAN transceiver, ISO 11898-2, 1Mbps, slope control and standby via Rs, SOIC-8, JLC Extended
 - **TLC59116** — LED Driver 17V I2C 16 120mA 3V~5.5V TSSOP-28
@@ -189,6 +196,7 @@
 
 - **AP2127K-ADJTRG1** — Adjustable Linear Regulator, 2.5V - 6V Input Voltage Range, 300mA Max Current, 170mV @ 300mA Dropout Voltage, JLC Extended
 - **LM337IMPX-TP** — Adjustable Negative LDO, -1.2V - -37V Output Voltage, 1.5A Max Current, JLC Extended
+- **LM7705MM_NOPB** — Negative bias generator, -0.232V, 26mA, 3V to 5.25V input, VSSOP-8, JLC Extended
 - **TPS7A1901DRBR** — Adjustable LDO linear regulator, 4V-40V input, 1.5V-18V output, 450mA, 240mV dropout @ 400mA, PG with delay, WSON-8-EP, JLC Extended
 - **TPS7A2033PDBVR** — Fixed 3.3V ultra-low-noise high-PSRR LDO linear regulator, 1.6V-6V input, 300mA, 145mV max dropout, SOT-23-5, JLC Extended
 
@@ -197,6 +205,8 @@
 - **74LVC08APW** — Quad 2-input AND gate, 1.2V-3.6V supply, 5.5V-tolerant inputs, +/-24mA output, TSSOP-14, JLC Extended
 - **74LVC1G74DP** — Single positive-edge-triggered D flip-flop with async set/reset, 1.65V-5.5V, 5.5V-tolerant inputs, +/-24mA output, TSSOP-8, JLC Extended
 - **SN74LVC1G139DCUR** — 2-to-4 decoder, active-low outputs, 1.65V to 5.5V, 5.5V tolerant inputs, VSSOP-8, JLC Extended
+- **SN74LVC1T45DBVR** — 1-bit level translator with direction control, 1.65V to 5.5V on both sides, SOT-23-6, JLC Extended
+- **TCA9535RTWR** — 16-bit I2C I/O expander, 1.65V to 5.5V, interrupt output, inputs at power-up, WQFN-24, JLC Extended
 - **TMUX1308BQBR** — 8:1 analog multiplexer, 1.62V to 5.5V, 75Ω, injection current control, 1.8V logic inputs, WQFN-16, JLC Extended
 
 ## GS_MCU
@@ -230,6 +240,7 @@
 - **LM66200DRLR** — Dual ideal diode power ORing controller, 1.6V-5.5V, 2.5A, 37mOhm, automatic switchover, SOT-583-8, JLC Extended
 - **LM74502DDFR** — Low-IQ reverse polarity protection controller with charge pump, 3.2V-65V, UVLO/OVLO, TSOT-23-8
 - **MCP73831T-2ACI/OT** — Single cell, Li-Ion/Li-Po charge management controller, 4.20V, Tri-State Status Output, in SOT23-5 package
+- **TPS25810RVCR** — USB Type-C source port controller and 3A current-limited power switch, WQFN-20, JLC Extended
 
 ## GS_Power_Symbols
 
@@ -292,6 +303,7 @@
 - **R_0402_470k** — 470k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Extended
 - **R_0402_1M** — 1M 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic
 - **R_0402_47k** — 47k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic
+- **R_0402_49.9R** — 49.9R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic
 
 ## GS_Resistor_0603
 
@@ -330,6 +342,7 @@
 ## GS_Resistor_1206
 
 - **R_1206_1R** — 1R 1% Resistor, 250mW Max Power, 200V Max Voltage, 200ppm, JLC Basic
+- **R_1206_20m** — 20m 1% Resistor, 1W Max Power, JLC Extended
 
 ## GS_Resistor_2512
 
@@ -352,6 +365,7 @@
 - **AP63203WU-7** — 1.1MHz switching buck regulator, 2A 3.3V output voltage, 3.8V~32V input voltage, JLC Extended
 - **AP63301WU-7** — 500kHz Adjustable Buck Converter, 3A Max Current, 3.8V-32V Input Voltage, JLC Extended
 - **LM2596_Breakout** — 12V 3A Step-Down Voltage Regulator, TO-263
+- **MT3608** — Boost converter, 2V to 24V input, 28V output, 4A switch, 1.2MHz, SOT-23-6, JLC Extended
 - **TPS54160DGQR** — Adjustable step-down buck converter, 3.5V-60V input, 1.5A output, 100kHz-2.5MHz, external COMP, MSOP-10-EP, JLC Extended
 - **TPS54360DDAR** — 2.5MHz Adjustable Buck Converter, 4.5V-60V Input Voltage, 3.5A Max Current, JLC Extended
 - **TPS55340PWPR** — 1.14MHz Adjustable Boost Converter, 2.9V - 32V Input, 5A Max Current, 2.9V - 38V Output, JLC Extended

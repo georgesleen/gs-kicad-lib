@@ -1,0 +1,30 @@
+* Load-only ngspice model of the TI INA3221 (VQFN-16, RGV), a 3-channel current and voltage monitor
+* Based on the TI datasheet SBOS576C:
+*   - Supply current 350 uA
+*   - IN- inputs draw 7.5 uA at 5 V (670 kohm). IN+ inputs draw 10 uA.
+*   - I2C pins and alert outputs are high impedance. The model does not convert or answer on the bus.
+*
+* Pin order: 1=IN-3 2=IN+3 3=GND 4=VS 5=A0 6=SCL 7=SDA 8=WARNING 9=CRITICAL 10=PV 11=IN-1 12=IN+1 13=TC 14=IN-2
+*            15=IN+2 16=VPU 17=EP
+.SUBCKT INA3221 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17
+B_VS 4 3 I = 350u * tanh(V(4,3) / 0.5)
+R_VS 4 3 10Meg
+R_N3 1 3 670k
+R_N1 11 3 670k
+R_N2 14 3 670k
+B_P3 2 3 I = 10u * tanh(V(2,3) / 0.5)
+B_P1 12 3 I = 10u * tanh(V(12,3) / 0.5)
+B_P2 15 3 I = 10u * tanh(V(15,3) / 0.5)
+R_P3 2 3 100Meg
+R_P1 12 3 100Meg
+R_P2 15 3 100Meg
+R_A0 5 3 10Meg
+R_SC 6 3 10Meg
+R_SD 7 3 10Meg
+R_WA 8 3 10Meg
+R_CR 9 3 10Meg
+R_PV 10 3 10Meg
+R_TC 13 3 10Meg
+R_PU 16 3 10Meg
+R_EP 17 3 1m
+.ENDS INA3221

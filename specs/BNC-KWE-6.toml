@@ -1,0 +1,18 @@
+# Rebuild with: partsmith sym apply --replace specs/BNC-KWE-6.toml
+symbol = "GS_Connectors:BNC-KWE-6"
+template = "Connector:Conn_Coaxial"
+
+[fields]
+"Reference" = { value = "J", hidden = false }
+"Value" = { value = "BNC-KWE-6", hidden = false }
+"Footprint" = { value = "GS_Connectors:BNC_KWE-6_Horizontal", hidden = true }
+"Datasheet" = { value = "https://datasheet.lcsc.com/datasheet/pdf/3e1a31c5a0fa28b86840587a977b7153.pdf", hidden = true }
+"Description" = { value = "BNC jack, 50R, 6GHz, right angle, through hole, JLC Extended", hidden = true }
+"Manufacturer" = { value = "CNTITLE", hidden = true }
+"MPN" = { value = "BNC-KWE-6", hidden = true }
+"LCSC ID" = { value = "C20415789", hidden = true }
+"Package" = { value = "BNC", hidden = true }
+"JLCPCB Part Class" = { value = "Extended", hidden = true }
+"ki_keywords" = { value = "BNC coaxial connector jack 50 ohm", hidden = true }
+"ki_fp_filters" = { value = "BNC*", hidden = true }
+"SPICE Warning Override" = { value = "Connector", hidden = true }

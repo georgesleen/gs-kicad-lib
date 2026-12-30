@@ -1,0 +1,51 @@
+* Behavioral ngspice model of the TI TPS25810 (WQFN-20, RVC), a USB Type-C source controller with a power switch
+* Based on the TI datasheet SLVSCR1C, typical values at 5 V and 25 C:
+*   - The switch from IN1 to OUT closes when EN is high and a sink pulls one CC pin down
+*   - 34 mohm switch, current limit 1.7 A at a 0.5 A or 1.5 A advertisement and 3.4 A at 3 A
+*   - CC pull-up current 80 uA, 180 uA or 330 uA, from CHG and CHG_HI
+*   - UFP low while a sink is attached, FAULT low in the current limit
+*   - Undervoltage lockout 4.1 V at IN1. OUT discharges while the switch is open.
+* Not modeled: VCONN, the attach delay, and the DEBUG, AUDIO, POL and LD_DET outputs (always open).
+*
+* Pin order: 1=FAULT 2=IN1 3=IN1 4=IN2 5=AUX 6=EN 7=CHG 8=CHG_HI 9=REF_RTN 10=REF 11=CC1 12=GND 13=CC2
+*            14=OUT 15=OUT 16=DEBUG 17=AUDIO 18=POL 19=UFP 20=LD_DET 21=EP
+.SUBCKT TPS25810 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+R_IN1 3 2 1m
+R_OU2 15 14 1m
+R_EP  21 12 1m
+R_RTN 9 12 1m
+R_REF 10 9 1Meg
+R_IN2 4 12 1Meg
+R_AUX 5 12 50k
+R_EN  6 12 10Meg
+R_CHG 7 12 10Meg
+R_CHI 8 12 10Meg
+R_DBG 16 12 100Meg
+R_AUD 17 12 100Meg
+R_POL 18 12 100Meg
+R_LD  20 12 100Meg
+
+B_ON  on 0 V = 0.125 * (1 + tanh((V(2,12) - 4.1) / 0.05)) * (1 + tanh((V(5,12) - 2.75) / 0.05)) * (1 + tanh((V(6,12) - 1.0) / 0.05))
+B_CG  cg 0 V = 0.5 * (1 + tanh((V(7,12) - 1.0) / 0.05))
+B_CH  ch 0 V = 0.5 * (1 + tanh((V(8,12) - 1.0) / 0.05))
+B_ICC ic 0 V = V(on) * (80u + V(cg) * (100u + V(ch) * 150u))
+B_CC1 12 11 I = V(ic) * 0.5 * (1 - tanh((V(11,12) - 4.5) / 0.1))
+B_CC2 12 13 I = V(ic) * 0.5 * (1 - tanh((V(13,12) - 4.5) / 0.1))
+R_CC1 11 12 10Meg
+R_CC2 13 12 10Meg
+
+* Attached: one CC pin below 2.6 V while the pull-up current flows.
+B_AT1 a1 0 V = 0.5 * (1 - tanh((V(11,12) - 2.6) / 0.05))
+B_AT2 a2 0 V = 0.5 * (1 - tanh((V(13,12) - 2.6) / 0.05))
+B_ATT att 0 V = V(on) * (1 - (1 - V(a1)) * (1 - V(a2)))
+B_LIM lm 0 V = 1.7 + 1.7 * V(cg) * V(ch)
+B_SW  2 14 I = V(att) * V(lm) * tanh(V(2,14) / 34m / V(lm))
+B_DIS 14 12 I = (1 - V(att)) * V(14,12) / 5k
+R_OUT 14 12 10Meg
+B_UFP 19 12 I = V(att) * V(19,12) / 50
+B_FLT 1 12 I = V(att) * 0.5 * (1 + tanh((V(2,14) - 0.3) / 0.03)) * V(1,12) / 50
+R_UFP 19 12 100Meg
+R_FLT 1 12 100Meg
+B_IQ  2 12 I = V(on) * 200u
+R_IQ  2 12 1Meg
+.ENDS TPS25810

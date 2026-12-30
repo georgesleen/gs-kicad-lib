@@ -1,0 +1,37 @@
+* Load-only ngspice model of the WCH CH334F (QFN-24), a USB 2.0 High Speed hub
+* Based on the WCH CH334/CH335 datasheet V2.91:
+*   - 3.3 V LDO from V5 to VDD33
+*   - 1.5 kohm pull-up on the upstream D+, 15 kohm pull-downs on the downstream pairs
+*   - 25 kohm pull-up on RESET, weak pull-ups on PSELF and OVCUR, PWREN low
+* The supply current is a 100 mA estimate with all ports at High Speed. The model does not pass USB traffic.
+*
+* Pin order: 1=OVCUR 2=NC 3=XO 4=XI 5=DM4 6=DP4 7=DM3 8=DP3 9=DM2 10=DP2 11=DM1 12=DP1 13=LED3 14=DMU 15=DPU 16=RESET
+*            17=NC 18=PSELF 19=V5 20=VDD33 21=LED4 22=LED1 23=LED2 24=PWREN 25=GND
+.SUBCKT CH334F 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25
+B_LDO 19 20 I = 0.3 * tanh((3.3 - V(20,25)) / 0.15) * 0.5 * (1 + tanh((3.3 - V(20,25)) / 0.01)) * 0.5 * (1 + tanh((V(19,20) - 0.05) / 0.02))
+B_ICC 20 25 I = 0.1 * 0.5 * (1 + tanh((V(20,25) - 2.7) / 0.05))
+R_V5  19 25 100k
+R_V33 20 25 100k
+R_DPU 15 20 1.5k
+R_DMU 14 25 1Meg
+R_DM1 11 25 15k
+R_DP1 12 25 15k
+R_DM2 9  25 15k
+R_DP2 10 25 15k
+R_DM3 7  25 15k
+R_DP3 8  25 15k
+R_DM4 5  25 15k
+R_DP4 6  25 15k
+R_RST 16 20 25k
+R_SLF 18 20 50k
+R_OVC 1  20 100k
+R_PWR 24 25 50
+R_XI  4  25 1Meg
+R_XO  3  25 1Meg
+R_LD1 22 25 1Meg
+R_LD2 23 25 1Meg
+R_LD3 13 25 1Meg
+R_LD4 21 25 1Meg
+R_NC1 2  25 1G
+R_NC2 17 25 1G
+.ENDS CH334F

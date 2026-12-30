@@ -1,0 +1,21 @@
+# Rebuild with: partsmith sym apply --replace specs/D_Schottky_Dual_Series_BAT54S.toml
+symbol = "GS_Diodes:D_Schottky_Dual_Series_BAT54S"
+template = "Diode:BAT54S"
+
+[fields]
+"Reference" = { value = "D", hidden = false }
+"Value" = { value = "BAT54S", hidden = false }
+"Footprint" = { value = "GS_SO:SOT-23", hidden = true }
+"Datasheet" = { value = "https://datasheet.lcsc.com/datasheet/pdf/3fa70e0d1f2c320a83604c0e0e47ce24.pdf", hidden = true }
+"Description" = { value = "Dual Schottky diode in series, 30V, 200mA, for clamping a line to two rails, SOT-23, JLC Extended", hidden = true }
+"Manufacturer" = { value = "Nexperia", hidden = true }
+"MPN" = { value = "BAT54S,215", hidden = true }
+"LCSC ID" = { value = "C47546", hidden = true }
+"Package" = { value = "SOT-23", hidden = true }
+"JLCPCB Part Class" = { value = "Extended", hidden = true }
+"ki_keywords" = { value = "schottky dual series clamp BAT54", hidden = true }
+"ki_fp_filters" = { value = "SOT?23*", hidden = true }
+"Sim.Library" = "${GS_SPICE_MODEL_DIR}/BAT54S.lib"
+"Sim.Name" = "BAT54S"
+"Sim.Device" = "SUBCKT"
+"Sim.Pins" = "1=1 2=2 3=3"

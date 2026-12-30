@@ -1,0 +1,10 @@
+* ngspice model of the muRata BLM18KG121TN1D (0603), a ferrite bead
+* Fitted to the ratings: 120 ohm at 100 MHz, 30 mohm DC resistance
+* Not modeled: the loss of impedance with DC bias.
+*
+* Pin order: 1=1 2=2
+.SUBCKT BLM18KG121TN1D 1 2
+R_DC 1 a 30m
+L_1  a 2 480n
+R_P  a 2 130
+.ENDS BLM18KG121TN1D

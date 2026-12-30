@@ -7,7 +7,7 @@ template = "Connector:Bus_M.2_Socket_E"
 "Value" = { value = "Debug_M2_Card", hidden = false }
 "Footprint" = { value = "GS_Connectors:Debug_M2_Card_Edge_E", hidden = true }
 "Datasheet" = { value = "", hidden = true }
-"Description" = { value = "PCB Debug Interface card edge, debug PCB side: 31 analog nodes, SWD/JTAG, UART, I2C, USB pair, 2 fast lines. M.2 key E card edge, 67P, 0.5mm pitch, 0.8mm board", hidden = true }
+"Description" = { value = "PCB Debug Interface card edge, debug PCB side: 30 analog nodes, SWD/JTAG, UART, reset and boot, I2C, USB pair, 2 fast lines. M.2 key E card edge, 67P, 0.5mm pitch, 0.8mm board", hidden = true }
 "SPICE Warning Override" = { value = "Connector", hidden = true }
 "Field Validation Override" = { value = "Card edge, not a purchased part", hidden = true }
 "ki_keywords" = { value = "debug interface M.2 NGFF key E card edge test connector SWD JTAG", hidden = true }
@@ -80,7 +80,7 @@ table = [
   ["71", "N16", "passive"],
   ["72", "N30", "passive"],
   ["73", "N17", "passive"],
-  ["74", "N31", "passive"],
+  ["74", "~{BOOT}", "passive"],
   ["75", "GND", "passive"],
 ]
 
@@ -99,7 +99,7 @@ left = [
   "SWO/TDO",
   "TDI",
   "~{RESET}",
-  "",
+  "~{BOOT}",
   "UART_TX",
   "UART_RX",
   "",
@@ -144,7 +144,6 @@ right = [
   "N28",
   "N29",
   "N30",
-  "N31",
 ]
 bottom = [
   ["#1", "#7", "#11", "#15", "#18", "#21", "#33", "#34", "#39", "#40", "#45", "#48", "#51", "#57", "#58", "#63", "#68", "#69", "#75"],

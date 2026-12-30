@@ -1,0 +1,42 @@
+* Power-up ngspice model of the TI TCA9535 (WQFN-24, RTW), a 16-bit I2C port expander
+* Based on the TI datasheet SCPS201F:
+*   - Every port is an input at power-up, with 1 uA of leakage at most (5 Mohm)
+*   - Inputs tolerate 5.5 V, with a clamp diode to GND only
+*   - Standby supply current 2 uA
+* The model does not answer on the bus, so the ports stay inputs. Drive a port net in the test instead.
+*
+* Pin order: 1..8=P00..P07 9=GND 10..17=P10..P17 18=A0 19=SCL 20=SDA 21=VCC 22=INT 23=A1 24=A2 25=EP
+.SUBCKT TCA9535_PIN pin gnd
+R_LEAK pin gnd 5Meg
+C_PIN  pin gnd 5p
+D_LOW  gnd pin D_TCA9535
+.MODEL D_TCA9535 D (IS=1e-14 N=1 RS=20)
+.ENDS TCA9535_PIN
+
+.SUBCKT TCA9535 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25
+X_P00 1  9 TCA9535_PIN
+X_P01 2  9 TCA9535_PIN
+X_P02 3  9 TCA9535_PIN
+X_P03 4  9 TCA9535_PIN
+X_P04 5  9 TCA9535_PIN
+X_P05 6  9 TCA9535_PIN
+X_P06 7  9 TCA9535_PIN
+X_P07 8  9 TCA9535_PIN
+X_P10 10 9 TCA9535_PIN
+X_P11 11 9 TCA9535_PIN
+X_P12 12 9 TCA9535_PIN
+X_P13 13 9 TCA9535_PIN
+X_P14 14 9 TCA9535_PIN
+X_P15 15 9 TCA9535_PIN
+X_P16 16 9 TCA9535_PIN
+X_P17 17 9 TCA9535_PIN
+X_A0  18 9 TCA9535_PIN
+X_SCL 19 9 TCA9535_PIN
+X_SDA 20 9 TCA9535_PIN
+X_INT 22 9 TCA9535_PIN
+X_A1  23 9 TCA9535_PIN
+X_A2  24 9 TCA9535_PIN
+B_VCC 21 9 I = 2u * tanh(V(21,9) / 0.5)
+R_VCC 21 9 10Meg
+R_EP  25 9 1m
+.ENDS TCA9535

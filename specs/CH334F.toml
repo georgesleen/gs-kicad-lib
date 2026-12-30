@@ -1,0 +1,58 @@
+# Rebuild with: partsmith sym apply --replace specs/CH334F.toml
+symbol = "GS_IC:CH334F"
+template = "74xGxx:74LVC1G139"
+
+[fields]
+"Reference" = { value = "U", hidden = false }
+"Value" = { value = "CH334F", hidden = false }
+"Footprint" = { value = "GS_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm", hidden = true }
+"Datasheet" = { value = "https://datasheet.lcsc.com/datasheet/pdf/77721fceaa29165ba79c58173b46c67f.pdf", hidden = true }
+"Description" = { value = "USB 2.0 High Speed hub, 4 ports, one transaction translator per port, 3.3V LDO, QFN-24, JLC Extended", hidden = true }
+"Manufacturer" = { value = "WCH", hidden = true }
+"MPN" = { value = "CH334F", hidden = true }
+"LCSC ID" = { value = "C5187527", hidden = true }
+"Package" = { value = "QFN-24(4x4)", hidden = true }
+"JLCPCB Part Class" = { value = "Extended", hidden = true }
+"ki_keywords" = { value = "USB hub 4-port MTT high speed 480Mbps", hidden = true }
+"ki_fp_filters" = { value = "*QFN*24*4x4mm*P0.5mm*", hidden = true }
+"Sim.Library" = "${GS_SPICE_MODEL_DIR}/CH334F.lib"
+"Sim.Name" = "CH334F"
+"Sim.Device" = "SUBCKT"
+"Sim.Pins" = "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8 9=9 10=10 11=11 12=12 13=13 14=14 15=15 16=16 17=17 18=18 19=19 20=20 21=21 22=22 23=23 24=24 25=25"
+
+[pins]
+table = [
+  ["1", "~{OVCUR}", "input"],
+  ["2", "NC", "no_connect"],
+  ["3", "XO", "output"],
+  ["4", "XI", "input"],
+  ["5", "DM4", "bidirectional"],
+  ["6", "DP4", "bidirectional"],
+  ["7", "DM3", "bidirectional"],
+  ["8", "DP3", "bidirectional"],
+  ["9", "DM2", "bidirectional"],
+  ["10", "DP2", "bidirectional"],
+  ["11", "DM1", "bidirectional"],
+  ["12", "DP1", "bidirectional"],
+  ["13", "LED3/SCL", "bidirectional"],
+  ["14", "DMU", "bidirectional"],
+  ["15", "DPU", "bidirectional"],
+  ["16", "~{RESET}/CDP", "input"],
+  ["17", "NC", "no_connect"],
+  ["18", "PSELF", "input"],
+  ["19", "V5", "power_in"],
+  ["20", "VDD33", "power_out"],
+  ["21", "LED4/SDA", "bidirectional"],
+  ["22", "LED1", "bidirectional"],
+  ["23", "LED2", "bidirectional"],
+  ["24", "~{PWREN}", "output"],
+  ["25", "GND", "power_in"],
+]
+
+[layout]
+width = 25.4
+align = { left = "top", right = "top" }
+left = ["DPU", "DMU", "", "XI", "XO", "", "~{RESET}/CDP", "PSELF", "~{OVCUR}", "~{PWREN}", "", "#2", "#17"]
+right = ["DP1", "DM1", "", "DP2", "DM2", "", "DP3", "DM3", "", "DP4", "DM4", "", "LED1", "LED2", "LED3/SCL", "LED4/SDA"]
+top = ["V5", "", "VDD33"]
+bottom = ["GND"]

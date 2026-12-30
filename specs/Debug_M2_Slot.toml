@@ -7,7 +7,7 @@ template = "Connector:Bus_M.2_Socket_E"
 "Value" = { value = "Debug_M2_Slot", hidden = false }
 "Footprint" = { value = "GS_Connectors:M.2_E_Socket_2x38-1MP_P0.5mm", hidden = true }
 "Datasheet" = { value = "https://datasheet.lcsc.com/datasheet/pdf/36a8a309d2e7ebcec100e5d70f9c7b38.pdf", hidden = true }
-"Description" = { value = "PCB Debug Interface slot, DUT side, pinout version 1: 31 analog nodes, SWD/JTAG, UART, I2C, USB pair, 2 fast lines. M.2 key E socket, 67P, 0.5mm pitch, SMD, JLC Extended", hidden = true }
+"Description" = { value = "PCB Debug Interface slot, DUT side, pinout version 1: 30 analog nodes, SWD/JTAG, UART, reset and boot, I2C, USB pair, 2 fast lines. M.2 key E socket, 67P, 0.5mm pitch, SMD, JLC Extended", hidden = true }
 "Manufacturer" = { value = "LOTES", hidden = true }
 "MPN" = { value = "APCI0108-P001A", hidden = true }
 "LCSC ID" = { value = "C841659", hidden = true }
@@ -84,7 +84,7 @@ table = [
   ["71", "N16", "passive"],
   ["72", "N30", "passive"],
   ["73", "N17", "passive"],
-  ["74", "N31", "passive"],
+  ["74", "~{BOOT}", "passive"],
   ["75", "GND", "passive"],
   ["MP", "MP", "passive"],
 ]
@@ -124,7 +124,6 @@ left = [
   "N28",
   "N29",
   "N30",
-  "N31",
 ]
 right = [
   "VREF",
@@ -138,7 +137,7 @@ right = [
   "SWO/TDO",
   "TDI",
   "~{RESET}",
-  "",
+  "~{BOOT}",
   "UART_TX",
   "UART_RX",
   "",

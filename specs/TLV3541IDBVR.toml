@@ -1,0 +1,21 @@
+# Rebuild with: partsmith sym apply --replace specs/TLV3541IDBVR.toml
+symbol = "GS_Amplifiers:TLV3541IDBVR"
+template = "Amplifier_Operational:TLV3541xDBV"
+
+[fields]
+"Reference" = { value = "U", hidden = false }
+"Value" = { value = "TLV3541IDBVR", hidden = false }
+"Footprint" = { value = "GS_SO:SOT-23-5", hidden = true }
+"Datasheet" = { value = "https://www.ti.com/lit/ds/symlink/tlv3541.pdf", hidden = true }
+"Description" = { value = "Rail-to-rail op amp, 100MHz GBW, 150V/us, 2.5V to 5.5V, 100mA output, SOT-23-5, JLC Extended", hidden = true }
+"Manufacturer" = { value = "TI", hidden = true }
+"MPN" = { value = "TLV3541IDBVR", hidden = true }
+"LCSC ID" = { value = "C845577", hidden = true }
+"Package" = { value = "SOT-23-5", hidden = true }
+"JLCPCB Part Class" = { value = "Extended", hidden = true }
+"ki_keywords" = { value = "op amp opamp buffer rail-to-rail high speed video", hidden = true }
+"ki_fp_filters" = { value = "SOT?23*", hidden = true }
+"Sim.Library" = "${GS_SPICE_MODEL_DIR}/TLV3541.lib"
+"Sim.Name" = "TLV3541"
+"Sim.Device" = "SUBCKT"
+"Sim.Pins" = "1=1 2=2 3=3 4=4 5=5"

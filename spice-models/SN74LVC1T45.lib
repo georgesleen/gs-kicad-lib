@@ -1,0 +1,37 @@
+* Behavioral ngspice model of the TI SN74LVC1T45 (SOT-23-6, DBV), a 1-bit translator with direction control
+* Based on the TI datasheet SCES515:
+*   - DIR high: A to B. DIR low: B to A. DIR has the logic levels of VCCA.
+*   - Input threshold at half of the supply of that side
+*   - Push-pull outputs, 20 ohm, about 3 ns of delay
+*   - Both ports are high impedance while either supply is off. No path from a pin to a supply.
+*
+* Pin order: 1=VCCA 2=GND 3=A 4=B 5=DIR 6=VCCB
+.SUBCKT SN74LVC1T45 1 2 3 4 5 6
+B_ICA 1 2 I = 1u * tanh(V(1,2) / 0.5)
+B_ICB 6 2 I = 1u * tanh(V(6,2) / 0.5)
+R_CA 1 2 10Meg
+R_CB 6 2 10Meg
+R_A  3 2 10Meg
+R_B  4 2 10Meg
+R_D  5 2 10Meg
+C_A  3 2 6p
+C_B  4 2 6p
+C_D  5 2 3p
+D_A  2 3 D_LVC1T45
+D_B  2 4 D_LVC1T45
+D_D  2 5 D_LVC1T45
+
+B_PWR pwr 0 V = 0.25 * (1 + tanh((V(1,2) - 1.0) / 0.1)) * (1 + tanh((V(6,2) - 1.0) / 0.1))
+B_DIR dirr 0 V = 0.5 * (1 + tanh((V(5,2) - 0.5 * V(1,2)) / 0.05))
+R_DIR dirr dir 1k
+C_DIR dir 0 3p
+B_AR ar 0 V = 0.5 * (1 + tanh((V(3,2) - 0.5 * V(1,2)) / 0.05))
+B_BR br 0 V = 0.5 * (1 + tanh((V(4,2) - 0.5 * V(6,2)) / 0.05))
+R_AR ar a 1k
+R_BR br b 1k
+C_AR a 0 3p
+C_BR b 0 3p
+B_BO 4 2 I = V(pwr) * V(dir) * (V(4,2) - V(6,2) * V(a)) / 20
+B_AO 3 2 I = V(pwr) * (1 - V(dir)) * (V(3,2) - V(1,2) * V(b)) / 20
+.MODEL D_LVC1T45 D (IS=1e-12 N=1.1 RS=5)
+.ENDS SN74LVC1T45

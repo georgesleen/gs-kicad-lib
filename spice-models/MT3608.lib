@@ -1,0 +1,44 @@
+* Behavioral switching ngspice model of the Aerosemi MT3608 (SOT-23-6), a 1.2 MHz boost converter
+* Based on the Aerosemi datasheet Rev 1.1:
+*   - Peak current-mode control, 1.2 MHz, 90 % maximum duty cycle
+*   - 80 mohm switch, 4 A current limit, 0.6 V feedback reference
+*   - EN threshold 1 V, input undervoltage lockout 1.98 V
+* Estimated, not in the datasheet: compensation, slope compensation and a 0.5 ms soft start.
+*
+* Use it in a transient analysis. An operating point shows the input voltage minus the diode drop.
+*
+* Pin order: 1=SW 2=GND 3=FB 4=EN 5=VIN 6=NC
+.SUBCKT MT3608 1 2 3 4 5 6
+R_NC 6 2 1G
+R_EN 4 2 10Meg
+R_FB 3 2 60Meg
+B_IQ 5 2 I = V(act) * 1.6m
+R_IN 5 2 10Meg
+B_ACT act 0 V = 0.25 * (1 + tanh((V(5,2) - 1.98) / 0.05)) * (1 + tanh((V(4,2) - 1.0) / 0.05))
+
+* Soft start, then the error amplifier.
+B_SS 0 ss I = V(act) * 12u * 0.5 * (1 - tanh((V(ss) - 0.594) / 0.002)) - (1 - V(act)) * V(ss) / 1k
+C_SS ss 0 10n
+R_SS ss 0 1G
+B_EA 0 c I = 20u * tanh(5 * (V(ss) - V(3,2))) * V(act) - (1 - V(act)) * V(c) / 1k
+R_C c cz 120k
+C_Z cz 0 330p
+R_CZ c 0 20Meg
+B_CH c 0 I = 1m * (0.5 * (1 + tanh((V(c) - 1.4) / 0.01))) - 1m * (0.5 * (1 - tanh((V(c) + 0.05) / 0.01)))
+
+* A latch: each clock pulse sets it, and the switch current or the maximum duty cycle resets it.
+V_CLK clk 0 PULSE(0 1 0 5n 5n 40n 833n)
+V_MAX mx  0 PULSE(0 1 750n 5n 5n 60n 833n)
+V_SLP slp 0 PULSE(0 1 0 780n 5n 0 833n)
+B_CP cp 0 V = 0.5 * (V(c) + sqrt(V(c)^2 + 1e-4))
+B_LIM lim 0 V = 4 * tanh(0.75 * V(cp)) - 0.8 * V(slp)
+B_RSR rsr 0 V = 0.5 * (1 + tanh((V(1,2) / 0.08 * V(q) - V(lim)) / 0.1))
+R_RS rsr rst 1k
+C_RS rst 0 5p
+B_GO go 0 V = V(act) * V(clk) * 0.5 * (1 + tanh((V(c) - 0.05) / 0.01))
+B_Q 0 q I = ((1 - V(q)) * V(go) - 2 * V(q) * (V(rst) * (1 - V(clk)) + V(mx) + 1 - V(act))) / 1k
+C_Q q 0 5p
+R_Q q 0 1Meg
+B_SW 1 2 I = V(1,2) * (0.5 * (1 + tanh((V(q) - 0.5) / 0.05)) / 0.08 + 1e-7)
+C_SW 1 2 60p
+.ENDS MT3608

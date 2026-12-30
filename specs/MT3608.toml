@@ -1,0 +1,38 @@
+# Rebuild with: partsmith sym apply --replace specs/MT3608.toml
+symbol = "GS_Switching_Regulators:MT3608"
+template = "74xGxx:74LVC1G139"
+
+[fields]
+"Reference" = { value = "U", hidden = false }
+"Value" = { value = "MT3608", hidden = false }
+"Footprint" = { value = "GS_SO:SOT-23-6", hidden = true }
+"Datasheet" = { value = "https://datasheet.lcsc.com/datasheet/pdf/87b648f6991783104e708a12c210cc63.pdf", hidden = true }
+"Description" = { value = "Boost converter, 2V to 24V input, 28V output, 4A switch, 1.2MHz, SOT-23-6, JLC Extended", hidden = true }
+"Manufacturer" = { value = "Aerosemi", hidden = true }
+"MPN" = { value = "MT3608", hidden = true }
+"LCSC ID" = { value = "C84817", hidden = true }
+"Package" = { value = "SOT-23-6", hidden = true }
+"JLCPCB Part Class" = { value = "Extended", hidden = true }
+"ki_keywords" = { value = "step-up boost DC-DC converter", hidden = true }
+"ki_fp_filters" = { value = "SOT?23*", hidden = true }
+"Sim.Library" = "${GS_SPICE_MODEL_DIR}/MT3608.lib"
+"Sim.Name" = "MT3608"
+"Sim.Device" = "SUBCKT"
+"Sim.Pins" = "1=1 2=2 3=3 4=4 5=5 6=6"
+
+[pins]
+table = [
+  ["1", "SW", "passive"],
+  ["2", "GND", "power_in"],
+  ["3", "FB", "input"],
+  ["4", "EN", "input"],
+  ["5", "VIN", "power_in"],
+  ["6", "NC", "no_connect"],
+]
+
+[layout]
+width = 15.24
+align = { left = "top", right = "top" }
+left = ["VIN", "", "EN", "", "NC"]
+right = ["SW", "", "", "", "FB"]
+bottom = ["GND"]

@@ -1,0 +1,43 @@
+* Behavioral ngspice model of the TI TLV3541 (SOT-23-5, DBV), a 100 MHz rail-to-rail op amp
+* Based on the TI datasheet SBOS756A, typical values at 5 V and 25 C:
+*   - Unity-gain bandwidth 200 MHz, open-loop gain 108 dB, slew rate 150 V/us
+*   - Output swing to 0.1 V from each rail, open-loop output resistance 39 ohm, output current about 100 mA
+*   - Input capacitance 2 pF to ground and 2 pF differential, bias current 3 pA
+*   - Quiescent current 5.2 mA
+*
+* VOS sets the input offset voltage (0 typical, +/-10 mV maximum).
+* Not modeled: noise, distortion, common-mode rejection and thermal shutdown.
+*
+* Pin order: 1=OUT 2=V- 3=+IN 4=-IN 5=V+
+.SUBCKT TLV3541 1 2 3 4 5 VOS=0
+C_P  3 2 2p
+C_N  4 2 2p
+C_D  3 4 2p
+I_BP 3 2 DC 3p
+I_BN 4 2 DC 3p
+D_PH 3 5 D_TLV3541
+D_PL 2 3 D_TLV3541
+D_NH 4 5 D_TLV3541
+D_NL 2 4 D_TLV3541
+
+B_ON on 0 V = 0.5 * (1 + tanh((V(5,2) - 2.0) / 0.1))
+* The gain node, referred to V-. The input stage current sets the slew rate.
+B_GM 2 g I = V(on) * 1.5m * tanh(10m * (V(3,4) + {VOS}) / 1.5m)
+C_GM g 2 10p
+R_GM g 2 20Meg
+* Clamps at 0.1 V from each rail.
+B_HI g 2 I = 0.1 * max(V(g,2) - max(V(5,2) - 0.1, 0.1), 0)
+B_LO 2 g I = 0.1 * max(0.1 - V(g,2), 0)
+
+* Second pole at 500 MHz, then the output stage.
+E_P2 p2 0 g 0 1
+R_P2 p2 p3 1k
+C_P2 p3 0 0.32p
+B_IO io 0 V = V(on) * 0.12 * tanh((V(p3) - V(1)) / 39 / 0.12)
+B_OH 5 1 I = max(V(io), 0)
+B_OL 1 2 I = max(-V(io), 0)
+R_OUT 1 2 10Meg
+B_IQ 5 2 I = 5.2m * V(on)
+R_IQ 5 2 1Meg
+.MODEL D_TLV3541 D (IS=1e-14 N=1 RS=10)
+.ENDS TLV3541

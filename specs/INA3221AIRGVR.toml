@@ -1,0 +1,50 @@
+# Rebuild with: partsmith sym apply --replace specs/INA3221AIRGVR.toml
+symbol = "GS_IC:INA3221AIRGVR"
+template = "74xGxx:74LVC1G139"
+
+[fields]
+"Reference" = { value = "U", hidden = false }
+"Value" = { value = "INA3221AIRGVR", hidden = false }
+"Footprint" = { value = "GS_QFN:VQFN-16-1EP_4x4mm_P0.65mm_EP2.1x2.1mm", hidden = true }
+"Datasheet" = { value = "https://www.ti.com/lit/ds/symlink/ina3221.pdf", hidden = true }
+"Description" = { value = "3-channel shunt and bus voltage monitor, I2C, 26V, VQFN-16, JLC Extended", hidden = true }
+"Manufacturer" = { value = "TI", hidden = true }
+"MPN" = { value = "INA3221AIRGVR", hidden = true }
+"LCSC ID" = { value = "C181255", hidden = true }
+"Package" = { value = "VQFN-16-EP(4x4)", hidden = true }
+"JLCPCB Part Class" = { value = "Extended", hidden = true }
+"ki_keywords" = { value = "current sense monitor power I2C high-side shunt", hidden = true }
+"ki_fp_filters" = { value = "*QFN*16*4x4mm*P0.65mm*", hidden = true }
+"Sim.Library" = "${GS_SPICE_MODEL_DIR}/INA3221.lib"
+"Sim.Name" = "INA3221"
+"Sim.Device" = "SUBCKT"
+"Sim.Pins" = "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8 9=9 10=10 11=11 12=12 13=13 14=14 15=15 16=16 17=17"
+
+[pins]
+table = [
+  ["1", "IN-3", "input"],
+  ["2", "IN+3", "input"],
+  ["3", "GND", "power_in"],
+  ["4", "VS", "power_in"],
+  ["5", "A0", "input"],
+  ["6", "SCL", "input"],
+  ["7", "SDA", "bidirectional"],
+  ["8", "~{WARNING}", "open_collector"],
+  ["9", "~{CRITICAL}", "open_collector"],
+  ["10", "PV", "open_collector"],
+  ["11", "IN-1", "input"],
+  ["12", "IN+1", "input"],
+  ["13", "TC", "open_collector"],
+  ["14", "IN-2", "input"],
+  ["15", "IN+2", "input"],
+  ["16", "VPU", "passive"],
+  ["17", "GND", "passive"],
+]
+
+[layout]
+width = 20.32
+align = { left = "top", right = "top" }
+left = ["IN+1", "IN-1", "", "IN+2", "IN-2", "", "IN+3", "IN-3"]
+right = ["SDA", "SCL", "A0", "", "~{CRITICAL}", "~{WARNING}", "TC", "PV", "VPU"]
+top = ["VS"]
+bottom = [["#3", "#17"]]

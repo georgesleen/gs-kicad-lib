@@ -1,0 +1,23 @@
+* Behavioral ngspice model of the TI LM7705 (VSSOP-8, DGK), a -0.232 V bias generator
+* Based on the TI datasheet SNVS420D, typical values at 5 V and 25 C:
+*   - Output -0.232 V, output impedance 0.23 ohm, current limit above 26 mA
+*   - Input current equals the output current plus 78 uA
+*   - Off while SD is high, or below 2.7 V
+*
+* Averaged: no output ripple, and no charge moves through CFLY.
+*
+* Pin order: 1=CF+ 2=VSS 3=SD 4=VDD 5=VSS 6=VOUT 7=CRES 8=CF-
+.SUBCKT LM7705 1 2 3 4 5 6 7 8
+R_VSS 5 2 1m
+R_CFP 1 2 1Meg
+R_CFN 8 2 1Meg
+R_SD  3 2 100Meg
+R_VDD 4 2 1Meg
+B_ON  on 0 V = 0.25 * (1 + tanh((V(4,2) - 2.7) / 0.05)) * (1 - tanh((V(3,2) - 1.7) / 0.05))
+B_RES 7 2 I = (V(7,2) + 0.3 * V(on)) / 50
+* 0.23 ohm around -0.232 V, limited to 30 mA.
+B_IO  io 0 V = V(on) * 30m * tanh((V(6,2) + 0.232) / 0.23 / 30m)
+B_OUT 6 2 I = V(io)
+B_IN  4 2 I = V(on) * 78u + V(io)
+R_OUT 6 2 100k
+.ENDS LM7705

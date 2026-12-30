@@ -1,0 +1,38 @@
+# Rebuild with: partsmith sym apply --replace specs/SN74LVC1T45DBVR.toml
+symbol = "GS_Logic:SN74LVC1T45DBVR"
+template = "74xGxx:74LVC1G139"
+
+[fields]
+"Reference" = { value = "U", hidden = false }
+"Value" = { value = "SN74LVC1T45DBVR", hidden = false }
+"Footprint" = { value = "GS_SO:SOT-23-6", hidden = true }
+"Datasheet" = { value = "https://www.ti.com/lit/ds/symlink/sn74lvc1t45.pdf", hidden = true }
+"Description" = { value = "1-bit level translator with direction control, 1.65V to 5.5V on both sides, SOT-23-6, JLC Extended", hidden = true }
+"Manufacturer" = { value = "TI", hidden = true }
+"MPN" = { value = "SN74LVC1T45DBVR", hidden = true }
+"LCSC ID" = { value = "C7843", hidden = true }
+"Package" = { value = "SOT-23-6", hidden = true }
+"JLCPCB Part Class" = { value = "Extended", hidden = true }
+"ki_keywords" = { value = "level shifter translator transceiver direction 1T45", hidden = true }
+"ki_fp_filters" = { value = "SOT?23*", hidden = true }
+"Sim.Library" = "${GS_SPICE_MODEL_DIR}/SN74LVC1T45.lib"
+"Sim.Name" = "SN74LVC1T45"
+"Sim.Device" = "SUBCKT"
+"Sim.Pins" = "1=1 2=2 3=3 4=4 5=5 6=6"
+
+[pins]
+table = [
+  ["1", "VCCA", "power_in"],
+  ["2", "GND", "power_in"],
+  ["3", "A", "bidirectional"],
+  ["4", "B", "bidirectional"],
+  ["5", "DIR", "input"],
+  ["6", "VCCB", "power_in"],
+]
+
+[layout]
+width = 15.24
+align = { left = "top", right = "top" }
+left = ["VCCA", "", "A", "", "DIR"]
+right = ["VCCB", "", "B"]
+bottom = ["GND"]
