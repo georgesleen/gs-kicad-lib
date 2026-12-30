@@ -1,0 +1,41 @@
+# Rebuild with: partsmith sym apply --replace specs/SN74LVC1G139DCUR.toml
+symbol = "GS_Logic:SN74LVC1G139DCUR"
+template = "74xGxx:74LVC1G139"
+
+[fields]
+"Reference" = { value = "U", hidden = false }
+"Value" = { value = "SN74LVC1G139DCUR", hidden = false }
+"Footprint" = { value = "GS_SO:VSSOP-8_2.3x2mm_P0.5mm", hidden = true }
+"Datasheet" = { value = "https://www.ti.com/lit/ds/symlink/sn74lvc1g139.pdf", hidden = true }
+"Description" = { value = "2-to-4 decoder, active-low outputs, 1.65V to 5.5V, 5.5V tolerant inputs, VSSOP-8, JLC Extended", hidden = true }
+"Manufacturer" = { value = "TI", hidden = true }
+"MPN" = { value = "SN74LVC1G139DCUR", hidden = true }
+"LCSC ID" = { value = "C153798", hidden = true }
+"Package" = { value = "VSSOP-8-0.5mm", hidden = true }
+"Sim.Library" = "${GS_SPICE_MODEL_DIR}/SN74LVC1G139.lib"
+"Sim.Name" = "SN74LVC1G139"
+"Sim.Device" = "SUBCKT"
+"Sim.Pins" = "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8"
+"JLCPCB Part Class" = { value = "Extended", hidden = true }
+"ki_keywords" = { value = "decoder demultiplexer 2:4 139 LVC", hidden = true }
+"ki_fp_filters" = { value = "VSSOP*8*2.3x2mm*", hidden = true }
+
+[pins]
+table = [
+  ["1", "A", "input"],
+  ["2", "B", "input"],
+  ["3", "~{Y3}", "output"],
+  ["4", "GND", "power_in"],
+  ["5", "~{Y2}", "output"],
+  ["6", "~{Y1}", "output"],
+  ["7", "~{Y0}", "output"],
+  ["8", "VCC", "power_in"],
+]
+
+[layout]
+width = 10.16
+align = { left = "top", right = "top" }
+left = ["A", "B"]
+right = ["~{Y0}", "~{Y1}", "~{Y2}", "~{Y3}"]
+top = ["VCC"]
+bottom = ["GND"]

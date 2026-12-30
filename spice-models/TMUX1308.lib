@@ -1,0 +1,70 @@
+* Behavioral ngspice model of the TI TMUX1308 (WQFN-16, BQB), an 8:1 analog multiplexer
+* Based on the TI datasheet SCDS426E, typical values at VDD = 5 V and 25 C:
+*   - On-resistance 75 ohm, constant over the signal range
+*   - Source off capacitance 2 pF, drain off capacitance 7 pF, on capacitance 11 pF in total
+*   - Logic threshold between VIL max and VIH min for VDD from 1.8 V to 5 V
+*   - A pin more than 0.5 V above VDD is shunted to GND, also with VDD = 0 V. No path to VDD.
+*   - All channels are off without VDD
+*
+* Not modeled: charge injection, leakage over temperature, and the weaker shunt of a selected channel.
+*
+* Pin order: 1=S4 2=S6 3=D 4=S7 5=S5 6=EN 7=NC 8=GND 9=A2 10=A1 11=A0 12=S3 13=S0 14=S1 15=S2 16=VDD 17=EP
+.SUBCKT TMUX1308_PIN pin gnd vdd C=2p
+C_PIN  pin gnd {C}
+R_LEAK pin gnd 5G
+D_LOW  gnd pin D_TMUX1308
+B_SHUNT pin gnd I = 0.5 * (1 + tanh((V(pin,vdd) - 0.5) / 0.01)) * (V(pin,vdd) - 0.5) / 5
+.MODEL D_TMUX1308 D (IS=1e-14 N=1 RS=2)
+.ENDS TMUX1308_PIN
+
+.SUBCKT TMUX1308 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 RON=75
+X_S0 13 8 16 TMUX1308_PIN
+X_S1 14 8 16 TMUX1308_PIN
+X_S2 15 8 16 TMUX1308_PIN
+X_S3 12 8 16 TMUX1308_PIN
+X_S4 1  8 16 TMUX1308_PIN
+X_S5 5  8 16 TMUX1308_PIN
+X_S6 2  8 16 TMUX1308_PIN
+X_S7 4  8 16 TMUX1308_PIN
+X_D  3  8 16 TMUX1308_PIN C=7p
+
+R_VDD 16 8 5Meg
+R_NC  7  8 1G
+R_EP  17 8 1G
+R_EN  6  8 10Meg
+R_A0  11 8 10Meg
+R_A1  10 8 10Meg
+R_A2  9  8 10Meg
+C_EN  6  8 1p
+C_A0  11 8 1p
+C_A1  10 8 1p
+C_A2  9  8 1p
+
+* Control levels from 0 to 1, with the turn-on and transition time.
+B_TH th  0 V = 0.6 + 0.1 * V(16,8)
+B_ON onr 0 V = 0.25 * (1 + tanh((V(16,8) - 1.3) / 0.1)) * (1 - tanh((V(6,8) - V(th)) / 0.03))
+B_0  a0r 0 V = 0.5 * (1 + tanh((V(11,8) - V(th)) / 0.03))
+B_1  a1r 0 V = 0.5 * (1 + tanh((V(10,8) - V(th)) / 0.03))
+B_2  a2r 0 V = 0.5 * (1 + tanh((V(9,8) - V(th)) / 0.03))
+R_ON onr on 1k
+R_0  a0r a0 1k
+R_1  a1r a1 1k
+R_2  a2r a2 1k
+C_ON on 0 10p
+C_0  a0 0 10p
+C_1  a1 0 10p
+C_2  a2 0 10p
+
+B_S0 13 3 I = V(13,3) / {RON} * V(on) * (1 - V(a2)) * (1 - V(a1)) * (1 - V(a0))
+B_S1 14 3 I = V(14,3) / {RON} * V(on) * (1 - V(a2)) * (1 - V(a1)) * V(a0)
+B_S2 15 3 I = V(15,3) / {RON} * V(on) * (1 - V(a2)) * V(a1) * (1 - V(a0))
+B_S3 12 3 I = V(12,3) / {RON} * V(on) * (1 - V(a2)) * V(a1) * V(a0)
+B_S4 1  3 I = V(1,3)  / {RON} * V(on) * V(a2) * (1 - V(a1)) * (1 - V(a0))
+B_S5 5  3 I = V(5,3)  / {RON} * V(on) * V(a2) * (1 - V(a1)) * V(a0)
+B_S6 2  3 I = V(2,3)  / {RON} * V(on) * V(a2) * V(a1) * (1 - V(a0))
+B_S7 4  3 I = V(4,3)  / {RON} * V(on) * V(a2) * V(a1) * V(a0)
+
+* The capacitance that an enabled switch adds.
+B_CON 3 con I = V(3,con) * (V(on) / 10 + 1n)
+C_CON con 8 2p
+.ENDS TMUX1308

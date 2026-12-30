@@ -1,0 +1,36 @@
+* Behavioral ngspice model of the TI SN74LVC1G139 (VSSOP-8, DCU), a 2-to-4 decoder with active-low outputs
+* Based on the TI datasheet SCES602E:
+*   - Inputs tolerate 5.5 V, with a clamp diode to GND only
+*   - Logic threshold at half of VCC
+*   - Push-pull outputs, 20 ohm. High impedance without VCC (Ioff).
+*
+* Pin order: 1=A 2=B 3=Y3 4=GND 5=Y2 6=Y1 7=Y0 8=VCC
+.SUBCKT SN74LVC1G139 1 2 3 4 5 6 7 8
+B_ICC 8 4 I = 1u * tanh(V(8,4) / 0.5)
+R_VCC 8 4 100Meg
+R_A 1 4 10Meg
+R_B 2 4 10Meg
+C_A 1 4 4p
+C_B 2 4 4p
+D_A 4 1 D_LVC139
+D_B 4 2 D_LVC139
+
+B_PWR pwr 0 V = 0.5 * (1 + tanh((V(8,4) - 1.0) / 0.1))
+B_AR ar 0 V = 0.5 * (1 + tanh((V(1,4) - 0.5 * V(8,4)) / 0.08))
+B_BR br 0 V = 0.5 * (1 + tanh((V(2,4) - 0.5 * V(8,4)) / 0.08))
+R_AR ar a 1k
+R_BR br b 1k
+C_AR a 0 3p
+C_BR b 0 3p
+
+B_Y0 7 4 I = V(pwr) * (V(7,4) - V(8,4) * (1 - (1 - V(b)) * (1 - V(a)))) / 20
+B_Y1 6 4 I = V(pwr) * (V(6,4) - V(8,4) * (1 - (1 - V(b)) * V(a))) / 20
+B_Y2 5 4 I = V(pwr) * (V(5,4) - V(8,4) * (1 - V(b) * (1 - V(a)))) / 20
+B_Y3 3 4 I = V(pwr) * (V(3,4) - V(8,4) * (1 - V(b) * V(a))) / 20
+R_Y0 7 4 10Meg
+R_Y1 6 4 10Meg
+R_Y2 5 4 10Meg
+R_Y3 3 4 10Meg
+
+.MODEL D_LVC139 D (IS=1e-12 N=1.1 RS=5)
+.ENDS SN74LVC1G139

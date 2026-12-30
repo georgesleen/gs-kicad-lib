@@ -13,7 +13,7 @@
 | [GS_Capacitor_1206](#gs-capacitor-1206) | 1 |
 | [GS_Capacitor_THT](#gs-capacitor-tht) | 2 |
 | [GS_Comparators](#gs-comparators) | 3 |
-| [GS_Connectors](#gs-connectors) | 20 |
+| [GS_Connectors](#gs-connectors) | 21 |
 | [GS_Development_Boards](#gs-development-boards) | 3 |
 | [GS_Diodes](#gs-diodes) | 7 |
 | [GS_EEPROM](#gs-eeprom) | 2 |
@@ -24,7 +24,7 @@
 | [GS_Inductors](#gs-inductors) | 6 |
 | [GS_LED_Drivers](#gs-led-drivers) | 1 |
 | [GS_Linear_Regulators](#gs-linear-regulators) | 4 |
-| [GS_Logic](#gs-logic) | 2 |
+| [GS_Logic](#gs-logic) | 4 |
 | [GS_MCU](#gs-mcu) | 3 |
 | [GS_Optoelectronic](#gs-optoelectronic) | 10 |
 | [GS_Oscillators](#gs-oscillators) | 2 |
@@ -107,6 +107,7 @@
 
 ## GS_Connectors
 
+- **Debug_M2_Card** — PCB Debug Interface card edge, debug PCB side: 31 analog nodes, SWD/JTAG, UART, I2C, USB pair, 2 fast lines. M.2 key E card edge, 67P, 0.5mm pitch, 0.8mm board
 - **Debug_M2_Slot** — PCB Debug Interface slot, DUT side, pinout version 1: 31 analog nodes, SWD/JTAG, UART, I2C, USB pair, 2 fast lines. M.2 key E socket, 67P, 0.5mm pitch, SMD, JLC Extended
 - **FTSH-105-01-L-DV-K-TR** — Cortex debug connector, 2x05, 1.27mm pitch, SWD/JTAG, SMD, JLC Extended
 - **MX762-7.62-03P** — Screw terminal block, 3 position, 7.62mm pitch, 30A, through hole, JLC Extended
@@ -195,6 +196,8 @@
 
 - **74LVC08APW** — Quad 2-input AND gate, 1.2V-3.6V supply, 5.5V-tolerant inputs, +/-24mA output, TSSOP-14, JLC Extended
 - **74LVC1G74DP** — Single positive-edge-triggered D flip-flop with async set/reset, 1.65V-5.5V, 5.5V-tolerant inputs, +/-24mA output, TSSOP-8, JLC Extended
+- **SN74LVC1G139DCUR** — 2-to-4 decoder, active-low outputs, 1.65V to 5.5V, 5.5V tolerant inputs, VSSOP-8, JLC Extended
+- **TMUX1308BQBR** — 8:1 analog multiplexer, 1.62V to 5.5V, 75Ω, injection current control, 1.8V logic inputs, WQFN-16, JLC Extended
 
 ## GS_MCU
 
