@@ -1,0 +1,44 @@
+# Rebuild with: partsmith sym apply --replace specs/PinHeader_2x08_P2.54mm_Vertical.toml
+symbol = "GS_Connectors:PinHeader_2x08_P2.54mm_Vertical"
+template = "Connector:Bus_M.2_Socket_E"
+
+[fields]
+"Reference" = { value = "J", hidden = false }
+"Value" = { value = "PinHeader_2x08", hidden = false }
+"Footprint" = { value = "GS_Connectors:PinHeader_2x08_P2.54mm_Vertical", hidden = true }
+"Datasheet" = { value = "https://www.lcsc.com/datasheet/C492425.pdf", hidden = true }
+"Description" = { value = "Pin header, 2x08, 2.54mm pitch, through hole, vertical, JLC Extended", hidden = true }
+"Manufacturer" = { value = "XFCN", hidden = true }
+"MPN" = { value = "PZ254V-12-16P", hidden = true }
+"LCSC ID" = { value = "C492425", hidden = true }
+"Package" = { value = "Plugin,P=2.54mm", hidden = true }
+"JLCPCB Part Class" = { value = "Extended", hidden = true }
+"ki_keywords" = { value = "connector pin header dupont flywire 2x8", hidden = true }
+"ki_fp_filters" = { value = "PinHeader*2x08*P2.54mm*", hidden = true }
+"SPICE Warning Override" = { value = "Connector", hidden = true }
+
+[pins]
+table = [
+  ["1", "Pin_1", "passive"],
+  ["2", "Pin_2", "passive"],
+  ["3", "Pin_3", "passive"],
+  ["4", "Pin_4", "passive"],
+  ["5", "Pin_5", "passive"],
+  ["6", "Pin_6", "passive"],
+  ["7", "Pin_7", "passive"],
+  ["8", "Pin_8", "passive"],
+  ["9", "Pin_9", "passive"],
+  ["10", "Pin_10", "passive"],
+  ["11", "Pin_11", "passive"],
+  ["12", "Pin_12", "passive"],
+  ["13", "Pin_13", "passive"],
+  ["14", "Pin_14", "passive"],
+  ["15", "Pin_15", "passive"],
+  ["16", "Pin_16", "passive"],
+]
+
+[layout]
+width = 20.32
+align = { left = "top", right = "top" }
+left = ["Pin_1", "Pin_3", "Pin_5", "Pin_7", "Pin_9", "Pin_11", "Pin_13", "Pin_15"]
+right = ["Pin_2", "Pin_4", "Pin_6", "Pin_8", "Pin_10", "Pin_12", "Pin_14", "Pin_16"]

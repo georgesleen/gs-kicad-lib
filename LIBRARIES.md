@@ -13,7 +13,7 @@
 | [GS_Capacitor_1206](#gs-capacitor-1206) | 1 |
 | [GS_Capacitor_THT](#gs-capacitor-tht) | 2 |
 | [GS_Comparators](#gs-comparators) | 3 |
-| [GS_Connectors](#gs-connectors) | 23 |
+| [GS_Connectors](#gs-connectors) | 24 |
 | [GS_Development_Boards](#gs-development-boards) | 3 |
 | [GS_Diodes](#gs-diodes) | 8 |
 | [GS_EEPROM](#gs-eeprom) | 2 |
@@ -116,6 +116,7 @@
 - **FTSH-105-01-L-DV-K-TR** — Cortex debug connector, 2x05, 1.27mm pitch, SWD/JTAG, SMD, JLC Extended
 - **MX762-7.62-03P** — Screw terminal block, 3 position, 7.62mm pitch, 30A, through hole, JLC Extended
 - **PinHeader_1x03_P2.54mm_Vertical** — Pin header, 1x03, 2.54mm pitch, through hole, vertical, JLC Extended
+- **PinHeader_2x08_P2.54mm_Vertical** — Pin header, 2x08, 2.54mm pitch, through hole, vertical, JLC Extended
 - **S2B-XH-A-1** — Connector Header 2 position 2.5mm Pitch 3A Right Angle, JLC Extended
 - **S3B-XH-A-1** — Connector Header 3 position 2.5mm Pitch 3A Right Angle, JLC Extended
 - **S4B-XH-A-1** — Connector Header 4 position 2.5mm Pitch 3A Right Angle, JLC Extended
