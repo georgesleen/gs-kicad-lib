@@ -6,6 +6,7 @@
 *   - Active-low enable ~ON: enabled for V(~ON, GND) < 0.8V, disabled > 1.2V (typ 0.95V)
 *   - Automatic highest-voltage ORing: passes max(VIN1, VIN2) to VOUT
 *   - Reverse current blocking when VOUT > VINx down to ~100 MOhm (~50 nA @ 5V)
+*   - Soft start: the output rises at 2.9 V/ms when a supply is first applied (tSS = 1.7 ms typ at 5 V), not at a switchover
 *   - Quiescent current: ~1.32 uA from active supply, ~50 nA standby/shutdown
 *   - Open-drain ST pin (SLVSG04 Table 5-1 & Sec 7.3.1/7.3.3):
 *       * Hi-Z (pulled high externally) when enabled and VIN1 is supplying VOUT (VIN1 > VIN2)
@@ -13,7 +14,7 @@
 *
 * Note: Behavioral model for KiCad/ngspice schematic verification (ORing drop,
 * reverse-current blocking, switchover transient, ~ON shutdown, ST polarity).
-* Does not model die thermal shutdown or soft-start slew-rate dynamics.
+* Does not model die thermal shutdown.
 *
 * Pin order matches GS_PMIC:LM66200DRLR and SOT-583-8 (TI DRL0008A):
 *   1=GND  2=VOUT  3=VIN1  4=~ON  5=GND  6=VIN2  7=VOUT  8=ST
@@ -34,9 +35,14 @@ B_ACT    n_act  0 V = 0.5 * (1 + tanh((0.5 * (V(3,1) + V(6,1) + sqrt((V(3,1) - V
 * Automatic highest-voltage channel selection (VIN1 > VIN2 -> Ch1; VIN2 >= VIN1 -> Ch2)
 B_SEL1   n_sel1 0 V = 0.5 * (1 + tanh((V(3,6) - 0.002) / 0.005))
 
+* Soft-start ramp: the highest output voltage, reset without a supply
+C_SS     n_ss 0 1n
+B_SS     0 n_ss I = 2.9u * V(n_act) * tanh((7 - V(n_ss)) / 0.1) - 1m * (1 - V(n_act)) * V(n_ss)
+R_SS     n_ss 0 1G
+
 * Pass FETs with inlined reverse-blocking gate (R_ON = 40 mOhm for VINx > VOUT - 5 mV; 100 MOhm reverse)
-B_CH1    3 2 I = V(n_act) * V(n_sel1) * 0.5 * (1 + tanh((V(3,2) + 0.005) / 0.002)) * (V(3,2) / 0.040)
-B_CH2    6 2 I = V(n_act) * (1 - V(n_sel1)) * 0.5 * (1 + tanh((V(6,2) + 0.005) / 0.002)) * (V(6,2) / 0.040)
+B_CH1    3 2 I = V(n_act) * V(n_sel1) * 0.5 * (1 + tanh((V(3,2) + 0.005) / 0.002)) * (min(V(3,2), max(V(n_ss) - V(2,1), 0)) / 0.040)
+B_CH2    6 2 I = V(n_act) * (1 - V(n_sel1)) * 0.5 * (1 + tanh((V(6,2) + 0.005) / 0.002)) * (min(V(6,2), max(V(n_ss) - V(2,1), 0)) / 0.040)
 R_OFF1   3 2 100Meg
 R_OFF2   6 2 100Meg
 
