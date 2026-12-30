@@ -166,4 +166,15 @@
 		(uuid "23482552-a295-4a06-8d6a-5a94b19eab01")
 	)
 	(embedded_fonts no)
+	(model "${GS_3DMODEL_DIR}/IND-SMD_L6.0-W6.0-H4.5_VLS6045EX.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

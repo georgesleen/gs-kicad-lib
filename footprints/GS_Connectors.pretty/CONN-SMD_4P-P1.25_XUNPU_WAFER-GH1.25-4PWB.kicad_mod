@@ -284,7 +284,7 @@
 	(embedded_fonts no)
 	(model "${GS_3DMODEL_DIR}/CONN-SMD_4P-P1.25_XUNPU_WAFER-GH1.25-4PWB.step"
 		(offset
-			(xyz 0 0 0)
+			(xyz 0 1 2.23)
 		)
 		(scale
 			(xyz 1 1 1)

@@ -285,7 +285,7 @@
 	(embedded_fonts no)
 	(model "${GS_3DMODEL_DIR}/CONN-SMD_6P-P1.00_MEGASTAR_ZX-SH1.0-6PWT.step"
 		(offset
-			(xyz 0 0 0)
+			(xyz 0 0 -0.24)
 		)
 		(scale
 			(xyz 1 1 1)

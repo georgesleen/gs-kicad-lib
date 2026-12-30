@@ -1010,4 +1010,15 @@
 		(uuid "71ce7c5c-17fe-4c4b-beab-c14885456771")
 	)
 	(embedded_fonts no)
+	(model "${GS_3DMODEL_DIR}/QFN-80_L10.0-W10.0-P0.40-TL-EP3.4.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

@@ -751,7 +751,7 @@
 		(uuid "f0ddd94e-b4fb-4804-8208-2871245cdb43")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Connector_PCBEdge.3dshapes/TE_M.2_E_2x38-1MP_P0.5mm.stpZ"
+	(model "${GS_3DMODEL_DIR}/CONN-SMD_APCI0108-P001A.step"
 		(offset
 			(xyz 0 0 0)
 		)
