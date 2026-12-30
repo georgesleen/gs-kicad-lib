@@ -64,8 +64,8 @@
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -2.35 -0.5)
-		(end -2.35 0.5)
+		(start -0.5 -2.35)
+		(end 0.5 -2.35)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -74,8 +74,8 @@
 		(uuid "45636b0b-e57e-4dbc-b0a1-b4daf1906563")
 	)
 	(fp_line
-		(start -2.35 0.5)
-		(end -1.35 0)
+		(start 0.5 -2.35)
+		(end 0 -1.35)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -84,8 +84,8 @@
 		(uuid "78388ddf-753f-4618-a841-7269d290f154")
 	)
 	(fp_line
-		(start -1.35 0)
-		(end -2.35 -0.5)
+		(start 0 -1.35)
+		(end -0.5 -2.35)
 		(stroke
 			(width 0.12)
 			(type solid)

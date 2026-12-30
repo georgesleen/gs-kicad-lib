@@ -212,7 +212,7 @@
 	(embedded_fonts no)
 	(model "${GS_3DMODEL_DIR}/HDR-M-2.54_1x3.step"
 		(offset
-			(xyz 0 0 0)
+			(xyz 2.54 0 0)
 		)
 		(scale
 			(xyz 1 1 1)

@@ -1,0 +1,59 @@
+# Rebuild with: partsmith sym apply --replace specs/AD3_PinHeader_2x15.toml
+symbol = "GS_Connectors:AD3_PinHeader_2x15"
+template = "Connector:Bus_M.2_Socket_E"
+
+[fields]
+"Reference" = { value = "J", hidden = false }
+"Value" = { value = "AD3_PinHeader_2x15", hidden = false }
+"Footprint" = { value = "GS_Connectors:PinHeader_2x15_P2.54mm_Horizontal", hidden = true }
+"Datasheet" = { value = "https://datasheet.lcsc.com/datasheet/pdf/50f1696c2977f1d8257b6a983582b78a.pdf", hidden = true }
+"Description" = { value = "Pin header with the pinout and the shape of the Digilent Analog Discovery 3 connector, 2x15, 2.54mm pitch, through hole, right angle, JLC Extended", hidden = true }
+"Manufacturer" = { value = "HCTL", hidden = true }
+"MPN" = { value = "PZ254-2-15-W-8.5", hidden = true }
+"LCSC ID" = { value = "C2894995", hidden = true }
+"Package" = { value = "Through Hole,Right Angle,P=2.54mm", hidden = true }
+"JLCPCB Part Class" = { value = "Extended", hidden = true }
+"ki_keywords" = { value = "Analog Discovery AD2 AD3 Digilent MTE male pin header passthrough", hidden = true }
+"ki_fp_filters" = { value = "PinHeader*2x15*P2.54mm*", hidden = true }
+"SPICE Warning Override" = { value = "Connector", hidden = true }
+
+[pins]
+table = [
+  ["1", "DIO7", "passive"],
+  ["2", "DIO15", "passive"],
+  ["3", "DIO6", "passive"],
+  ["4", "DIO14", "passive"],
+  ["5", "DIO5", "passive"],
+  ["6", "DIO13", "passive"],
+  ["7", "DIO4", "passive"],
+  ["8", "DIO12", "passive"],
+  ["9", "DIO3", "passive"],
+  ["10", "DIO11", "passive"],
+  ["11", "DIO2", "passive"],
+  ["12", "DIO10", "passive"],
+  ["13", "DIO1", "passive"],
+  ["14", "DIO9", "passive"],
+  ["15", "DIO0", "passive"],
+  ["16", "DIO8", "passive"],
+  ["17", "T1", "passive"],
+  ["18", "T2", "passive"],
+  ["19", "GND", "passive"],
+  ["20", "GND", "passive"],
+  ["21", "W1", "passive"],
+  ["22", "W2", "passive"],
+  ["23", "V+", "passive"],
+  ["24", "V-", "passive"],
+  ["25", "GND", "passive"],
+  ["26", "GND", "passive"],
+  ["27", "2+", "passive"],
+  ["28", "2-", "passive"],
+  ["29", "1+", "passive"],
+  ["30", "1-", "passive"],
+]
+
+[layout]
+width = 20.32
+align = { left = "top", right = "top" }
+left = ["1+", "1-", "", "2+", "2-", "", "W1", "W2", "", "T1", "T2", "", "V+", "V-"]
+right = ["DIO0", "DIO1", "DIO2", "DIO3", "DIO4", "DIO5", "DIO6", "DIO7", "DIO8", "DIO9", "DIO10", "DIO11", "DIO12", "DIO13", "DIO14", "DIO15"]
+bottom = [["#25", "#19", "#26", "#20"]]

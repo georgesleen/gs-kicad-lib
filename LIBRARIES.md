@@ -13,7 +13,7 @@
 | [GS_Capacitor_1206](#gs-capacitor-1206) | 1 |
 | [GS_Capacitor_THT](#gs-capacitor-tht) | 2 |
 | [GS_Comparators](#gs-comparators) | 3 |
-| [GS_Connectors](#gs-connectors) | 25 |
+| [GS_Connectors](#gs-connectors) | 27 |
 | [GS_Development_Boards](#gs-development-boards) | 3 |
 | [GS_Diodes](#gs-diodes) | 8 |
 | [GS_EEPROM](#gs-eeprom) | 2 |
@@ -110,6 +110,8 @@
 ## GS_Connectors
 
 - **AD3_Header_2x15** — Box header 2x15, 2.54mm, with the pinout of the Digilent Analog Discovery 3 for a straight 30-way ribbon cable, JLC Extended
+- **AD3_PinHeader_2x15** — Pin header with the pinout and the shape of the Digilent Analog Discovery 3 connector, 2x15, 2.54mm pitch, through hole, right angle, JLC Extended
+- **AD3_Socket_2x15** — Pin socket that plugs onto the Digilent Analog Discovery 3, 2x15, 2.54mm pitch, through hole, right angle, JLC Extended
 - **BNC-KWE-6** — BNC jack, 50R, 6GHz, right angle, through hole, JLC Extended
 - **Debug_M2_Card** — PCB Debug Interface card edge, debug PCB side: 30 analog nodes, SWD/JTAG, UART, reset and boot, I2C, USB pair, 2 fast lines. M.2 key E card edge, 67P, 0.5mm pitch, 0.8mm board
 - **Debug_M2_Slot** — PCB Debug Interface slot, DUT side, pinout version 1: 30 analog nodes, SWD/JTAG, UART, reset and boot, I2C, USB pair, 2 fast lines. M.2 key E socket, 67P, 0.5mm pitch, SMD, JLC Extended
