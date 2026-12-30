@@ -369,7 +369,7 @@
 	(embedded_fonts no)
 	(model "${GS_3DMODEL_DIR}/BNC_KWE-6_Horizontal.step"
 		(offset
-			(xyz 0 0 0)
+			(xyz 0.045 -11.995 6)
 		)
 		(scale
 			(xyz 1 1 1)

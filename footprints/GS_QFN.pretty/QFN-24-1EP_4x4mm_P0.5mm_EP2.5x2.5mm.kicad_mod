@@ -583,7 +583,7 @@
 		(uuid "38b890e7-398f-429f-a4b2-fcc8d4e6710a")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm.stpZ"
+	(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm.stpZ"
 		(offset
 			(xyz 0 0 0)
 		)

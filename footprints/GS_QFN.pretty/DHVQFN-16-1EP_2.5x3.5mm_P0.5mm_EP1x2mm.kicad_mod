@@ -503,7 +503,7 @@
 		(uuid "ea5645ad-45fa-4729-930c-a4195eb1086a")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DHVQFN-16-1EP_2.5x3.5mm_P0.5mm_EP1x2mm.stpZ"
+	(model "${GS_3DMODEL_DIR}/DQFN-16_L3.5-W2.5-H0.8-P0.50.step"
 		(offset
 			(xyz 0 0 0)
 		)
@@ -511,7 +511,7 @@
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 0)
+			(xyz 0 0 90)
 		)
 	)
 )
