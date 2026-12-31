@@ -13,7 +13,8 @@
 C_PIN  pin gnd {C}
 R_LEAK pin gnd 5G
 D_LOW  gnd pin D_TMUX1308
-B_SHUNT pin gnd I = 0.5 * (1 + tanh((V(pin,vdd) - 0.5) / 0.01)) * (V(pin,vdd) - 0.5) / 5
+* The current of the shunt never changes its sign.
+B_SHUNT pin gnd I = (V(pin,vdd) > 0.9 ? V(pin,vdd) - 0.5 : 0.01 * ln(1 + exp((V(pin,vdd) - 0.5) / 0.01))) / 5
 .MODEL D_TMUX1308 D (IS=1e-14 N=1 RS=2)
 .ENDS TMUX1308_PIN
 
