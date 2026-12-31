@@ -40,7 +40,7 @@
 | [GS_Switches](#gs-switches) | 4 |
 | [GS_Switching_Regulators](#gs-switching-regulators) | 8 |
 | [GS_Transistors](#gs-transistors) | 7 |
-| [GS_Virtual](#gs-virtual) | 7 |
+| [GS_Virtual](#gs-virtual) | 8 |
 | [GS_Voltage_References](#gs-voltage-references) | 1 |
 
 ## GS_ADC
@@ -387,6 +387,7 @@
 
 ## GS_Virtual
 
+- **BLDI_Logo** — BLDI (Board-Level Debug Interface) logo
 - **ENPH253_Logo** — ENPH 253 Team Logo
 - **NetTie_2** — Net tie, 2 pins
 - **SolderJumper_2_Bridged** — 2-pole Solder Jumper, bridged
